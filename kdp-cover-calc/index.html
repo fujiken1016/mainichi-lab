@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KDPペーパーバックの背幅・表紙サイズ計算機｜amazon.co.jpの判型と表紙ファイルの照合つき | 毎日ラボ</title>
+<meta name="description" content="Amazon KDP（amazon.co.jp）のペーパーバックの背幅と表紙全体のサイズを、判型・用紙・ページ数から計算します。作った表紙の画像やPDFが合っているかも照合できます。ファイルは端末の外に送りません。">
+<link rel="canonical" href="https://mainichi-lab.com/kdp-cover-calc/">
+<meta property="og:site_name" content="毎日ラボ">
+<meta property="og:title" content="KDPペーパーバックの背幅・表紙サイズ計算機">
+<meta property="og:description" content="判型・用紙・ページ数から背幅と表紙全体のサイズを計算。作った表紙が合っているかも照合できる">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mainichi-lab.com/kdp-cover-calc/">
+<meta property="og:image" content="https://mainichi-lab.com/img/home/hero_aigen.webp">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="576">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>.calc label{display:block;font-weight:700;margin:14px 0 4px}.calc input[type=number],.calc select{width:100%;max-width:420px;min-height:48px;font-size:18px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;box-sizing:border-box;background:#fff}.calc input[type=file]{width:100%;max-width:420px;min-height:48px;font-size:16px;padding:10px 0}.calc small{display:block;color:var(--sub,#53536b);line-height:1.7;margin-top:4px}.res{margin:20px 0;padding:16px;border:1px solid var(--line);border-radius:12px;line-height:1.9}.res strong{font-size:20px}.res.warn{border-color:#b45309}.cal{width:100%;border-collapse:collapse}.cal td,.cal th{padding:12px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.7}.cal th{white-space:nowrap;font-weight:700}.tbl-wrap{overflow-x:auto}.tbl-wrap .cal{min-width:560px}.tbl-wrap .cal td{white-space:nowrap}</style>
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)mainichi-lab\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
+
+<script src="/oc.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"KDPペーパーバックの背幅・表紙サイズ計算機｜amazon.co.jpの判型と表紙ファイルの照合つき | 毎日ラボ","url":"https://mainichi-lab.com/kdp-cover-calc/","inLanguage":"ja","datePublished":"2026-11-29","dateModified":"2026-11-29"}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><a href="/">🧪 毎日ラボ</a></div>
+    <nav class="gnav">
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap prose">
+    <p class="crumb"><a href="/">ホーム</a><span>›</span>KDPの背幅・表紙サイズ計算機</p>
+    <h1>KDPペーパーバックの背幅・表紙サイズ計算機</h1>
+    <p class="meta">amazon.co.jpの判型12種に対応・作った表紙が合っているかの照合つき・入力もファイルも端末の外に送りません</p>
+    <p><strong>背幅は「ページ数 × 1ページの厚み」</strong>で決まります。白黒で白い用紙なら1ページあたり0.0572mm（0.002252インチ）、クリーム色の用紙なら0.0635mm（0.0025インチ）です。表紙全体の幅は「裁ち落とし＋裏表紙＋背＋表表紙＋裁ち落とし」、高さは「裁ち落とし＋判型の高さ＋裁ち落とし」で、裁ち落としは各辺0.125インチ（約3.2mm）です。下に判型・用紙・ページ数を入れると、この式で計算します。</p>
+
+    <div class="calc">
+      <label for="trim">判型</label>
+      <select id="trim">
+        <option value="0">10.3×18.2cm（新書判）　4.06×7.17インチ</option>
+        <option value="1">10.5×17.3cm　4.13×6.81インチ</option>
+        <option value="2">11.2×17.4cm　4.41×6.85インチ</option>
+        <option value="3">12.7×18.8cm（四六判）　5.0×7.4インチ</option>
+        <option value="4">12.8×18.2cm（B6判）　5.04×7.17インチ</option>
+        <option value="5" selected>14.8×21.0cm（A5判）　5.83×8.27インチ</option>
+        <option value="6">15.2×21.8cm（菊判）　5.98×8.58インチ</option>
+        <option value="7">15.2×22.7cm　5.98×8.94インチ</option>
+        <option value="8">18.2×25.7cm（B5判）　7.17×10.12インチ</option>
+        <option value="9">18.2×20.6cm　7.17×8.11インチ</option>
+        <option value="10">21.0×25.7cm（AB判）　8.27×10.12インチ</option>
+        <option value="11">21.0×29.7cm（A4判）　8.27×11.69インチ</option>
+        <option value="custom">自分で入力する（mm）</option>
+      </select>
+      <div id="customBox" hidden>
+        <label for="cw">幅（mm）</label>
+        <input id="cw" type="number" inputmode="decimal" min="50" max="300" step="0.1" placeholder="例 148">
+        <label for="ch">高さ（mm）</label>
+        <input id="ch" type="number" inputmode="decimal" min="50" max="400" step="0.1" placeholder="例 210">
+        <small>自分で入れた判型は、KDPが対応する判型かどうかを確かめません。ページ数の範囲の判定は、大きい判型の値で行います。</small>
+      </div>
+      <label for="paper">本文のインクと用紙</label>
+      <select id="paper">
+        <option value="bw_white">白黒・白い用紙（0.0572mm/ページ）</option>
+        <option value="bw_cream">白黒・クリーム色の用紙（0.0635mm/ページ）</option>
+        <option value="premium">プレミアムカラー（0.0596mm/ページ）</option>
+      </select>
+      <small>標準カラーは、amazon.co.jpでは選べないため載せていません。砕木パルプ紙は、KDPヘルプの背幅の表に1ページあたりの厚みが載っていないため載せていません。</small>
+      <label for="pages">本文のページ数（奥付・白紙も含めた総ページ）</label>
+      <input id="pages" type="number" inputmode="numeric" min="24" max="828" step="1" placeholder="例 200">
+      <small>奇数のときは、偶数に切り上げて計算します（本は2ページ単位で刷られるため）。</small>
+      <label for="bind">綴じ方向</label>
+      <select id="bind">
+        <option value="L">左綴じ（横書き）</option>
+        <option value="R">右綴じ（縦書き）</option>
+      </select>
+    </div>
+    <div class="res" id="res" aria-live="polite">ページ数を入れると結果が出ます。</div>
+    <div class="tbl-wrap" id="layoutWrap" hidden>
+      <table class="cal"><caption style="text-align:left;font-weight:700;padding:6px 10px">表紙データの左端からの位置（mm）</caption><tbody id="layout"></tbody></table>
+    </div>
+
+    <h2>作った表紙が合っているか照合する</h2>
+    <p>表紙のPNG・JPEG・PDFを選ぶと、上で計算した大きさと比べます。違っていたら、ずれた分から「背幅がページ数何ページ分違うか」を逆算して出します。ファイルはこのページの中で読むだけで、どこにも送りません。</p>
+    <div class="calc">
+      <label for="file">表紙ファイル（PNG・JPEG・PDF）</label>
+      <input id="file" type="file" accept=".png,.jpg,.jpeg,.pdf,image/png,image/jpeg,application/pdf">
+      <label for="dpi">画像の解像度（dpi）</label>
+      <input id="dpi" type="number" inputmode="numeric" min="72" max="1200" step="1" value="300">
+      <small>PNG・JPEGのときだけ使います。ピクセル数をこの解像度でmmに直して比べます。PDFは、PDFに書かれた用紙の大きさ（MediaBox）をそのまま読みます。</small>
+    </div>
+    <div class="res" id="fres" aria-live="polite">ファイルを選ぶと結果が出ます。</div>
+
+    <h2>早見表（A5判・白黒・白い用紙）</h2>
+    <p>A5判（14.8×21.0cm、5.83×8.27インチ）で、白黒・白い用紙のときの値です。ページ数は偶数です。</p>
+    <div class="tbl-wrap">
+    <table class="cal"><thead><tr><th scope="col">ページ数</th><th scope="col">背幅</th><th scope="col">表紙全体（幅×高さ）</th><th scope="col">300dpiのピクセル</th></tr></thead><tbody>
+      <tr><th scope="row">24ページ</th><td>1.37mm</td><td>303.89mm × 216.41mm</td><td>3589 × 2556px</td></tr>
+      <tr><th scope="row">50ページ</th><td>2.86mm</td><td>305.37mm × 216.41mm</td><td>3607 × 2556px</td></tr>
+      <tr><th scope="row">80ページ</th><td>4.58mm</td><td>307.09mm × 216.41mm</td><td>3627 × 2556px</td></tr>
+      <tr><th scope="row">100ページ</th><td>5.72mm</td><td>308.23mm × 216.41mm</td><td>3641 × 2556px</td></tr>
+      <tr><th scope="row">150ページ</th><td>8.58mm</td><td>311.09mm × 216.41mm</td><td>3674 × 2556px</td></tr>
+      <tr><th scope="row">200ページ</th><td>11.44mm</td><td>313.95mm × 216.41mm</td><td>3708 × 2556px</td></tr>
+      <tr><th scope="row">250ページ</th><td>14.30mm</td><td>316.81mm × 216.41mm</td><td>3742 × 2556px</td></tr>
+      <tr><th scope="row">300ページ</th><td>17.16mm</td><td>319.67mm × 216.41mm</td><td>3776 × 2556px</td></tr>
+      <tr><th scope="row">400ページ</th><td>22.88mm</td><td>325.39mm × 216.41mm</td><td>3843 × 2556px</td></tr>
+      <tr><th scope="row">500ページ</th><td>28.60mm</td><td>331.11mm × 216.41mm</td><td>3911 × 2556px</td></tr>
+    </tbody></table>
+    </div>
+
+    <h2>計算のしくみと計算例</h2>
+    <table class="cal"><tbody>
+      <tr><th scope="row">背幅</th><td>ページ数 × 1ページの厚み。白黒・白＝0.002252インチ、白黒・クリーム＝0.0025インチ、プレミアムカラー＝0.002347インチ</td></tr>
+      <tr><th scope="row">表紙の幅</th><td>0.125 ＋ 判型の幅 ＋ 背幅 ＋ 判型の幅 ＋ 0.125（インチ）</td></tr>
+      <tr><th scope="row">表紙の高さ</th><td>0.125 ＋ 判型の高さ ＋ 0.125（インチ）</td></tr>
+      <tr><th scope="row">ピクセル</th><td>インチ × 解像度（300dpiなら×300）</td></tr>
+    </tbody></table>
+    <p>たとえば A5判で本文200ページ・白黒・白い用紙なら、背幅は11.44mm、表紙全体は幅313.95mm × 高さ216.41mm（300dpiで3708 × 2556ピクセル）です。同じ本をクリーム色の用紙にすると、背幅は12.70mm、表紙の幅は315.21mmに広がります。プレミアムカラーで100ページなら、背幅は5.96mm、表紙の幅は308.48mmです。これらは、上の計算機に同じ値を入れたときの表示と同じです。</p>
+    <p>判型の寸法はKDPヘルプのインチの値で計算し、mmに直して表示します。cm表記（14.8cm など）で計算した値とは0.1mmほどずれることがあります。</p>
+
+    <h2>背表紙に文字を入れられるページ数</h2>
+    <p>背表紙に文字を入れられるのは、ふつうは79ページ以上です。KDPの表紙作成ツール（Cover Creator）やCover Studioを使うときは80ページ以上です。これより薄い本は、背を無地にします。この計算機は、奇数のページ数を偶数に切り上げて計算するため、80ページ以上かどうかで「入れられる／入れられない」を表示します。</p>
+
+    <h2>判型ごとのページ数の範囲</h2>
+    <p>amazon.co.jpのペーパーバックは、判型と用紙でページ数の範囲が違います。範囲の外のページ数を入れると、結果に警告を出します。</p>
+    <div class="tbl-wrap">
+    <table class="cal"><thead><tr><th scope="col">判型（cm）</th><th scope="col">白黒・白</th><th scope="col">白黒・クリーム</th><th scope="col">プレミアムカラー</th></tr></thead><tbody>
+      <tr><th scope="row">10.3〜15.2 × 18.2〜22.7（標準判の8種）／18.2×25.7／18.2×20.6</th><td>24〜828</td><td>24〜776</td><td>24〜828</td></tr>
+      <tr><th scope="row">21.0×25.7／21.0×29.7</th><td>24〜780</td><td>24〜730</td><td>24〜780</td></tr>
+    </tbody></table>
+    </div>
+    <p>判型の呼び名（A5判・B6判・四六判・新書判・菊判・B5判・AB判・A4判）は、一般的な和書の判型名を寸法から当てはめたもので、KDPの表には寸法だけが載っています。</p>
+
+    <h2>結果の読み方と、含まれないもの</h2>
+    <p>出るのは、表紙データの外形の寸法です。バーコードの位置、文字の安全域、色、解像度の足りなさなど、入稿してから審査で指摘される点は判定しません。照合は、ファイルの大きさが計算値と合っているかだけを見ます。最終的な入稿前には、KDPの表紙計算ツールとテンプレートで、同じ判型・用紙・ページ数を入れて数字を突き合わせてください。表紙の幅は、本文のページ数を変えるたびに変わるので、本文を確定したあとで計算し直してください。</p>
+    <p>PDFの照合は、PDFの中に書かれた用紙の大きさを読む方法です。ファイルの作り方によっては読み取れないことがあります。そのときは、PNGかJPEGに書き出して照合してください。</p>
+
+    <h2>数字が違うとき・誤りに気づいたとき</h2>
+    <p>KDPの仕様が変わったときや、この計算機の結果がKDPの表紙計算ツールの値と合わないときは、<a href="/contact">お問い合わせ</a>から、どの条件（判型・用紙・ページ数）で、どの数字が違うかを添えてご連絡ください。確認して誤りが確かめられた場合は、計算式と本文を直し、ページ下の「最終更新」の日付も更新します。</p>
+
+    <h2 id="src">出典</h2>
+    <ul class="srcs" style="list-style:none;padding-left:0">
+      <li><a href="https://kdp.amazon.co.jp/ja_JP/help/topic/G201953020">ペーパーバックの表紙の作成（Amazon KDP ヘルプ）</a>：背幅の厚み・裁ち落とし・背表紙テキストの最低ページ数・表紙の寸法の式（2026年11月29日に読んだ）</li>
+      <li><a href="https://kdp.amazon.co.jp/ja_JP/help/topic/GVBQ3CMEQW3W2VL6">判型、裁ち落とし、マージンの設定（Amazon KDP ヘルプ）</a>：amazon.co.jpの判型12種とページ数の範囲（2026年11月29日に読んだ）</li>
+    </ul>
+    <p class="disc">2026年11月29日にKDPヘルプを読んで作った目安です。仕様は変わることがあるので、入稿の前にKDPの最新のヘルプと表紙計算ツールで確かめてください。毎日ラボでKDPのペーパーバックを作ったときも、同じ式で表紙を組みました。運営：フジケン（個人事業主）。</p>
+  </div>
+</main>
+<script>
+(function(){
+  var T=[[4.06,7.17,'s'],[4.13,6.81,'s'],[4.41,6.85,'s'],[5.0,7.4,'s'],[5.04,7.17,'s'],[5.83,8.27,'s'],[5.98,8.58,'s'],[5.98,8.94,'s'],[7.17,10.12,'s'],[7.17,8.11,'s'],[8.27,10.12,'w'],[8.27,11.69,'w']];
+  var PER={bw_white:0.002252,bw_cream:0.0025,premium:0.002347};
+  var LIM={s:{bw_white:[24,828],bw_cream:[24,776],premium:[24,828]},w:{bw_white:[24,780],bw_cream:[24,730],premium:[24,780]}};
+  var BLEED=0.125, IN=25.4;
+  var el=function(i){return document.getElementById(i)};
+  var f2=function(x){return x.toFixed(2)};
+  var cur=null;
+  function trimNow(){
+    var v=el('trim').value;
+    if(v==='custom'){
+      var w=+el('cw').value, h=+el('ch').value;
+      if(!(w>0&&h>0))return null;
+      return {w:w/IN,h:h/IN,g:'w'};
+    }
+    var t=T[+v]; return {w:t[0],h:t[1],g:t[2]};
+  }
+  function calc(){
+    var t=trimNow(), paper=el('paper').value, pg=Math.floor(+el('pages').value||0);
+    if(!t||!pg){cur=null;return null;}
+    var odd=pg%2===1; if(odd)pg+=1;
+    var per=PER[paper], spine=pg*per;
+    var fw=2*t.w+spine+2*BLEED, fh=t.h+2*BLEED;
+    return {t:t,paper:paper,pg:pg,odd:odd,per:per,spine:spine,fw:fw,fh:fh};
+  }
+  function run(){
+    var c=calc(), out=el('res'), lw=el('layoutWrap');
+    el('customBox').hidden=el('trim').value!=='custom';
+    cur=c;
+    if(!c){out.className='res';out.textContent='ページ数を入れると結果が出ます。';lw.hidden=true;runFile();return;}
+    var lim=LIM[c.t.g][c.paper], warns=[];
+    if(c.pg<lim[0]||c.pg>lim[1])warns.push('この判型・用紙のページ数の範囲は'+lim[0]+'〜'+lim[1]+'ページです。範囲の外です。');
+    if(c.odd)warns.push('奇数のページ数だったので、偶数（'+c.pg+'ページ）に切り上げて計算しました。');
+    var st=c.pg>=80?'背表紙に文字を入れられます（80ページ以上）':'背表紙には文字を入れられません（80ページ未満）。背は無地にします';
+    out.className='res'+(warns.length?' warn':'');
+    out.innerHTML='背幅：<strong>'+f2(c.spine*IN)+'mm</strong>（'+c.pg+'ページ × '+(c.per*IN).toFixed(4)+'mm）<br>'+
+      '表紙全体：<strong>'+f2(c.fw*IN)+'mm × '+f2(c.fh*IN)+'mm</strong>（'+c.fw.toFixed(4)+' × '+c.fh.toFixed(4)+'インチ）<br>'+
+      '300dpiのピクセル：<strong>'+Math.round(c.fw*300)+' × '+Math.round(c.fh*300)+'</strong><br>'+
+      '背表紙の文字：'+st+
+      (warns.length?'<br>注意：'+warns.join(' '):'');
+    var b=BLEED*IN, W=c.t.w*IN, S=c.spine*IN, x=0, rows=[];
+    var parts=el('bind').value==='L'?[['裁ち落とし（0.125インチ）',b],['裏表紙',W],['背',S],['表表紙',W],['裁ち落とし（0.125インチ）',b]]:[['裁ち落とし（0.125インチ）',b],['表表紙',W],['背',S],['裏表紙',W],['裁ち落とし（0.125インチ）',b]];
+    parts.forEach(function(p){rows.push('<tr><th scope="row">'+p[0]+'</th><td>'+f2(x)+' 〜 '+f2(x+p[1])+'mm（幅 '+f2(p[1])+'mm）</td></tr>');x+=p[1];});
+    el('layout').innerHTML=rows.join('');
+    lw.hidden=false;
+    runFile();
+  }
+  var fileState=null;
+  function runFile(){
+    var out=el('fres');
+    if(!fileState){out.className='res';out.textContent='ファイルを選ぶと結果が出ます。';return;}
+    if(fileState.err){out.className='res warn';out.textContent=fileState.err;return;}
+    if(!cur){out.className='res';out.textContent='ファイルの大きさは '+f2(fileState.wmm)+'mm × '+f2(fileState.hmm)+'mm でした（'+fileState.how+'）。照合するには、上でページ数まで入れてください。';return;}
+    var tol=fileState.pdf?0.3:Math.max(25.4/(+el('dpi').value||300)*1.5,0.2);
+    var ew=cur.fw*IN, eh=cur.fh*IN, dw=fileState.wmm-ew, dh=fileState.hmm-eh;
+    var okW=Math.abs(dw)<=tol, okH=Math.abs(dh)<=tol, h='';
+    h='ファイルの大きさ：<strong>'+f2(fileState.wmm)+'mm × '+f2(fileState.hmm)+'mm</strong>（'+fileState.how+'）<br>計算値：<strong>'+f2(ew)+'mm × '+f2(eh)+'mm</strong><br>';
+    if(okW&&okH){out.className='res';out.innerHTML=h+'<strong>一致しています</strong>（差は幅'+f2(dw)+'mm・高さ'+f2(dh)+'mm。許す差'+f2(tol)+'mm）。';return;}
+    out.className='res warn';
+    h+='<strong>合っていません</strong>：幅の差 '+f2(dw)+'mm・高さの差 '+f2(dh)+'mm（許す差'+f2(tol)+'mm）。<br>';
+    if(okH&&!okW){
+      var implied=cur.spine*IN+dw, pgs=implied/(cur.per*IN);
+      h+='高さは合っていて幅だけが違います。ファイルの背幅が '+f2(implied)+'mm だとすると、'+(implied>0?'この用紙で約'+Math.round(pgs)+'ページ分（偶数なら'+(Math.round(pgs/2)*2)+'ページ）の背幅です。':'背幅がマイナスになるので、判型の幅が違う可能性が高いです。')+' 本文のページ数・用紙の選び間違いか、本文を直したあとに表紙を作り直していない可能性があります。';
+    }else if(!okH&&okW){
+      h+='幅は合っていて高さだけが違います。判型の高さ・裁ち落とし（上下に各3.2mm）の入れ忘れを確かめてください。';
+    }else{
+      h+='幅も高さも違います。判型、または裁ち落としの有無が違う可能性があります。';
+    }
+    out.innerHTML=h;
+  }
+  function readFile(f){
+    fileState=null;
+    if(!f){runFile();return;}
+    var n=f.name.toLowerCase();
+    if(f.size>30*1024*1024){fileState={err:'ファイルが30MBを超えているため読み込みません。PNGかJPEGに書き出して照合してください。'};runFile();return;}
+    if(/\.pdf$/.test(n)||f.type==='application/pdf'){
+      var r=new FileReader();
+      r.onload=function(){
+        var s=new TextDecoder('latin1').decode(new Uint8Array(r.result));
+        var re=/\/MediaBox\s*\[\s*(-?[\d.]+)\s+(-?[\d.]+)\s+(-?[\d.]+)\s+(-?[\d.]+)\s*\]/g, m, boxes=[];
+        while((m=re.exec(s))){boxes.push([+m[3]-+m[1],+m[4]-+m[2]]);}
+        if(!boxes.length){fileState={err:'PDFの用紙の大きさを読み取れませんでした（PDFの内部が圧縮されている可能性があります）。PNGかJPEGに書き出して照合してください。'};runFile();return;}
+        var b=boxes[0];
+        fileState={pdf:true,wmm:b[0]/72*IN,hmm:b[1]/72*IN,how:'PDFの用紙の大きさ'+(boxes.length>1?'・先頭の1つを使用（'+boxes.length+'個見つかりました）':'')};
+        runFile();
+      };
+      r.onerror=function(){fileState={err:'ファイルを読めませんでした。'};runFile();};
+      r.readAsArrayBuffer(f);
+    }else if(/\.(png|jpe?g)$/.test(n)||/^image\/(png|jpeg)$/.test(f.type)){
+      var u=URL.createObjectURL(f), im=new Image();
+      im.onload=function(){
+        var d=+el('dpi').value||300;
+        fileState={pdf:false,px:[im.naturalWidth,im.naturalHeight],wmm:im.naturalWidth/d*IN,hmm:im.naturalHeight/d*IN,how:im.naturalWidth+' × '+im.naturalHeight+'ピクセルを'+d+'dpiで換算'};
+        URL.revokeObjectURL(u);runFile();
+      };
+      im.onerror=function(){fileState={err:'画像を読めませんでした。'};URL.revokeObjectURL(u);runFile();};
+      im.src=u;
+    }else{
+      fileState={err:'PNG・JPEG・PDFのファイルを選んでください。'};runFile();
+    }
+  }
+  function dpiChange(){
+    if(fileState&&fileState.px){var d=+el('dpi').value||300;fileState.wmm=fileState.px[0]/d*IN;fileState.hmm=fileState.px[1]/d*IN;fileState.how=fileState.px[0]+' × '+fileState.px[1]+'ピクセルを'+d+'dpiで換算';}
+    runFile();
+  }
+  ['trim','paper','pages','bind','cw','ch'].forEach(function(i){el(i).addEventListener('input',run)});
+  el('dpi').addEventListener('input',dpiChange);
+  el('file').addEventListener('change',function(){readFile(this.files&&this.files[0])});
+  run();
+})();
+</script>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-29">2026年11月29日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/disclaimer">免責事項</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+    <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
+  </div>
+</footer>
+</body>
+</html>
