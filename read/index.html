@@ -29,6 +29,26 @@
 <script src="/oc.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"読みもの — 個人サイト運営とAI運用の実測、身近な計算の記録 | 毎日ラボ","url":"https://mainichi-lab.com/read/","inLanguage":"ja","datePublished":"2026-08-13","dateModified":"2026-11-25"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ここで紹介されているツールは有料ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。記事に出てくる毎日ラボのツールはすべて無料で、登録も不要です。トップページから一覧できます。"}},{"@type":"Question","name":"記事の内容は、他のサイトにも書いていますか？","acceptedAnswer":{"@type":"Answer","text":"ここの記事は毎日ラボのために書き下ろしたものです。同じテーマを別の場所で書くことはありますが、同じ文章を貼り回してはいません。"}},{"@type":"Question","name":"記事と同じような調査や制作を頼めますか？","acceptedAnswer":{"@type":"Answer","text":"はい。記事で書いているような計測の点検・サイト監査・ツール制作・AI業務自動化の相談は、制作・自動化のご依頼で料金の目安つきでお引き受けしています。最初のご相談（メール）は無料です。記事の内容への質問や間違いのご指摘も、同じページの連絡先から受け付けています。"}},{"@type":"Question","name":"更新はどのくらいの頻度ですか？","acceptedAnswer":{"@type":"Answer","text":"不定期です。測って分かったこと、計算して確かめたことが出てきたときに書いているので、書くことが起きた月に増えます。本数を増やすこと自体は目的にしていません。"}}]}</script>
+<style id="k86-mobile">
+/* K86(J839) スマホ起点：一覧は「小さな絵＋題名」の横並び（説明文は畳む）にして1画面に5〜6本見えるようにする（従来は1本が約600pxで91本=58画面）。560px以上は従来どおり */
+  .prose ul.themes{list-style:none;padding:0;margin:8px 0 20px}
+  .prose ul.themes>li{margin:8px 0}
+  details.theme{border:1px solid var(--line);border-radius:12px;background:var(--card)}
+  details.theme summary{min-height:52px;display:flex;align-items:center;padding:8px 14px;cursor:pointer;font-weight:700;line-height:1.5}
+  details.theme summary{justify-content:space-between;list-style:none}
+  details.theme summary::-webkit-details-marker{display:none}
+  details.theme summary::after{content:"＋";font-weight:400;color:var(--sub);margin-left:12px;flex:none}
+  details.theme[open] summary::after{content:"−"}
+  details.theme .tp{margin:0;padding:0 14px;color:var(--sub);font-size:.9375rem}
+  .prose details.theme ul{list-style:none;margin:4px 0 0;padding:0 14px 6px}
+  .prose details.theme li{margin:0}
+  .prose details.theme li a{display:flex;align-items:center;min-height:48px;padding:6px 0;border-top:1px solid var(--line);text-decoration:none}
+@media(max-width:559px){
+  .post-list li a:has(.pimg){padding:14px 0 14px 128px;min-height:92px}
+  .post-list .pimg{position:absolute;left:0;top:14px;width:112px;height:63px;margin:0;border-radius:8px;box-shadow:none}
+  .post-list .d{display:none}
+}
+</style>
 </head>
 <body>
 <header class="site">
@@ -52,21 +72,21 @@
       <h1>読みもの</h1>
       <p>毎日ラボを個人で運営しながら、自分で測って確かめたことの記録です。サイト運営やAIに任せた運用の実測と、割り勘・ペース表のような身近な計算を、数字の出どころつきで書いています。全92本、新しい順に並べています。</p>
       <p><b>テーマ別の入口</b></p>
-      <ul>
-        <li><b>サイト運営・AI運用の実測（17本）</b>— <a href="/read/tracking-audit-235-urls">GA4計測を235ページ全数検査</a>／<a href="/read/scheduled-tasks-model-inherit">予約タスクで週の上限を使い切った記録</a>／<a href="/read/nine-sites-search-traffic-share">9サイトの検索クリックの内訳</a></li>
-        <li><b>割り勘・生活費の計算（32本）</b>— 場面から選ぶなら<a href="/read/warikan-bamen-betsu">場面別の案内ページ</a>／<a href="/read/wedding-hiyo-ryoke-warikan-zouyo-zei">結婚式費用の両家の割り方と贈与税</a>／<a href="/read/kaigai-ryoko-card-tatekae-warikan-tesuryo">海外旅行の立替とカード手数料</a>／<a href="/read/tatekae-kaishu-jiko-shogaku-sosho-warikan">立替が返ってこないときの時効と少額訴訟</a>／<a href="/read/torihikisaki-kaishoku-warikan-ichiman-en-keihi">取引先との会食の1万円判定</a>／<a href="/read/jutaku-atamakin-mochibun-warikan-zouyo">住宅の頭金と持分と贈与税</a>／<a href="/read/sogi-hiyo-kyodai-warikan-kodens-hiritsu">葬儀費用の兄弟間の割り方</a>／<a href="/read/rentacar-warikan-menseki-untenshu">レンタカーの免責補償と運転者</a>／<a href="/read/paypay-warikan-group-shiharai-keisha-hasu">PayPayグループ支払いの傾斜と端数</a>／<a href="/read/costco-warikan-kaiin-hitori-ga-harau">コストコは会員だけが払える</a>／<a href="/read/couple-ryoko-warikan-tedori-hi-tantou">カップル旅行の折半と手取り比</a>／<a href="/read/roomshare-hikari-netsu-kotei-juryo-wake">ルームシェアの光熱費</a>／<a href="/read/bounenkai-dotakyan-cancel-ryo-kaihi-wakekata">忘年会ドタキャンのキャンセル料</a>／<a href="/read/bbq-warikan-kodomo-kansan">バーベキューの子どもの数え方</a>／<a href="/read/bounenkai-kaihi-keihin-keisan">忘年会の会費の計算</a>／<a href="/read/dosei-shokihiyo-shikikin-modoru-bun">同棲の初期費用と敷金</a>／<a href="/read/kanji-muryo-warikan-extra">幹事を無料にしたときの上乗せ</a>／<a href="/read/roomshare-yachin-heya-no-hirosa">ルームシェアの家賃の割り方</a>／<a href="/read/golf-compe-kaihi-riyozei-keisan">ゴルフコンペの会費と利用税</a>／<a href="/read/dosei-kaiso-kaden-seisan-taiyo-nensu">同棲解消の家電の精算</a>／<a href="/read/mochiyori-party-warikan-seisan">持ち寄りパーティーの精算</a>／<a href="/read/nijikai-kaihi-sonekibunki-table">二次会の会費の損益分岐</a></li>
-        <li><b>年収の壁2026：税と社会保険の計算（6本）</b>— まとめは<a href="/read/nenshu-no-kabe-2026-ichiran-hayami">年収の壁2026の一覧表</a>／<a href="/read/jikyu-shukan-jikan-nenshu-kabe-hayami">時給と週の時間の早見表</a>／<a href="/read/shuu20jikan-shakai-hoken-tedori-jikyu-betsu">週20時間の手取り</a>／<a href="/read/daigakusei-baito-tokutei-shinzoku-oya-shotokuzei">大学生と親の所得税</a>／<a href="/read/haigusha-tokubetsu-koujo-r8-otto-kiraku-hyo">配偶者控除の早見表</a>／<a href="/read/shotokuzei-r7-r8-nenshu-betsu-hikaku">所得税は年収別にいくら減るか</a></li>
-        <li><b>医療費控除の計算と手続き（6本）</b>— まとめは<a href="/read/iryohi-koujo-modoru-kingaku-hayami">いくら戻るかの早見表</a>／<a href="/read/iryohi-koujo-ashikiri-5percent-kyuyo">足切りは10万円か5%か</a>／<a href="/read/iryohi-koujo-tsuuin-kotsuhi-hantei">通院の交通費</a>／<a href="/read/iryohi-koujo-shihanyaku-selfmedication-hikaku">市販薬とセルフメディケーション</a>／<a href="/read/iryohi-koujo-fuufu-dochira-ga-tokuka">共働き夫婦はどちらが得か</a>／<a href="/read/iryohi-koujo-taishou-taishougai-ichiran">対象・対象外の一覧</a></li>
-        <li><b>学習ツールを作って分かったこと（5本）</b>— <a href="/read/lessons-building-apps">UIの失敗5つ</a>／<a href="/read/keep-going-system">続く仕組みの作り方</a></li>
-        <li><b>暮らしと小さな店の手続き（4本）</b>— <a href="/read/akiya-kaitai-baikyaku">空き家の解体と売却の順番</a>／<a href="/read/pos-regi-kojinten">POSレジを選ぶ前に決めること</a></li>
-        <li><b>ランニングのペース表・換算・数値の目安（17本）</b>— まとめは<a href="/read/running-pace-conversion-table">ペース換算表</a>／<a href="/read/max-heart-rate-220-vs-tanaka">最大心拍数の計算式</a>／<a href="/read/running-cadence-step-length-table">ピッチと歩幅</a>／<a href="/read/running-calorie-mets-table">消費カロリー</a>／<a href="/read/10km-pace-goal-gap-table">10km</a>／<a href="/read/half-marathon-pace-table">ハーフマラソン</a>／<a href="/read/marathon-pace-table-sub4">サブ4・4.5・5</a>／<a href="/read/treadmill-speed-pace-conversion">トレッドミル</a>／<a href="/read/10km-to-marathon-predicted-time">10kmからフルの予想</a>／<a href="/read/vdot-equivalent-race-time-table">VDOT換算表</a>／<a href="/read/karvonen-target-heart-rate-table">カルボーネン法の目標心拍数</a>／<a href="/read/marathon-gel-carbs-per-hour-table">ジェルの糖質量</a>／<a href="/read/running-10-percent-rule-weekly-distance">10%ルール</a>／<a href="/read/marathon-race-prep-numbers-calendar">マラソン本番までの数字カレンダー</a>／<a href="/read/marathon-taper-weekly-distance-table">テーパリングの距離表</a>／<a href="/read/marathon-carb-loading-grams-rice-table">カーボローディングの量</a>／<a href="/read/running-sweat-rate-water-intake-table">発汗量と水分補給</a></li>
+      <ul class="themes">
+        <li><details class="theme"><summary>サイト運営・AI運用の実測（17本）</summary><ul><li><a href="/read/tracking-audit-235-urls">GA4計測を235ページ全数検査</a></li><li><a href="/read/scheduled-tasks-model-inherit">予約タスクで週の上限を使い切った記録</a></li><li><a href="/read/nine-sites-search-traffic-share">9サイトの検索クリックの内訳</a></li></ul></details></li>
+        <li><details class="theme"><summary>割り勘・生活費の計算（32本）</summary><p class="tp">場面から選ぶなら</p><ul><li><a href="/read/warikan-bamen-betsu">場面別の案内ページ</a></li><li><a href="/read/wedding-hiyo-ryoke-warikan-zouyo-zei">結婚式費用の両家の割り方と贈与税</a></li><li><a href="/read/kaigai-ryoko-card-tatekae-warikan-tesuryo">海外旅行の立替とカード手数料</a></li><li><a href="/read/tatekae-kaishu-jiko-shogaku-sosho-warikan">立替が返ってこないときの時効と少額訴訟</a></li><li><a href="/read/torihikisaki-kaishoku-warikan-ichiman-en-keihi">取引先との会食の1万円判定</a></li><li><a href="/read/jutaku-atamakin-mochibun-warikan-zouyo">住宅の頭金と持分と贈与税</a></li><li><a href="/read/sogi-hiyo-kyodai-warikan-kodens-hiritsu">葬儀費用の兄弟間の割り方</a></li><li><a href="/read/rentacar-warikan-menseki-untenshu">レンタカーの免責補償と運転者</a></li><li><a href="/read/paypay-warikan-group-shiharai-keisha-hasu">PayPayグループ支払いの傾斜と端数</a></li><li><a href="/read/costco-warikan-kaiin-hitori-ga-harau">コストコは会員だけが払える</a></li><li><a href="/read/couple-ryoko-warikan-tedori-hi-tantou">カップル旅行の折半と手取り比</a></li><li><a href="/read/roomshare-hikari-netsu-kotei-juryo-wake">ルームシェアの光熱費</a></li><li><a href="/read/bounenkai-dotakyan-cancel-ryo-kaihi-wakekata">忘年会ドタキャンのキャンセル料</a></li><li><a href="/read/bbq-warikan-kodomo-kansan">バーベキューの子どもの数え方</a></li><li><a href="/read/bounenkai-kaihi-keihin-keisan">忘年会の会費の計算</a></li><li><a href="/read/dosei-shokihiyo-shikikin-modoru-bun">同棲の初期費用と敷金</a></li><li><a href="/read/kanji-muryo-warikan-extra">幹事を無料にしたときの上乗せ</a></li><li><a href="/read/roomshare-yachin-heya-no-hirosa">ルームシェアの家賃の割り方</a></li><li><a href="/read/golf-compe-kaihi-riyozei-keisan">ゴルフコンペの会費と利用税</a></li><li><a href="/read/dosei-kaiso-kaden-seisan-taiyo-nensu">同棲解消の家電の精算</a></li><li><a href="/read/mochiyori-party-warikan-seisan">持ち寄りパーティーの精算</a></li><li><a href="/read/nijikai-kaihi-sonekibunki-table">二次会の会費の損益分岐</a></li></ul></details></li>
+        <li><details class="theme"><summary>年収の壁2026：税と社会保険の計算（6本）</summary><p class="tp">まとめは</p><ul><li><a href="/read/nenshu-no-kabe-2026-ichiran-hayami">年収の壁2026の一覧表</a></li><li><a href="/read/jikyu-shukan-jikan-nenshu-kabe-hayami">時給と週の時間の早見表</a></li><li><a href="/read/shuu20jikan-shakai-hoken-tedori-jikyu-betsu">週20時間の手取り</a></li><li><a href="/read/daigakusei-baito-tokutei-shinzoku-oya-shotokuzei">大学生と親の所得税</a></li><li><a href="/read/haigusha-tokubetsu-koujo-r8-otto-kiraku-hyo">配偶者控除の早見表</a></li><li><a href="/read/shotokuzei-r7-r8-nenshu-betsu-hikaku">所得税は年収別にいくら減るか</a></li></ul></details></li>
+        <li><details class="theme"><summary>医療費控除の計算と手続き（6本）</summary><p class="tp">まとめは</p><ul><li><a href="/read/iryohi-koujo-modoru-kingaku-hayami">いくら戻るかの早見表</a></li><li><a href="/read/iryohi-koujo-ashikiri-5percent-kyuyo">足切りは10万円か5%か</a></li><li><a href="/read/iryohi-koujo-tsuuin-kotsuhi-hantei">通院の交通費</a></li><li><a href="/read/iryohi-koujo-shihanyaku-selfmedication-hikaku">市販薬とセルフメディケーション</a></li><li><a href="/read/iryohi-koujo-fuufu-dochira-ga-tokuka">共働き夫婦はどちらが得か</a></li><li><a href="/read/iryohi-koujo-taishou-taishougai-ichiran">対象・対象外の一覧</a></li></ul></details></li>
+        <li><details class="theme"><summary>学習ツールを作って分かったこと（5本）</summary><ul><li><a href="/read/lessons-building-apps">UIの失敗5つ</a></li><li><a href="/read/keep-going-system">続く仕組みの作り方</a></li></ul></details></li>
+        <li><details class="theme"><summary>暮らしと小さな店の手続き（4本）</summary><ul><li><a href="/read/akiya-kaitai-baikyaku">空き家の解体と売却の順番</a></li><li><a href="/read/pos-regi-kojinten">POSレジを選ぶ前に決めること</a></li></ul></details></li>
+        <li><details class="theme"><summary>ランニングのペース表・換算・数値の目安（17本）</summary><p class="tp">まとめは</p><ul><li><a href="/read/running-pace-conversion-table">ペース換算表</a></li><li><a href="/read/max-heart-rate-220-vs-tanaka">最大心拍数の計算式</a></li><li><a href="/read/running-cadence-step-length-table">ピッチと歩幅</a></li><li><a href="/read/running-calorie-mets-table">消費カロリー</a></li><li><a href="/read/10km-pace-goal-gap-table">10km</a></li><li><a href="/read/half-marathon-pace-table">ハーフマラソン</a></li><li><a href="/read/marathon-pace-table-sub4">サブ4・4.5・5</a></li><li><a href="/read/treadmill-speed-pace-conversion">トレッドミル</a></li><li><a href="/read/10km-to-marathon-predicted-time">10kmからフルの予想</a></li><li><a href="/read/vdot-equivalent-race-time-table">VDOT換算表</a></li><li><a href="/read/karvonen-target-heart-rate-table">カルボーネン法の目標心拍数</a></li><li><a href="/read/marathon-gel-carbs-per-hour-table">ジェルの糖質量</a></li><li><a href="/read/running-10-percent-rule-weekly-distance">10%ルール</a></li><li><a href="/read/marathon-race-prep-numbers-calendar">マラソン本番までの数字カレンダー</a></li><li><a href="/read/marathon-taper-weekly-distance-table">テーパリングの距離表</a></li><li><a href="/read/marathon-carb-loading-grams-rice-table">カーボローディングの量</a></li><li><a href="/read/running-sweat-rate-water-intake-table">発汗量と水分補給</a></li></ul></details></li>
       </ul>
     </div>
 
     <ul class="post-list">
       <li>
         <a href="/read/wedding-hiyo-ryoke-warikan-zouyo-zei">
-          <img class="pimg" src="/read/img/wedding-hiyo-ryoke-warikan-zouyo-zei/hero_own.webp" width="1440" height="823" alt="">
+          <img class="pimg" src="/read/img/wedding-hiyo-ryoke-warikan-zouyo-zei/thumb_own.webp" width="320" height="180" alt="">
           <span class="t">結婚式費用の両家の割り勘、折半と人数比では何万円違うか（親の援助と贈与税つき）</span>
           <span class="d">結婚式の費用を両家で分ける計算。総額320万円・新郎側30人・新婦側20人で、折半は160万円ずつ、人数比なら192万円と128万円、料理だけ人数比なら174万円と146万円。親の援助の贈与税は国税庁の速算表で計算。</span>
           <span class="m">2026年11月29日</span>
@@ -74,7 +94,7 @@
       </li>
       <li>
         <a href="/read/kaigai-ryoko-card-tatekae-warikan-tesuryo">
-          <img class="pimg" src="/read/img/kaigai-ryoko-card-tatekae-warikan-tesuryo/hero_own.webp" width="1440" height="825" alt="">
+          <img class="pimg" src="/read/img/kaigai-ryoko-card-tatekae-warikan-tesuryo/thumb_own.webp" width="320" height="180" alt="">
           <span class="t">友達と海外旅行で立て替えた分の割り勘、カードの手数料は誰が持つか</span>
           <span class="d">海外旅行で1人がカードで立て替えた分を割る計算。4人・1,000ドル・1ドル150円で、手数料3.63%なら請求155,445円・1人38,870円、1.63%なら1人38,120円。手数料の持ち方とレート変動の表つき。</span>
           <span class="m">2026年11月29日</span>
@@ -82,7 +102,7 @@
       </li>
       <li>
         <a href="/read/tatekae-kaishu-jiko-shogaku-sosho-warikan">
-          <img class="pimg" src="/read/img/tatekae-kaishu-jiko-shogaku-sosho-warikan/hero_own.webp" width="1440" height="1006" alt="">
+          <img class="pimg" src="/read/img/tatekae-kaishu-jiko-shogaku-sosho-warikan/thumb_own.webp" width="320" height="180" alt="">
           <span class="t">立て替えたお金が返ってこない、時効は何年で少額訴訟の手数料はいくらか</span>
           <span class="d">割り勘で立て替えたお金が返ってこないときの、時効と少額訴訟の費用。債権の時効は5年（民法166条）、訴え提起手数料は10万円まで1,000円で、12,000円の立替なら8.3%。催告・裁判上の請求・承認の表つき。</span>
           <span class="m">2026年11月29日</span>
@@ -90,7 +110,7 @@
       </li>
       <li>
         <a href="/read/torihikisaki-kaishoku-warikan-ichiman-en-keihi">
-          <img class="pimg" src="/read/img/torihikisaki-kaishoku-warikan-ichiman-en-keihi/hero_own.webp" width="1440" height="703" alt="">
+          <img class="pimg" src="/read/img/torihikisaki-kaishoku-warikan-ichiman-en-keihi/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">取引先との会食の割り勘と領収書、1人1万円以下の判定は何人で割るのか</span>
           <span class="d">取引先との会食を、1人1万円以下で交際費から外す判定。5人で税込55,000円なら、税込経理は1人11,000円で超過、税抜経理は10,000円で以下。割り勘で割る人数を数える際の税理士3人の回答の違いと、保存する5項目。</span>
           <span class="m">2026年11月29日</span>
@@ -98,7 +118,7 @@
       </li>
       <li>
         <a href="/read/jutaku-atamakin-mochibun-warikan-zouyo">
-          <img class="pimg" src="/read/img/jutaku-atamakin-mochibun-warikan-zouyo/hero_own.webp" width="1440" height="823" alt="">
+          <img class="pimg" src="/read/img/jutaku-atamakin-mochibun-warikan-zouyo/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">家の頭金を片方が出したとき、登記の持分は折半でよいか（贈与税の計算つき）</span>
           <span class="d">夫婦・カップルで家を買うときの頭金と登記の持分。物件4,000万円・Aさん2,400万円・Bさん1,600万円なら負担は3対2。半々で登記すると差の400万円が贈与にあたり、一般税率で贈与税は33.5万円。国税庁No.4411と速算表で計算。</span>
           <span class="m">2026年11月29日</span>
@@ -106,7 +126,7 @@
       </li>
       <li>
         <a href="/read/sogi-hiyo-kyodai-warikan-kodens-hiritsu">
-          <img class="pimg" src="/read/img/sogi-hiyo-kyodai-warikan-kodens-hiritsu/hero_own.webp" width="1440" height="739" alt="">
+          <img class="pimg" src="/read/img/sogi-hiyo-kyodai-warikan-kodens-hiritsu/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">親の葬儀費用は兄弟でどう割るか、香典と香典返しの扱いと相続税の違い</span>
           <span class="d">親の葬儀費用を兄弟で分ける計算。葬儀150万円・香典返し20万円・香典50万円なら割る額は120万円で、兄弟2人が法定相続分で60万円ずつ。喪主負担説との違いと、相続税で引ける葬式費用（国税庁No.4129）を整理。</span>
           <span class="m">2026年11月29日</span>
@@ -114,7 +134,7 @@
       </li>
       <li>
         <a href="/read/nenshu-no-kabe-2026-ichiran-hayami">
-          <img class="pimg" src="/read/img/nenshu-no-kabe-2026-ichiran-hayami/hero_own.webp" width="1440" height="1339" alt="">
+          <img class="pimg" src="/read/img/nenshu-no-kabe-2026-ichiran-hayami/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">年収の壁2026の一覧表：所得税と社会保険の壁を、年収・月額・条件で並べた</span>
           <span class="d">2026年11月29日時点の年収の壁を一覧にしました。106万円の壁は2026年10月に撤廃され、週20時間が基準に。所得税は136万円・159万円・178万円、健康保険の扶養は130万円・150万円（19〜22歳）。</span>
           <span class="m">2026年11月29日</span>
@@ -122,7 +142,7 @@
       </li>
       <li>
         <a href="/read/jikyu-shukan-jikan-nenshu-kabe-hayami">
-          <img class="pimg" src="/read/img/jikyu-shukan-jikan-nenshu-kabe-hayami/hero_own.webp" width="1440" height="1282" alt="">
+          <img class="pimg" src="/read/img/jikyu-shukan-jikan-nenshu-kabe-hayami/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">時給と週の労働時間で見る年収の壁：週20時間・130万円の早見表</span>
           <span class="d">年収106万円の壁がなくなった2026年、見るのは週の労働時間です。時給と週の時間から年収を出し、130万円・136万円・159万円に届く時間を表にしました。時給1,250円以上なら週20時間で130万円に届く。</span>
           <span class="m">2026年11月29日</span>
@@ -130,7 +150,7 @@
       </li>
       <li>
         <a href="/read/shuu20jikan-shakai-hoken-tedori-jikyu-betsu">
-          <img class="pimg" src="/read/img/shuu20jikan-shakai-hoken-tedori-jikyu-betsu/hero_own.webp" width="1440" height="766" alt="">
+          <img class="pimg" src="/read/img/shuu20jikan-shakai-hoken-tedori-jikyu-betsu/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">週20時間で社会保険に入ると手取りはいくら減る？時給別に計算した表</span>
           <span class="d">106万円の壁が撤廃された2026年10月以降、週20時間で社会保険に入ると手取りはどう変わるか。時給1,100円・1,200円・1,300円で、週19時間と比べて計算。手取りが戻る週の時間と、増える年金の目安も。</span>
           <span class="m">2026年11月29日</span>
@@ -138,7 +158,7 @@
       </li>
       <li>
         <a href="/read/daigakusei-baito-tokutei-shinzoku-oya-shotokuzei">
-          <img class="pimg" src="/read/img/daigakusei-baito-tokutei-shinzoku-oya-shotokuzei/hero_own.webp" width="1440" height="1459" alt="">
+          <img class="pimg" src="/read/img/daigakusei-baito-tokutei-shinzoku-oya-shotokuzei/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">大学生のバイト年収と親の所得税：特定親族特別控除の段階表（令和8年分）</span>
           <span class="d">大学生のバイト年収が159万円を超えると、親の所得税はいくら増えるのか。令和8年分の特定親族特別控除（63万円→197万円でゼロ）を、親の税率別に計算しました。18歳と23歳以上は136万円でゼロになる違いも。</span>
           <span class="m">2026年11月29日</span>
@@ -146,7 +166,7 @@
       </li>
       <li>
         <a href="/read/haigusha-tokubetsu-koujo-r8-otto-kiraku-hyo">
-          <img class="pimg" src="/read/img/haigusha-tokubetsu-koujo-r8-otto-kiraku-hyo/hero_own.webp" width="1440" height="1459" alt="">
+          <img class="pimg" src="/read/img/haigusha-tokubetsu-koujo-r8-otto-kiraku-hyo/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">配偶者控除・配偶者特別控除の早見表（令和8年分）：妻の年収で夫の所得税はいくら変わる？</span>
           <span class="d">令和8年分（2026年分）の配偶者控除・配偶者特別控除の早見表。夫の合計所得900万円以下なら、妻の年収169万円まで控除は満額38万円。夫の税率別に、増える所得税を計算しました。</span>
           <span class="m">2026年11月29日</span>
@@ -154,7 +174,7 @@
       </li>
       <li>
         <a href="/read/shotokuzei-r7-r8-nenshu-betsu-hikaku">
-          <img class="pimg" src="/read/img/shotokuzei-r7-r8-nenshu-betsu-hikaku/hero_own.webp" width="1440" height="1339" alt="">
+          <img class="pimg" src="/read/img/shotokuzei-r7-r8-nenshu-betsu-hikaku/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">令和8年分の所得税は年収別にいくら減る？令和7年分と比べた表（独身・給与だけ）</span>
           <span class="d">令和8年分（2026年分）の基礎控除と給与所得控除の引上げで、所得税は年収別にいくら減るか。独身・給与だけの例で、令和7年分と比べて計算。社会保険料を仮定すると、いちばん減るのは年収約526万〜665万円で約3.7万円。</span>
           <span class="m">2026年11月29日</span>
@@ -162,7 +182,7 @@
       </li>
       <li>
         <a href="/read/rentacar-warikan-menseki-untenshu">
-          <img class="pimg" src="/read/img/rentacar-warikan-menseki-untenshu/hero_own.webp" width="1440" height="741" alt="">
+          <img class="pimg" src="/read/img/rentacar-warikan-menseki-untenshu/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">レンタカーの割り勘、免責補償や運転者の扱いまで入れて4人・2日間で計算した</span>
           <span class="d">レンタカーを4人で2日間借りた費用30,840円を、運転者の扱い3通りで割りました。トヨタレンタカー公式の料金・免責補償・NOC20,000円の数字つき。全員同額は1人7,710円。</span>
           <span class="m">2026年11月29日</span>
@@ -170,7 +190,7 @@
       </li>
       <li>
         <a href="/read/paypay-warikan-group-shiharai-keisha-hasu">
-          <img class="pimg" src="/read/img/paypay-warikan-group-shiharai-keisha-hasu/hero_own.webp" width="1440" height="720" alt="">
+          <img class="pimg" src="/read/img/paypay-warikan-group-shiharai-keisha-hasu/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">PayPayのグループ支払いで傾斜割り勘、8人・38,500円の端数と辞退者の扱いを計算した</span>
           <span class="d">PayPayのグループ支払いで傾斜割り勘をすると、端数はいくら出るか。8人・38,500円で1円単位と100円切り上げを比べ、公式ヘルプの設定後は金額変更不可・キャンセル時の残高も確認しました。</span>
           <span class="m">2026年11月29日</span>
@@ -178,7 +198,7 @@
       </li>
       <li>
         <a href="/read/costco-warikan-kaiin-hitori-ga-harau">
-          <img class="pimg" src="/read/img/costco-warikan-kaiin-hitori-ga-harau/hero_own.webp" width="1440" height="718" alt="">
+          <img class="pimg" src="/read/img/costco-warikan-kaiin-hitori-ga-harau/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">コストコの割り勘、払えるのは会員だけ。3人18,600円のカートを3通りで精算した</span>
           <span class="d">コストコで友達と買い物をした割り勘の精算を、会員規約で確かめて計算しました。購入は会員に限る・同伴者は2名まで。3人18,600円のカートで、全員同額と品物ごとの差は1,110円。</span>
           <span class="m">2026年11月29日</span>
@@ -186,7 +206,7 @@
       </li>
       <li>
         <a href="/read/couple-ryoko-warikan-tedori-hi-tantou">
-          <img class="pimg" src="/read/img/couple-ryoko-warikan-tedori-hi-tantou/hero_own.webp" width="1440" height="861" alt="">
+          <img class="pimg" src="/read/img/couple-ryoko-warikan-tedori-hi-tantou/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">カップル旅行の割り勘、手取り30万円と20万円で折半・手取りの比・担当制を計算した</span>
           <span class="d">カップルの1泊2日・68,000円の旅行を、折半・手取りの比・担当制・残り同額で分けて比べました。手取り30万円と20万円なら、折半の負担は11.3%と17.0%。交互払いの累計差も計算。</span>
           <span class="m">2026年11月29日</span>
@@ -194,7 +214,7 @@
       </li>
       <li>
         <a href="/read/roomshare-hikari-netsu-kotei-juryo-wake">
-          <img class="pimg" src="/read/img/roomshare-hikari-netsu-kotei-juryo-wake/hero_own.webp" width="1440" height="621" alt="">
+          <img class="pimg" src="/read/img/roomshare-hikari-netsu-kotei-juryo-wake/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ルームシェアの光熱費、基本料金は折半・使った分は在宅日数で割ると何円違うか</span>
           <span class="d">ルームシェアの光熱費を、請求書の固定（基本料金）と使った分に分けて計算しました。月21,300円・2人で、在宅20日と8日なら人数割りは10,650円ずつ、固定折半＋在宅比は13,550円と7,760円。</span>
           <span class="m">2026年11月29日</span>
@@ -202,7 +222,7 @@
       </li>
       <li>
         <a href="/read/bounenkai-dotakyan-cancel-ryo-kaihi-wakekata">
-          <img class="pimg" src="/read/img/bounenkai-dotakyan-cancel-ryo-kaihi-wakekata/hero_own.webp" width="1440" height="859" alt="">
+          <img class="pimg" src="/read/img/bounenkai-dotakyan-cancel-ryo-kaihi-wakekata/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">忘年会のドタキャンのキャンセル料、誰がいくら払う？12人・3人欠席で3通りに計算した</span>
           <span class="d">忘年会の当日に3人が欠席して、店が全額を請求したとき、出席者の上乗せは1,670円。12人・5,000円のコースで、出席者で割る・欠席者に請求・幹事が持つの3通りと、請求30%・50%の表を計算。</span>
           <span class="m">2026年11月29日</span>
@@ -210,7 +230,7 @@
       </li>
       <li>
         <a href="/read/iryohi-koujo-modoru-kingaku-hayami">
-          <img class="pimg" src="/read/img/iryohi-koujo-modoru-kingaku-hayami/hero_own.webp" width="1440" height="1099" alt="">
+          <img class="pimg" src="/read/img/iryohi-koujo-modoru-kingaku-hayami/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">医療費控除でいくら戻る？控除額と戻る額の早見表（令和8年分・年末までにやること）</span>
           <span class="d">医療費控除でいくら戻るかを、医療費の合計と所得税率ごとの早見表にしました。足切り10万円で医療費30万円なら、所得税率5%で約3万円、20%で約6万円（所得税の還付と住民税の軽減の合計）。年末までにやること、手続き、詳しい5記事への入口つき。</span>
           <span class="m">2026年11月28日</span>
@@ -218,7 +238,7 @@
       </li>
       <li>
         <a href="/read/iryohi-koujo-ashikiri-5percent-kyuyo">
-          <img class="pimg" src="/read/img/iryohi-koujo-ashikiri-5percent-kyuyo/hero_own.webp" width="1440" height="1099" alt="">
+          <img class="pimg" src="/read/img/iryohi-koujo-ashikiri-5percent-kyuyo/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">医療費控除の足切りは10万円か5%か：給与収入約297万円未満の早見表（令和8年分）</span>
           <span class="d">医療費控除の足切りは、総所得金額等が200万円未満なら10万円でなく5%です。給与収入ごとの足切り額を令和8年分の速算式で計算し、早見表にしました。</span>
           <span class="m">2026年11月28日</span>
@@ -226,7 +246,7 @@
       </li>
       <li>
         <a href="/read/iryohi-koujo-tsuuin-kotsuhi-hantei">
-          <img class="pimg" src="/read/img/iryohi-koujo-tsuuin-kotsuhi-hantei/hero_own.webp" width="1440" height="1195" alt="">
+          <img class="pimg" src="/read/img/iryohi-koujo-tsuuin-kotsuhi-hantei/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">医療費控除の通院の交通費：電車・バス・タクシー・自家用車の判定表</span>
           <span class="d">医療費控除で通院の交通費が対象になるかを、国税庁の記載をもとに表にしました。電車・バスは対象、タクシーは原則対象外、自家用車のガソリン代と駐車場代は対象外。年間の目安も計算。</span>
           <span class="m">2026年11月28日</span>
@@ -234,7 +254,7 @@
       </li>
       <li>
         <a href="/read/iryohi-koujo-shihanyaku-selfmedication-hikaku">
-          <img class="pimg" src="/read/img/iryohi-koujo-shihanyaku-selfmedication-hikaku/hero_own.webp" width="1440" height="792" alt="">
+          <img class="pimg" src="/read/img/iryohi-koujo-shihanyaku-selfmedication-hikaku/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">市販薬は医療費控除とセルフメディケーション税制のどちらで申告？金額別の有利不利の表</span>
           <span class="d">市販薬の申告は、通常の医療費控除かセルフメディケーション税制かの選択です。医療費の合計と市販薬の額ごとに、どちらが有利かを表と式にしました（国税庁No.1120・No.1129）。</span>
           <span class="m">2026年11月28日</span>
@@ -242,7 +262,7 @@
       </li>
       <li>
         <a href="/read/iryohi-koujo-fuufu-dochira-ga-tokuka">
-          <img class="pimg" src="/read/img/iryohi-koujo-fuufu-dochira-ga-tokuka/hero_own.webp" width="1440" height="859" alt="">
+          <img class="pimg" src="/read/img/iryohi-koujo-fuufu-dochira-ga-tokuka/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">共働き夫婦の医療費控除はどちらが得か：税率と足切りで計算した表</span>
           <span class="d">共働き夫婦の医療費控除は、実際に支払った人が受けます。夫婦の足切りと税率で税金が軽くなる額を計算し、どちらが支払うと得かの分かれ目を表にしました。2人で分けて払うと損になる理由も。</span>
           <span class="m">2026年11月28日</span>
@@ -250,7 +270,7 @@
       </li>
       <li>
         <a href="/read/iryohi-koujo-taishou-taishougai-ichiran">
-          <img class="pimg" src="/read/img/iryohi-koujo-taishou-taishougai-ichiran/hero_own.webp" width="1440" height="1244" alt="">
+          <img class="pimg" src="/read/img/iryohi-koujo-taishou-taishougai-ichiran/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">医療費控除で対象になるもの・ならないものの一覧表（薬・歯・施術・付添・器具）</span>
           <span class="d">医療費控除の対象・対象外を、国税庁No.1122・1124・1126・1128の記載から一覧表にしました。風邪薬は対象、ビタミン剤は対象外、必要な子どもの矯正は対象、容貌の美化は対象外。書かれていない項目も整理。</span>
           <span class="m">2026年11月28日</span>
@@ -258,7 +278,7 @@
       </li>
       <li>
         <a href="/read/marathon-race-prep-numbers-calendar">
-          <img class="pimg" src="/read/img/marathon-race-prep-numbers-calendar/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/marathon-race-prep-numbers-calendar/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">フルマラソン本番までの数字カレンダー：体重60kg・サブ4の例で、練習・糖質・補給・水分をまとめた</span>
           <span class="d">フルマラソンの本番前の数字を、体重60kg・ピーク週60km・サブ4の例で1つの表にしました。最後の2週は45kmと26km、3日前からの炭水化物は1日480〜600g、当日のジェルは8本、飲む量は発汗量から。</span>
           <span class="m">2026年11月25日</span>
@@ -266,7 +286,7 @@
       </li>
       <li>
         <a href="/read/marathon-taper-weekly-distance-table">
-          <img class="pimg" src="/read/img/marathon-taper-weekly-distance-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/marathon-taper-weekly-distance-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">マラソンのテーパリング、ピーク週60kmなら最後の2週は何km？研究の要旨から作った表</span>
           <span class="d">マラソンのテーパリングは2週間で練習量を41〜60%減が最適とされました（メタ分析の要旨）。ピーク週40〜100kmごとの最後の2週の距離、走る日数の下限、期待できる短縮幅を表にしました。</span>
           <span class="m">2026年11月25日</span>
@@ -274,7 +294,7 @@
       </li>
       <li>
         <a href="/read/marathon-carb-loading-grams-rice-table">
-          <img class="pimg" src="/read/img/marathon-carb-loading-grams-rice-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/marathon-carb-loading-grams-rice-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">マラソンのカーボローディング、体重60kgなら何g？ご飯・パスタ・バナナの量に直した表</span>
           <span class="d">マラソンのカーボローディングは、積む目的なら1日8〜10g/kg。体重別のグラム、ご飯の杯数、炭水化物100gに必要な食品の量を、成分表の値と研究の要旨から計算しました。</span>
           <span class="m">2026年11月25日</span>
@@ -282,7 +302,7 @@
       </li>
       <li>
         <a href="/read/running-sweat-rate-water-intake-table">
-          <img class="pimg" src="/read/img/running-sweat-rate-water-intake-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/running-sweat-rate-water-intake-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">マラソンの水分補給は1時間に何ml？体重差から発汗量を出し、2%以内の飲む量を計算した</span>
           <span class="d">マラソンの水分補給の量は、走る前後の体重差＋飲んだ量で出した発汗量から決めます。体重60kg・4時間なら不足は毎時300mlまで。給水所で飲める量の表つき（ACSM 2007の要旨にもとづく）。</span>
           <span class="m">2026年11月25日</span>
@@ -290,7 +310,7 @@
       </li>
       <li>
         <a href="/read/mochiyori-party-warikan-seisan">
-          <img class="pimg" src="/read/img/mochiyori-party-warikan-seisan/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/mochiyori-party-warikan-seisan/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">持ち寄りパーティーの割り勘、買ってきた物の値段が違うときの精算を3通りで計算</span>
           <span class="d">持ち寄りパーティーの割り勘を、6人・総額13,900円の例で3通り計算しました。全員同額は1人2,317円、酒代を飲む人だけで割ると飲まない人は1,617円。誰がいくら送るかの表つき。</span>
           <span class="m">2026年11月25日</span>
@@ -298,7 +318,7 @@
       </li>
       <li>
         <a href="/read/nijikai-kaihi-sonekibunki-table">
-          <img class="pimg" src="/read/img/nijikai-kaihi-sonekibunki-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/nijikai-kaihi-sonekibunki-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">結婚式二次会の会費、出席が減ると赤字はいくら？出席人数ごとの損益分岐の表</span>
           <span class="d">結婚式二次会の会費を、飲食4,000円/人＋固定費10万円の例で計算しました。会費6,000円は出席50人で収支ゼロ、40人で2万円の赤字。男女差をつけたときの平均会費、相場の数字つき。</span>
           <span class="m">2026年11月25日</span>
@@ -306,7 +326,7 @@
       </li>
       <li>
         <a href="/read/hogen-ctr-by-position">
-          <img class="pimg" src="/read/img/hogen-ctr-by-position/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/hogen-ctr-by-position/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
           <span class="t">同じ検索順位でもクリック率が3倍違った。方言サイト34ページの28日を数えた（実測）</span>
           <span class="d">自作の方言変換サイトの34ページについて、検索順位とクリック率を28日分並べました。同じ6位台でも2.6%と9.0%に分かれ、8位より下では1%台に落ちます。表と図にしました。</span>
           <span class="m">2026年11月24日</span>
@@ -314,7 +334,7 @@
       </li>
       <li>
         <a href="/read/vdot-equivalent-race-time-table">
-          <img class="pimg" src="/read/img/vdot-equivalent-race-time-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/vdot-equivalent-race-time-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">VDOT換算表：5kmのタイムから10km・ハーフ・フルの目安を計算した（Riegel式との差つき）</span>
           <span class="d">5kmのタイムからVDOTを計算し、10km・ハーフ・フルの目安を表にしました。5kmが25分ならVDOTは38.3で、フルは3時間57分55秒。Riegel式との差は5kmが遅いほど開きます。</span>
           <span class="m">2026年11月23日</span>
@@ -322,7 +342,7 @@
       </li>
       <li>
         <a href="/read/karvonen-target-heart-rate-table">
-          <img class="pimg" src="/read/img/karvonen-target-heart-rate-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/karvonen-target-heart-rate-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">カルボーネン法の目標心拍数表：年齢×安静時心拍で50〜80%を計算した</span>
           <span class="d">カルボーネン法の目標心拍数を、年齢と安静時心拍の組み合わせで計算しました。40歳・安静時60の70%は144拍で、最大心拍の70%より18拍高くなります。健康長寿ネットの脈拍表との突き合わせつき。</span>
           <span class="m">2026年11月23日</span>
@@ -330,7 +350,7 @@
       </li>
       <li>
         <a href="/read/marathon-gel-carbs-per-hour-table">
-          <img class="pimg" src="/read/img/marathon-gel-carbs-per-hour-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/marathon-gel-carbs-per-hour-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">マラソンのジェル補給は何本？完走時間別の糖質量と本数を計算した</span>
           <span class="d">マラソンのジェルの本数を、研究の要旨の「1時間あたり30〜60g」から計算しました。完走4時間・45g/時間なら総量180gで、25gのジェル8本。5kmごとに取ると、サブ3では約70g/時間です。</span>
           <span class="m">2026年11月23日</span>
@@ -338,7 +358,7 @@
       </li>
       <li>
         <a href="/read/running-10-percent-rule-weekly-distance">
-          <img class="pimg" src="/read/img/running-10-percent-rule-weekly-distance/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/running-10-percent-rule-weekly-distance/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ランニングの10%ルールの根拠は？研究の要旨と、何週で距離が伸びるかの表</span>
           <span class="d">ランニングの10%ルール（週間走行距離は前週比10%まで）を調べた研究を、PubMedの要旨で読みました。10%ルールの計画の故障率は20.8%で、標準計画の20.3%と同じ。10%ずつ増やすと何週かかるかの表つき。</span>
           <span class="m">2026年11月23日</span>
@@ -346,7 +366,7 @@
       </li>
       <li>
         <a href="/read/golf-compe-kaihi-riyozei-keisan">
-          <img class="pimg" src="/read/img/golf-compe-kaihi-riyozei-keisan/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/golf-compe-kaihi-riyozei-keisan/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ゴルフコンペの会費の計算：利用税の非課税（70歳以上）がいると、会費はどう分ける？</span>
           <span class="d">ゴルフコンペの会費を、プレー費・利用税・パーティー代・賞品代の内訳で計算しました。70歳以上が2人いる12人なら、会費を同額にすると100円切り上げで400円、1,000円切り上げで10,000円余ります。</span>
           <span class="m">2026年11月23日</span>
@@ -354,7 +374,7 @@
       </li>
       <li>
         <a href="/read/dosei-kaiso-kaden-seisan-taiyo-nensu">
-          <img class="pimg" src="/read/img/dosei-kaiso-kaden-seisan-taiyo-nensu/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/dosei-kaiso-kaden-seisan-taiyo-nensu/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">同棲解消の家電、どう精算する？耐用年数で残る価値を計算し、4通りで比べた</span>
           <span class="d">同棲を解消するときの家電・家具の精算を、耐用年数で残る価値を出して4通りで計算しました。同棲2年・8品（購入合計482,000円）の例では、BがAに払う額は10,750円〜62,000円に分かれます。</span>
           <span class="m">2026年11月23日</span>
@@ -362,7 +382,7 @@
       </li>
       <li>
         <a href="/read/max-heart-rate-220-vs-tanaka">
-          <img class="pimg" src="/read/img/max-heart-rate-220-vs-tanaka/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/max-heart-rate-220-vs-tanaka/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">最大心拍数は「220−年齢」でいい？田中式（208−0.7×年齢）との差を20〜70歳で計算</span>
           <span class="d">最大心拍数の「220−年齢」と田中式「208−0.7×年齢」を、20歳から70歳まで並べて計算しました。2つは40歳で一致し、70歳では9拍ひらきます。市民ランナー180人の測定研究も紹介します。</span>
           <span class="m">2026年11月23日</span>
@@ -370,7 +390,7 @@
       </li>
       <li>
         <a href="/read/running-cadence-step-length-table">
-          <img class="pimg" src="/read/img/running-cadence-step-length-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/running-cadence-step-length-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ランニングのピッチと歩幅の換算表：ペース別に、ピッチ170・180なら1歩は何cmか</span>
           <span class="d">ランニングのペース別に、ピッチ160〜190のときの1歩の距離（歩幅）を表にしました。6分00秒/kmなら、ピッチ180で93cm。ピッチを5%・10%上げたときの歩幅と、膝の負担を調べた研究も紹介します。</span>
           <span class="m">2026年11月23日</span>
@@ -378,7 +398,7 @@
       </li>
       <li>
         <a href="/read/running-calorie-mets-table">
-          <img class="pimg" src="/read/img/running-calorie-mets-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/running-calorie-mets-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ランニングの消費カロリー計算表：ペース別・体重別。2024年改訂のメッツ表の値で</span>
           <span class="d">ランニングの消費カロリーを、2024年改訂のメッツ表の値で、ペース別・体重別に計算しました。体重60kgで10km走ると、ペースが違っても約530〜590kcal。1.05を掛ける式との差も確かめています。</span>
           <span class="m">2026年11月23日</span>
@@ -386,7 +406,7 @@
       </li>
       <li>
         <a href="/read/bbq-warikan-kodomo-kansan">
-          <img class="pimg" src="/read/img/bbq-warikan-kodomo-kansan/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/bbq-warikan-kodomo-kansan/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">バーベキューの割り勘、子どもは何人分で数える？小学生・未就学児の4通りの計算</span>
           <span class="d">バーベキューの割り勘で、子どもの数え方を4通りで計算しました。総額4万円・大人4人・小学生2人・未就学児2人なら、小学生2人の家族は2万円〜2万4,000円、未就学児2人の家族は1万6,000円〜2万円です。</span>
           <span class="m">2026年11月23日</span>
@@ -394,7 +414,7 @@
       </li>
       <li>
         <a href="/read/bounenkai-kaihi-keihin-keisan">
-          <img class="pimg" src="/read/img/bounenkai-kaihi-keihin-keisan/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/bounenkai-kaihi-keihin-keisan/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">忘年会の会費の計算：コース代・景品・幹事無料を足すと1人いくら？人数別の表</span>
           <span class="d">忘年会の会費を、コース代・景品代・幹事無料の上乗せから計算する式と、人数別の表です。コース代4,500円・景品500円・幹事無料なら、10人で5,600円、30人で5,200円。100円切り上げの余りも確かめています。</span>
           <span class="m">2026年11月23日</span>
@@ -402,7 +422,7 @@
       </li>
       <li>
         <a href="/read/dosei-shokihiyo-shikikin-modoru-bun">
-          <img class="pimg" src="/read/img/dosei-shokihiyo-shikikin-modoru-bun/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/dosei-shokihiyo-shikikin-modoru-bun/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">同棲の初期費用の分け方：戻る敷金と、戻らない礼金・仲介手数料を分けて計算</span>
           <span class="d">同棲の初期費用55万円（家賃10万円）のうち、戻る可能性があるのは敷金の10万円だけ。折半で払っても、敷金が名義人だけに返ると実質の負担は10万円ちがいます。民法と告示で確かめた分け方の計算です。</span>
           <span class="m">2026年11月23日</span>
@@ -410,7 +430,7 @@
       </li>
       <li>
         <a href="/read/running-pace-conversion-table">
-          <img class="pimg" src="/read/img/running-pace-conversion-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/running-pace-conversion-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ランニングのペース換算表：1kmのペースから5km・10km・ハーフ・フルのタイムと時速</span>
           <span class="d">1kmのペースを3分30秒から8分00秒まで並べ、5km・10km・ハーフ・フルのタイムと時速を一覧にしました。ペースを10秒縮めると各距離で何分縮むかも計算しています。</span>
           <span class="m">2026年11月23日</span>
@@ -418,7 +438,7 @@
       </li>
       <li>
         <a href="/read/10km-pace-goal-gap-table">
-          <img class="pimg" src="/read/img/10km-pace-goal-gap-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/10km-pace-goal-gap-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">10kmのタイムを縮めるには、1kmを何秒速くする？50分・45分を切る逆算と400mのラップ</span>
           <span class="d">10kmで1分縮めるには1kmを6秒速くします。目標別の1kmのペース・5km通過・400mトラックのラップと、50分切り・45分切りに必要なペースを表にしました。</span>
           <span class="m">2026年11月23日</span>
@@ -426,7 +446,7 @@
       </li>
       <li>
         <a href="/read/treadmill-speed-pace-conversion">
-          <img class="pimg" src="/read/img/treadmill-speed-pace-conversion/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/treadmill-speed-pace-conversion/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">トレッドミルの時速とペースの換算表：傾斜1%の根拠の研究が調べた速度は時速10.5〜18.0km</span>
           <span class="d">トレッドミルの時速を1kmのペースと5km・10kmのタイムに換算した表です。傾斜1%の根拠のJones &amp; Doust（1996年）が、どの速度で調べたのかも要旨から表にしました。</span>
           <span class="m">2026年11月23日</span>
@@ -434,7 +454,7 @@
       </li>
       <li>
         <a href="/read/10km-to-marathon-predicted-time">
-          <img class="pimg" src="/read/img/10km-to-marathon-predicted-time/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/10km-to-marathon-predicted-time/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">10kmの記録からフルマラソンの予想タイム：Riegel式の表と、フルで外れやすい理由</span>
           <span class="d">10kmの記録からハーフとフルの予想タイムを出すRiegel式の換算表です。10km 50分ならフルは3時間50分で、距離比だけだと19分速くなります。市民ランナー2,303人の研究も紹介します。</span>
           <span class="m">2026年11月23日</span>
@@ -442,7 +462,7 @@
       </li>
       <li>
         <a href="/read/kanji-muryo-warikan-extra">
-          <img class="pimg" src="/read/img/kanji-muryo-warikan-extra/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/kanji-muryo-warikan-extra/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">飲み会の幹事を無料にすると、ほかの人はいくら上乗せ？5人〜30人の計算と100円切り上げの余り</span>
           <span class="d">幹事を無料にしたとき、ほかの人がいくら多く払うかを人数別に計算しました。1人4,000円の会計なら10人で444円、20人で211円の上乗せ。100円単位の余りも表にしています。</span>
           <span class="m">2026年11月23日</span>
@@ -450,7 +470,7 @@
       </li>
       <li>
         <a href="/read/roomshare-yachin-heya-no-hirosa">
-          <img class="pimg" src="/read/img/roomshare-yachin-heya-no-hirosa/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/roomshare-yachin-heya-no-hirosa/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ルームシェアの家賃は部屋の広さでいくら変わる？8畳と5畳の差を4通りの割り方で計算</span>
           <span class="d">ルームシェアの家賃を、均等割り・広さ按分など4通りで計算しました。3人・家賃15万円・個室8畳／6畳／5畳なら、8畳と5畳の差は0円〜23,684円です。</span>
           <span class="m">2026年11月23日</span>
@@ -458,7 +478,7 @@
       </li>
       <li>
         <a href="/read/kindle-rank-jump-measured">
-          <img class="pimg" src="/read/img/kindle-rank-jump-measured/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/kindle-rank-jump-measured/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">売れていないのに、Kindle本の順位が30万位から7万位に跳ねた。63日の日次ログで数えた（実測）</span>
           <span class="d">僕のKindle本1冊の総合順位を、2026年9月2日から11月3日まで毎日記録しました。注文0冊のまま、順位が一気に良くなった日が7回あり、そのたびに数日で戻りました。跳ねた回数・幅・戻る速さを表にしました。</span>
           <span class="m">2026年11月19日</span>
@@ -466,7 +486,7 @@
       </li>
       <li>
         <a href="/read/sdxl-nurie-budomari">
-          <img class="pimg" src="/read/img/sdxl-nurie-budomari/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/sdxl-nurie-budomari/thumb_own.webp" width="448" height="252" alt="" loading="lazy" decoding="async">
           <span class="t">ローカルSDXLで塗り絵の線画を234枚作り、使えたのは48枚だった（実測）</span>
           <span class="d">ローカルのStable Diffusion XLで塗り絵の線画を作り、1冊ぶん合計234枚を生成して、本に使えたのは48枚（約2割）でした。回ごとの採用率、落ちた理由、プロンプトを短くしたら採用が1枚から12枚に増えた比較を載せました。</span>
           <span class="m">2026年11月18日</span>
@@ -474,7 +494,7 @@
       </li>
       <li>
         <a href="/read/bouhan-camera-tenpo-jimusho">
-          <img class="pimg" src="/read/img/bouhan-camera-tenpo-jimusho/hero_aigen.webp" width="1280" height="720" alt="" data-aidecor="1" loading="lazy">
+          <img class="pimg" src="/read/img/bouhan-camera-tenpo-jimusho/thumb_aigen.webp" width="320" height="180" alt="" data-aidecor="1" loading="lazy">
           <span class="t">店舗・事務所の防犯カメラ、見積もりの前に決める4つのこと</span>
           <span class="d">防犯カメラを付ける前に、目的・映す場所・録画の置き場所・払い方の4つを決めて見積もりを比べやすくする方法。警察庁の統計と個人情報保護委員会のQ&Aで整理しました。</span>
           <span class="m">2026年11月17日</span>
@@ -545,7 +565,7 @@
       </li>
       <li>
         <a href="/read/half-marathon-pace-table">
-          <img class="pimg" src="/read/img/half-marathon-pace-table/hero_own.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/half-marathon-pace-table/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ハーフマラソンのペース表：目標タイム別の5kmごとの通過と、最後の1.0975km</span>
           <span class="d">ハーフマラソンの目標タイム別に、1kmのペースと5kmごとの通過タイムを一覧にしました。20km地点から先に残る1.0975kmの時間と、21kmで割るとゴールが25〜42秒遅れることも計算で確かめています。</span>
           <span class="m">2026年11月11日</span>
@@ -553,7 +573,7 @@
       </li>
       <li>
         <a href="/read/cf-pages-hide-internal-files">
-          <img class="pimg" src="/read/img/cf-pages-hide-internal-files/hero_aigen.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/cf-pages-hide-internal-files/thumb_aigen.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">Cloudflare Pagesで内部ファイルを404にする方法、6通り試して効いたのは1つ（実測）</span>
           <span class="d">個人で運営する9サイトを点検したら、READMEや運用メモが20ファイル、URLを打てば読める状態でした。Cloudflare Pagesで_redirects・ドット付きフォルダ・無視リストなど6通りを本番で試し、404にできたのはPages Functionsのミドルウェアだけだった記録を、観測日つきで書きます。</span>
           <span class="m">2026年11月10日</span>
@@ -561,7 +581,7 @@
       </li>
       <li>
         <a href="/read/tracking-audit-235-urls">
-          <img class="pimg" src="/read/img/tracking-audit-235-urls/hero_aigen.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/tracking-audit-235-urls/thumb_aigen.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">235ページのGA4計測を全数検査したら、タグ欠落0でも「出口」を測れない面が72あった（実測）</span>
           <span class="d">個人で運営する10サイト・235ページを、GA4タグと計測用JSの有無で全数検査しました（2026年9月）。タグの欠落は0件。ところが、読者がページから出ていくリンクを測れるかで数え直すと、50ページ中11ページと、別のサイトの61ページ全部が測れていませんでした。検査ツール自身の誤判定も含めて記録します。</span>
           <span class="m">2026年11月9日</span>
@@ -569,7 +589,7 @@
       </li>
       <li>
         <a href="/read/kdp-paperback-specs-measured">
-          <img class="pimg" src="/read/img/kdp-paperback-specs-measured/hero_aigen.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/kdp-paperback-specs-measured/thumb_aigen.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">KDPのペーパーバックを自作の組版で入稿した実測：余白・背幅・表紙の数字（A5・62ページ）</span>
           <span class="d">AmazonのKDPで紙の本（A5・62ページ）を自作の組版で出して、販売中になるまでの実測を書きます。余白、背幅3.55mm、表紙305.9×216.35mm、背文字が入れられないページ数の下限を、KDP公式ヘルプの数字と並べ、食い違った点も記録しました。</span>
           <span class="m">2026年11月8日</span>
@@ -577,7 +597,7 @@
       </li>
       <li>
         <a href="/read/affiliate-niche-count-measured">
-          <img class="pimg" src="/read/img/affiliate-niche-count-measured/hero_aigen.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/affiliate-niche-count-measured/thumb_aigen.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">アフィリエイトの「穴場ジャンル」を案件数で探した記録：16カテゴリを6週あけて数え直した（実測）</span>
           <span class="d">ASP横断検索のカテゴリ件数を、2026年9月から11月にかけて16カテゴリ数えました。件数はほとんど動かなかったこと、「案件が少ない」には穴場と市場不在の2種類があったこと、数える前の思い込みが3件ひっくり返ったことを、観測日つきで書きます。</span>
           <span class="m">2026年11月7日</span>
@@ -585,7 +605,7 @@
       </li>
       <li>
         <a href="/read/free-ai-image-tools-same-prompt">
-          <img class="pimg" src="/read/img/free-ai-image-tools-same-prompt/hero_aigen.webp" width="1280" height="720" alt="">
+          <img class="pimg" src="/read/img/free-ai-image-tools-same-prompt/thumb_aigen.webp" width="224" height="126" alt="" loading="lazy" decoding="async">
           <span class="t">ブログの挿絵を無料で作れるAI画像生成、10手段を同じお題で試した（実測）</span>
           <span class="d">記事の挿絵を無料で作るために、AI画像生成の10手段を同じお題で同じ日に試しました。出たのは5手段、手元のPCで動かす方法は約32秒で1枚・回数の上限なし。その後の記事用29枚の採用率と、没になった理由も観測日つきで書きます。</span>
           <span class="m">2026年11月6日</span>
@@ -593,7 +613,7 @@
       </li>
       <li>
         <a href="/read/scheduled-tasks-model-inherit">
-          <img class="pimg" src="/read/img/scheduled-tasks-model-inherit/hero_aigen.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/scheduled-tasks-model-inherit/thumb_aigen.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">AIの予約タスクを約100本回して、週の利用上限を使い切った記録（実測）</span>
           <span class="d">Claudeの予約タスクを約100本動かしていたら、週の利用上限に当たって24.5時間すべて止まりました。原因は、予約タスクが対話で最後に選んだモデルを引き継ぐ仕組みでした。日ごとのモデル内訳と、上限の消費の推移を観測日つきで書きます。</span>
           <span class="m">2026年11月4日</span>
@@ -601,7 +621,7 @@
       </li>
       <li>
         <a href="/read/unindexed-80-to-zero">
-          <img class="pimg" src="/read/img/unindexed-80-to-zero/hero_aigen.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/unindexed-80-to-zero/thumb_aigen.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">「検出 - インデックス未登録」80件が0件になるまでの記録（実測）</span>
           <span class="d">Search Consoleで「検出 - インデックス未登録」が80件たまっていた個人サイトで、原因を全件調べ、内部リンクと登録リクエストで手当てした記録です。1日に69件の登録リクエストが通ったこと、80件が0件になっても「参照元ページ」の表示は変わらなかったことを、観測日つきで書きます。</span>
           <span class="m">2026年11月3日</span>
@@ -609,7 +629,7 @@
       </li>
       <li>
         <a href="/read/nine-sites-search-traffic-share">
-          <img class="pimg" src="/read/img/nine-sites-search-traffic-share/hero_aigen.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/nine-sites-search-traffic-share/thumb_aigen.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">個人で9サイトを運営して、検索クリックの84%は1サイトだった（28日間の実測）</span>
           <span class="d">個人で運営している9つの小さなサイトの検索流入を、Search Consoleで1枚の表に並べました。28日間のクリック130回のうち109回が1サイトに集中し、残り7サイトは合わせて4回でした。数え方の注意と、計測漏れを全数で確かめた記録を観測日つきで書きます。</span>
           <span class="m">2026年11月2日</span>
@@ -617,7 +637,7 @@
       </li>
       <li>
         <a href="/read/kosokudai-warikan-tochu-gesha">
-          <img class="pimg" src="/read/img/kosokudai-warikan-tochu-gesha/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/kosokudai-warikan-tochu-gesha/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">高速代の割り勘、途中で降りる人がいるときは区間ごとに分けて計算した</span>
           <span class="d">4人・往復10,800円の高速代を、全員均等と区間ごとの3通りで計算。途中のICで降りる人がいるときの分け方と、ETC割引の配り直し方、100円単位の端数の余りまで。</span>
           <span class="m">2026年11月1日</span>
@@ -625,7 +645,7 @@
       </li>
       <li>
         <a href="/read/gasolinedai-warikan-nenpi">
-          <img class="pimg" src="/read/img/gasolinedai-warikan-nenpi/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/gasolinedai-warikan-nenpi/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ガソリン代の割り勘、カタログ燃費で計算すると足りない？実燃費を下げた早見表</span>
           <span class="d">往復300km・4人で、カタログ燃費15km/Lなら1人850円、実燃費が2割低いと1,063円。燃費別・単価別の早見表と、燃費を知らなくても精算できる満タン法の手順。</span>
           <span class="m">2026年11月1日</span>
@@ -633,7 +653,7 @@
       </li>
       <li>
         <a href="/read/ga4-self-traffic-measured">
-          <img class="pimg" src="/read/img/ga4-self-traffic-measured/hero_aigen.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/ga4-self-traffic-measured/thumb_aigen.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">個人サイトのGA4、表示回数の17〜42%は本番以外のホストだった（実測）</span>
           <span class="d">自分で運営する2つのサイトのGA4をホスト名ごとに数えたら、開発中の自分のアクセス(localhost)とCloudflareの既定ドメイン(pages.dev)が表示回数の17〜42%を占めていました。除外フィルタを作るときに分かったGA4の仕様も観測日つきで書きます。</span>
           <span class="m">2026年11月1日</span>
@@ -641,7 +661,7 @@
       </li>
       <li>
         <a href="/read/marathon-pace-table-sub4">
-          <img class="pimg" src="/read/img/marathon-pace-table-sub4/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/marathon-pace-table-sub4/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">サブ4・サブ4.5・サブ5のペース表：5kmごとの通過タイムと時速</span>
           <span class="d">フルマラソンのサブ4・サブ4.5・サブ5の1kmペースと時速、5kmごとの通過タイムを一覧に。四捨五入すると目標を超える落とし穴と、前半を速く入ったときに後半へ許されるペースも計算しました。</span>
           <span class="m">2026年10月31日</span>
@@ -649,7 +669,7 @@
       </li>
       <li>
         <a href="/read/renmei-kekkon-iwai">
-          <img class="pimg" src="/read/img/renmei-kekkon-iwai/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/renmei-kekkon-iwai/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">同僚への結婚祝い、連名なら1人いくら？人数別の合計と端数の割り方</span>
           <span class="d">同僚の結婚祝いを連名で贈るときの1人あたりの金額を、調査の数字と人数別の合計表でまとめました。名前の書き方（3人まで・4人以上）と、18,700円を7人で割ったときの端数の扱いも計算しています。</span>
           <span class="m">2026年10月30日</span>
@@ -657,7 +677,7 @@
       </li>
       <li>
         <a href="/read/nomanai-hito-warikan">
-          <img class="pimg" src="/read/img/nomanai-hito-warikan/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/nomanai-hito-warikan/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">飲み会で飲まない人はいくら安くしていい？倍率0.7の根拠を計算</span>
           <span class="d">飲み会の割り勘で、飲まない人をいくら安くするかを4通りで計算。10人・会計45,200円の例で、全員同額・千円引き・0.7倍・各自精算を比べ、0.7倍が飲む人の何杯分に当たるかも出しました。</span>
           <span class="m">2026年10月29日</span>
@@ -665,7 +685,7 @@
       </li>
       <li>
         <a href="/read/drive-warikan-untenshu">
-          <img class="pimg" src="/read/img/drive-warikan-untenshu/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/drive-warikan-untenshu/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">ドライブの割り勘、運転手の負担を4人・往復300kmで3通り計算した</span>
           <span class="d">ドライブのガソリン代・高速代の割り勘を、運転手も同額・半額・無料の3通りで、4人・往復300km・合計11,250円の例で計算。人数が変わったときの同乗者の上乗せ額と、国土交通省のガイドラインが挙げる「実費」の範囲まで。</span>
           <span class="m">2026年10月28日</span>
@@ -681,7 +701,7 @@
       </li>
       <li>
         <a href="/read/search-503-recovery-measured">
-          <img class="pimg" src="/read/img/search-503-recovery-measured/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/search-503-recovery-measured/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">503を出したあとの実測：登録済みが41から111ページに増えた</span>
           <span class="d">自分のサイトでサーバーエラー(503)を出していた時期の前後を、Search Consoleの数字で記録しました。5xxの件数、クロール数、インデックス登録、表示回数の変化と、原因を切り分けられなかった理由まで、観測日つきで書きます。</span>
           <span class="m">2026年10月26日</span>
@@ -737,7 +757,7 @@
       </li>
       <li>
         <a href="/read/pos-regi-kojinten">
-          <img class="pimg" src="/read/img/pos-regi-kojinten/hero_own.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/pos-regi-kojinten/thumb_own.webp" width="320" height="180" alt="" loading="lazy" decoding="async">
           <span class="t">個人店がPOSレジを選ぶ前に決めておく3つのこと</span>
           <span class="d">軽減税率・インボイス・レジ締めの<span style="white-space:nowrap">実務つきの記録。</span></span>
           <span class="m">2026年10月18日</span>
@@ -745,7 +765,7 @@
       </li>
       <li>
         <a href="/read/kintai-excel-to-app">
-          <img class="pimg" src="/read/img/kintai-excel-to-app/hero_aigen.webp" width="1280" height="720" alt="" data-aidecor="1" loading="lazy">
+          <img class="pimg" src="/read/img/kintai-excel-to-app/thumb_aigen.webp" width="320" height="180" alt="" data-aidecor="1" loading="lazy">
           <span class="t">居酒屋10席のシフト表を、Excelから勤怠アプリに移した記録</span>
           <span class="d">保存義務と統計の実数つきの記録。</span>
           <span class="m">2026年10月17日</span>
@@ -753,7 +773,7 @@
       </li>
       <li>
         <a href="/read/ai-subsidy-reality">
-          <img class="pimg" src="/read/img/ai-subsidy-reality/hero_aigen.webp" width="1280" height="720" alt="" data-aidecor="1" loading="lazy">
+          <img class="pimg" src="/read/img/ai-subsidy-reality/thumb_aigen.webp" width="320" height="180" alt="" data-aidecor="1" loading="lazy">
           <span class="t">「AI導入に補助金は使える」と書いてあるものを、公募要領まで全部読んでみた</span>
           <span class="d">個人事業でAIツールを作る側から、補助金の公募要領を4本読んだ記録。対象になる費目とならない費目、交付決定の前に発注してはいけない理由、申請支援をめぐる条文まで。</span>
           <span class="m">2026年9月7日</span>
@@ -761,7 +781,7 @@
       </li>
       <li>
         <a href="/read/keep-going-system">
-          <img class="pimg" src="/read/img/keep-going-system/hero_aigen.webp" width="1280" height="720" alt="" data-aidecor="1" loading="lazy">
+          <img class="pimg" src="/read/img/keep-going-system/thumb_aigen.webp" width="320" height="180" alt="" data-aidecor="1" loading="lazy">
           <span class="t">独学が続かないのは意志のせいじゃない — 続く仕組みの作り方</span>
           <span class="d">「毎日やる」と決めても続かなかった自分が、学習ツールを作る過程でたどり着いた4つの設計。再開コストを下げる、単位を小さくする、選ばせない、記録を見せる。</span>
           <span class="m">2026年8月13日</span>
@@ -769,7 +789,7 @@
       </li>
       <li>
         <a href="/read/lessons-building-apps">
-          <img class="pimg" src="/read/img/lessons-building-apps/hero_aigen.webp" width="1280" height="720" alt="" data-aidecor="1" loading="lazy">
+          <img class="pimg" src="/read/img/lessons-building-apps/thumb_aigen.webp" width="320" height="180" alt="" data-aidecor="1" loading="lazy">
           <span class="t">学習アプリを個人で5つ作って分かった、UIの失敗5つ</span>
           <span class="d">正しい手が「不正解」になるバグ、読む前に消える大事な表示、指で押せないボタン、連打で壊れる処理。実際に出した失敗と、そこから決めたルール。</span>
           <span class="m">2026年8月13日</span>
@@ -777,7 +797,7 @@
       </li>
       <li>
         <a href="/read/no-login-design">
-          <img class="pimg" src="/read/img/no-login-design/hero_own.webp" width="1280" height="720" alt="" data-aidecor="1" loading="lazy" decoding="async">
+          <img class="pimg" src="/read/img/no-login-design/thumb_own.webp" width="320" height="180" alt="" data-aidecor="1" loading="lazy" decoding="async">
           <span class="t">ログイン不要・端末内保存にした理由と、その代償</span>
           <span class="d">登録をなくすと使ってもらいやすい。でもデータは機種変更で消える。個人でデータを預かる責任の重さと、その判断をどう決めたかという話。</span>
           <span class="m">2026年8月13日</span>
@@ -785,7 +805,7 @@
       </li>
       <li>
         <a href="/read/making-questions">
-          <img class="pimg" src="/read/img/making-questions/hero_aigen.webp" width="1280" height="720" alt="" data-aidecor="1" loading="lazy">
+          <img class="pimg" src="/read/img/making-questions/thumb_aigen.webp" width="320" height="180" alt="" data-aidecor="1" loading="lazy">
           <span class="t">学習アプリの問題を自分で作って分かった、いい問題と悪い問題の差</span>
           <span class="d">正解を用意するのは簡単で、間違いを用意するのが難しい。○×問題が答えを漏らす仕組み、解説の書き方、法改正で問題が腐る話。</span>
           <span class="m">2026年8月13日</span>
@@ -793,7 +813,7 @@
       </li>
       <li>
         <a href="/read/one-hand-mobile">
-          <img class="pimg" src="/read/img/one-hand-mobile/hero_own.webp" width="1280" height="720" alt="" data-aidecor="1" loading="lazy">
+          <img class="pimg" src="/read/img/one-hand-mobile/thumb_own.webp" width="320" height="180" alt="" data-aidecor="1" loading="lazy">
           <span class="t">「片手・立ったまま・1分」を前提に作るということ</span>
           <span class="d">スマホ対応を後からやるのではなく、幅375pxから作る。親指の届く範囲、キーボードを出さない工夫、途中で中断される前提の設計。</span>
           <span class="m">2026年8月13日</span>

@@ -26,6 +26,24 @@
 </script>
 <script src="/oc.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"毎日ラボ — 個人で作っている、毎日つづく学習ツール・実用ツール","url":"https://mainichi-lab.com/","inLanguage":"ja","datePublished":"2026-08-02","dateModified":"2026-11-24"}</script>
+<style id="k86-mobile">
+  .quick{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:4px -16px 16px;padding:0 16px 4px;scrollbar-width:none}
+  .quick::-webkit-scrollbar{display:none}
+  .quick a{flex:none;white-space:nowrap;display:inline-flex;align-items:center;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);text-decoration:none;font-weight:700;font-size:.9375rem}
+/* K86(J839) スマホ起点：一覧は「小さな絵＋題名」の横並び（説明文は畳む）にして1画面に5〜6本見えるようにする（従来は1本が約600pxで91本=58画面）。560px以上は従来どおり */
+@media(max-width:559px){
+  .hero .hero-img,.hero-img{aspect-ratio:21/9;height:auto;max-height:200px;object-fit:cover}
+  .svc{display:flex;flex-direction:column}
+  .svc>*{order:3}
+  .svc>.svc-img{order:0;aspect-ratio:21/9;height:auto;max-height:200px;object-fit:cover}
+  .svc>.svc-head{order:1}
+  .svc>a.btn{order:2;align-self:stretch;justify-content:center;text-align:center;min-height:52px;margin:4px 0 14px}
+
+  .post-list li a:has(.pimg){padding:14px 0 14px 128px;min-height:92px}
+  .post-list .pimg{position:absolute;left:0;top:14px;width:112px;height:63px;margin:0;border-radius:8px;box-shadow:none}
+  .post-list .d{display:none}
+}
+</style>
 </head>
 <body>
 <header class="site">
@@ -44,6 +62,14 @@
 
 <main>
   <div class="wrap">
+
+    <nav class="quick" aria-label="ツールへ直行">
+      <a href="https://takken.mainichi-lab.com">🏠 宅建GYM</a>
+      <a href="https://hogen.mainichi-lab.com">🗾 方言ラボ</a>
+      <a href="https://mahjong.mainichi-lab.com">🀄 雀トレ</a>
+      <a href="https://chip.mainichi-lab.com">🃏 ポケチップ</a>
+      <a href="https://meshi.mainichi-lab.com">🍗 トレ飯相棒</a>
+    </nav>
 
     <section class="hero">
       <img class="hero-img" src="/img/home/hero_aigen_640.webp" srcset="/img/home/hero_aigen_640.webp 640w, /img/home/hero_aigen.webp 1024w" sizes="(min-width:720px) 680px, calc(100vw - 32px)" width="1024" height="576" alt="机の上のスマホと付箋とノートのイラスト" fetchpriority="high">
