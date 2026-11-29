@@ -15,24 +15,40 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP"
 img{max-width:100%;height:auto}
 .wrap{max-width:680px;margin:0 auto;padding:0 20px}
 
-/* ---------- header ---------- */
-header.site{padding:34px 0 6px;text-align:center}
-.logo{font-size:1.55rem;font-weight:700;letter-spacing:.02em}
+/* ---------- header ----------
+   2026-11-29 J877（K86 スマホ起点）：375px で 221px→約100px。ロゴ48px＋ナビ1行48px。
+   ナビは「ホーム」をロゴに任せて4項目（幅358px＝375pxに収まる）。広い画面では5項目に戻す。
+   HTML は変えない（CSS のみ）。現在地は太字でなく下線で示す（太字化で幅が動かない）。 */
+header.site{padding:4px 0 0;text-align:center}
+.logo{font-size:1.55rem;font-weight:700;letter-spacing:.02em;line-height:1.2}
 .logo a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;
   min-height:48px;padding:0 6px}
-.tagline{color:var(--sub);font-size:.9rem;margin-top:6px}
-.gnav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:16px;
-  padding-top:14px;border-top:1px solid var(--line)}
-.gnav a{color:var(--sub);font-size:.875rem;text-decoration:none;padding:6px 2px;
-  min-height:48px;display:inline-flex;align-items:center}
-.gnav a:hover,.gnav a[aria-current="page"]{color:var(--accent);font-weight:700}
+.tagline{color:var(--sub);font-size:.875rem;line-height:1.6;margin:0 0 8px;text-wrap:balance;word-break:auto-phrase}
+.gnav{display:flex;flex-wrap:nowrap;justify-content:center;gap:0;margin:0 -20px;
+  padding:0 8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+.gnav::-webkit-scrollbar{display:none}
+.gnav a{color:var(--sub);font-size:.875rem;line-height:1.4;text-decoration:none;padding:0 8px;
+  min-height:48px;display:inline-flex;align-items:center;white-space:nowrap;flex:none}
+.gnav a[href="/"]{display:none}
+.gnav a:hover,.gnav a[aria-current="page"]{color:var(--accent)}
+.gnav a[aria-current="page"]{box-shadow:inset 0 -3px 0 var(--accent);font-weight:inherit}
+@media(max-width:340px){.gnav{padding:0}.gnav a{padding:0 2px}}
+@media(min-width:600px){
+  header.site{padding:20px 0 6px}
+  .gnav{gap:0 12px;margin:14px 0 0;padding:0;border-bottom:0;overflow:visible;flex-wrap:wrap}
+  .gnav a[href="/"]{display:inline-flex}
+  .gnav a{padding:0 4px}
+}
 
 /* ---------- breadcrumb ---------- */
-.crumb{font-size:.875rem;color:var(--sub);margin:18px 0 0}
-.crumb a{color:var(--sub);display:inline-block;padding:15px 4px;margin-left:-4px}
-.crumb span{margin:0 6px}
+.crumb{font-size:.875rem;color:var(--sub);margin:0;line-height:1.4}
+.crumb a{color:var(--sub);display:inline-flex;align-items:center;min-height:48px;
+  padding:0 6px;margin-left:-6px;vertical-align:middle}
+.crumb span{margin:0 4px}
 
-main{padding:20px 0 44px}
+main{padding:8px 0 44px}
+@media(min-width:600px){main{padding:20px 0 44px}.crumb{margin-top:8px}}
 
 /* ---------- hero ---------- */
 .hero{margin-top:14px;padding:22px 20px;background:var(--card);border:1px solid var(--line);
@@ -165,3 +181,5 @@ footer.site a:hover{color:var(--ink)}
 .hero .hero-img{margin:0 0 18px}
 .svc .svc-img{margin:0 0 16px}
 @media(prefers-color-scheme:dark){.hero .hero-img,.svc .svc-img{filter:brightness(.88)}}
+/* 2026-11-29 J877：トップのカード箇条書きで最終行に1〜2文字だけ残る（孤立文字）を文節折り返し＋バランスで解消 */
+.svc .facts li,.svc p,.svc .who,.hero p{word-break:auto-phrase;text-wrap:pretty}
