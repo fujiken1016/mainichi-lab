@@ -152,7 +152,7 @@
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">横</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">305.90mm</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">305.82mm</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0.08mm</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">縦</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">216.35mm</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">216.24mm</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0.11mm</td></tr>
 </tbody></table>
-    <p>なお、公式の裁ち落としは0.125インチで、ヘルプには3.2mmと書かれています。僕のスクリプトは0.125インチをそのまま換算した3.175mmを使っているので、公式の3.2mmとは0.025mm違います。入稿は通っているので実害はありませんでしたが、数字を突き合わせるときは、この丸めの差を知っておくと混乱しません。</p>
+    <p>なお、公式の裁ち落としは0.125インチで、ヘルプには3.2mmと書かれています。僕のスクリプトは0.125インチをそのまま換算した3.175mmを使っているので、公式の3.2mmとは0.025mm違います。入稿は通っているので実害はありませんでしたが、数字を突き合わせるときは、この丸めの差を知っておくと混乱しません。判型やページ数を変えたときの背幅と表紙の大きさは、この節の式で出せる<a href="/kdp-cover-calc/">KDPペーパーバックの背幅・表紙サイズ計算機</a>を用意しています。</p>
     <p>表紙の絵は、最初は電子書籍用のJPEG（1600×2560ピクセル）を貼っていました。ところがA5の縦横比は1：1.419で、この画像は1：1.600だったため、上下が切れました。さらに幅151.2mmに引き伸ばすと約269dpiで、公式の最低300dpiに届きません。この表紙は画像ではなくCSSだけで組んであったので、A5の比率に組み直した版を、ラスタ画像にせずベクタのまま載せて解決しました（ベクタには解像度の制約がかかりません）。</p>
 
     <h2 id="text">5. 背に文字を入れられるのは79ページから</h2>
