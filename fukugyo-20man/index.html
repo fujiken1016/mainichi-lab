@@ -45,6 +45,20 @@
 #result .why{font-size:1rem}
 .srcs li a{display:block;padding:12px 0;line-height:1.7;overflow-wrap:anywhere}
 .disc{font-size:.9375rem}
+/* J818(K83) トースト通知＋シェイク。トースト＝0.25秒で上から降りて2.2秒（長文は5秒＋×で閉じる）／シェイク＝0.4秒・左右に4往復。prefers-reduced-motion では動かさず静止表示 */
+.fx-toast{position:fixed;left:50%;top:max(12px,env(safe-area-inset-top));z-index:2147483000;display:flex;align-items:center;gap:4px;width:max-content;max-width:min(92vw,440px);padding:12px 16px;border-radius:12px;background:#1f2933;color:#fff;font-size:16px;line-height:1.5;box-shadow:0 6px 20px rgba(0,0,0,.25);transform:translate(-50%,calc(-100% - 24px));opacity:0;visibility:hidden;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s linear .25s}
+.fx-toast.on{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s}
+.fx-toast.fx-err{background:#8a1c1c}
+.fx-toast .fx-x{display:none;flex:none;width:48px;height:48px;margin:-12px -16px -12px 0;border:0;background:transparent;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.fx-toast.long .fx-x{display:block}
+@keyframes fx-shake{0%,100%{transform:translateX(0)}15%{transform:translateX(-7px)}30%{transform:translateX(6px)}45%{transform:translateX(-5px)}60%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+.fx-shake{animation:fx-shake .4s ease-in-out}
+.fx-bad{outline:2px solid #b3261e;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.fx-toast,.fx-toast.on{transition:none!important}.fx-shake{animation:none!important}}
+/* J818(K83) スケルトンスクリーン：読み込みに0.12秒以上かかる時だけ、結果欄に骨組みを1.4秒周期で流す。reduced-motion では動かさず薄い帯のまま */
+.fx-skel{display:block;height:1em;margin:.7em 0;border-radius:8px;background:linear-gradient(90deg,rgba(127,127,127,.18) 25%,rgba(127,127,127,.34) 37%,rgba(127,127,127,.18) 63%);background-size:400% 100%;animation:fx-shimmer 1.4s ease infinite}
+@keyframes fx-shimmer{0%{background-position:100% 50%}100%{background-position:0 50%}}
+@media (prefers-reduced-motion:reduce){.fx-skel{animation:none!important}}
 </style>
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)mainichi-lab\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"副業20万円以下でも申告は要る？確定申告と住民税の判定","url":"https://mainichi-lab.com/fukugyo-20man/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"datePublished":"2026-11-09","dateModified":"2026-11-23"}</script>
@@ -172,6 +186,37 @@
     <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
   </div>
 </footer>
+<script>/* J818(K83) window.fx.toast(msg,{err,silent,ms}) / window.fx.shake(el)。依存なし */
+(function () {
+  if (window.fx) return;
+  var box = null, msgEl = null, timer = null;
+  function mount() {
+    if (box) return;
+    box = document.createElement('div'); box.className = 'fx-toast'; box.setAttribute('role', 'status'); box.setAttribute('aria-live', 'polite');
+    msgEl = document.createElement('span');
+    var x = document.createElement('button'); x.type = 'button'; x.className = 'fx-x'; x.textContent = '×'; x.setAttribute('aria-label', '閉じる');
+    x.addEventListener('click', hide);
+    box.appendChild(msgEl); box.appendChild(x); document.body.appendChild(box);
+  }
+  function hide() { clearTimeout(timer); if (box) box.classList.remove('on'); }
+  function toast(msg, o) {
+    o = o || {}; mount();
+    var long = !!o.long || String(msg).length > 22;
+    msgEl.textContent = msg;
+    box.className = 'fx-toast' + (o.err ? ' fx-err' : '') + (long ? ' long' : '');
+    if (o.silent) box.setAttribute('aria-hidden', 'true'); else box.removeAttribute('aria-hidden');
+    void box.offsetWidth; box.classList.add('on');
+    clearTimeout(timer); timer = setTimeout(hide, o.ms || (long ? 5000 : 2200));
+  }
+  function shake(t) {
+    if (!t) return;
+    t.classList.remove('fx-shake'); void t.offsetWidth; t.classList.add('fx-shake', 'fx-bad'); t.setAttribute('aria-invalid', 'true');
+    setTimeout(function () { t.classList.remove('fx-shake'); }, 450);
+    setTimeout(function () { t.classList.remove('fx-bad'); t.removeAttribute('aria-invalid'); }, 2500);
+  }
+  window.fx = { toast: toast, shake: shake };
+})();
+</script>
 <script>
 (function(){
   var f=document.getElementById('f'),q3=document.getElementById('q3'),q3o=document.getElementById('q3o'),
@@ -235,7 +280,7 @@
     ['q1','q2','q3','q4','q5'].forEach(function(k){if(!a[k]){miss.push(k);}});
     if(miss.length){
       err.textContent='まだ答えていない質問が'+miss.length+'つあります（'+miss.map(function(k){return k.replace('q','')+'問目';}).join('、')+'）。';
-      err.hidden=false;
+      err.hidden=false;miss.forEach(function(k){var q=document.getElementById(k);if(q)fx.shake(q);});fx.toast('まだ答えていない質問が'+miss.length+'つあります',{err:true});
       var t=document.getElementById(miss[0]);if(t&&t.scrollIntoView){t.scrollIntoView({block:'center'});}
       return;
     }
