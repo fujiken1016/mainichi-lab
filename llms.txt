@@ -60,6 +60,15 @@
 - [飲み会で飲まない人はいくら安くしていい？倍率0.7の根拠を計算](https://mainichi-lab.com/read/nomanai-hito-warikan)
 - [同僚への結婚祝い、連名なら1人いくら？人数別の合計と端数の割り方](https://mainichi-lab.com/read/renmei-kekkon-iwai)
 
+## 退職後のお金（国保・失業保険・退職金・住民税・確定申告を一次資料で整理）
+
+- [退職後のお金の流れ・手続きの期限・金額の一覧表（国保・年金・失業保険・住民税・退職金）](https://mainichi-lab.com/read/taishoku-go-okane-nagare-kigen-kingaku-hayami)
+- [退職金にかかる税金はいくらか、退職所得控除の早見表と勤続年数別の手取り](https://mainichi-lab.com/read/taishokukin-zeikin-taishoku-shotoku-koujo-hyou)
+- [失業保険は月給でいくらもらえるか、基本手当日額・日数・給付制限の早見表](https://mainichi-lab.com/read/shitsugyo-hoken-kyufu-gaku-nissu-keisan-getsukyu-betsu)
+- [任意継続と国民健康保険はどちらが安いか、月給別の保険料の比較表](https://mainichi-lab.com/read/ninikeizoku-kokuho-nenshu-betsu-hoken-ryo-hikaku)
+- [退職後の住民税はいつ・いくら払うか、退職月ごとの一括徴収と普通徴収](https://mainichi-lab.com/read/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu)
+- [年の途中で退職して再就職しないとき、確定申告でいくら戻るか（令和8年分の目安）](https://mainichi-lab.com/read/chuto-taishoku-kakutei-shinkoku-kanpu-gensen-hyo)
+
 ## 年収の壁2026（税と社会保険の計算・一次資料で整理）
 
 - [年収の壁2026の一覧表：所得税と社会保険の壁を、年収・月額・条件で並べた](https://mainichi-lab.com/read/nenshu-no-kabe-2026-ichiran-hayami)
