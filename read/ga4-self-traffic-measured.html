@@ -26,6 +26,7 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"GA4に混ざっていた本番以外のホスト","item":"https://mainichi-lab.com/read/ga4-self-traffic-measured"}]}
 </script>
 <script src="/oc.js" defer></script>
+<style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
 </head>
 <body>
 <header class="site">
@@ -100,27 +101,27 @@
       <figcaption>図1：GA4の表示回数をホスト名で3つに分けた割合（自作の図。数字はGA4の画面で読み取った実測値）</figcaption>
     </figure>
 
-    <table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="min-width:560px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表1：ホスト名で分けた表示回数（GA4・各28日間）</caption>
-<thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">計測</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">合計</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">開発環境</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">既定ドメイン</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">本番以外の計</th></tr></thead>
+<thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">計測</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">合計</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">開発環境</th><th scope="col" style="min-width:76px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">既定ドメイン</th><th scope="col" style="min-width:104px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">本番以外の計</th></tr></thead>
 <tbody>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サイト群A：7/17〜8/13（8/14時点の実測）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">175</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">16</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">34</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">50（28.6%）</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サイト群A：8/6〜9/2（9/3時点の実測）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">574</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">48</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">51</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">99（17.2%）</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サイト群B：8/6〜9/2（9/3時点の実測）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">140</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">36</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">23</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">59（42.1%）</td></tr>
-</tbody></table>
+</tbody></table></div>
     <p>サイト群Aは、方言クイズや資格の練習ツールなど、ひとつのGA4プロパティにまとめている複数のサブドメインです。サイト群Bは、別のプロパティで計測しているゲームのルール解説サイトです。どちらも立ち上げて間もなく、そもそもの母数が小さいサイトです。1つ目の計測と2つ目の計測は期間が8月6日〜13日で重なっているので、足し合わせて読まないでください。</p>
     <p>母数が小さいほど、自分の作業の重みは大きくなります（表1の実測が示すとおりです）。サイト群Bで4割を超えたのは、そのぶん本番に来た人が少なかったからです。</p>
 
     <h2 id="breakdown">3. 混ざっていたものの中身</h2>
     <p>本番以外のホストは、性質の違う2種類に分かれます。ここを混ぜて「全部ノイズ」と考えると、判断を間違えます。</p>
-    <table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表2：本番以外のホストの内訳（サイト群A・8/6〜9/2・表示回数／ユーザー数）</caption>
-<thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ホスト名</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">表示回数</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ユーザー</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">正体</th></tr></thead>
+<thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ホスト名</th><th scope="col" style="min-width:76px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">表示回数</th><th scope="col" style="min-width:104px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ユーザー</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">正体</th></tr></thead>
 <tbody>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">localhost</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">46（実測）</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">自分の開発中の確認</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">127.0.0.1</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">同上</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">既定ドメイン（pages.dev）3つの合計</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">51</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">25（9/3時点）</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">自分の確認＋検索から来た人</td></tr>
-</tbody></table>
+</tbody></table></div>
     <p><strong>localhostは、2人で46回</strong>です。1人あたり20回以上で、普通の訪問者ではありえない数です。開発中に自分のパソコンで画面を開くたびに、GA4のタグが動いていました。これは消してかまいません。</p>
     <p>注意が要るのは既定ドメインのほうです。8月14日の計測では、既定ドメインのひとつに検索（Organic Search）経由のセッションが11ありました。本番と同じページが、別のアドレスでも検索に出ていたということです。ここに来た人は本物の訪問者なので、フィルタで消すと実在する読者まで消えます。直すべきなのは計測ではなく、検索に別のアドレスが出ていること自体です（canonicalタグや転送で本番に寄せる）。</p>
 

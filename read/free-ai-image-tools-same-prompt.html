@@ -26,6 +26,7 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"無料のAI画像生成10手段を同じお題で試した実測","item":"https://mainichi-lab.com/read/free-ai-image-tools-same-prompt"}]}
 </script>
 <script src="/oc.js" defer></script>
+<style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
 </head>
 <body>
 <header class="site">
@@ -85,9 +86,9 @@
     <p>無料枠の正確な上限は、ほとんどの手段で公表されていないか、確かめきれていません。表では「この日に何枚出たか」だけを書いています。</p>
 
     <h2 id="table">3. 10手段の結果を1枚に並べた</h2>
-    <table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表1：無料で試したAI画像生成10手段（2026年10月17日の実測）</caption>
-<thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">手段</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">結果</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">1枚の時間</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">この日の枠・メモ</th></tr></thead>
+<thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">手段</th><th scope="col" style="min-width:120px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">結果</th><th scope="col" style="min-width:120px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">1枚の時間</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">この日の枠・メモ</th></tr></thead>
 <tbody>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">手元のPC（SDXL Lightning）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">出た（1024×576）</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">初回92〜120秒、2枚目から約32秒</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">上限なし・0円。アカウント不要</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">ChatGPT（無料のWeb版）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">出た（1672×941）</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">約50秒</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1日の上限は測っていない</td></tr>
@@ -99,7 +100,7 @@
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">Gemini API（画像モデル7本）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">出なかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">—</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">7本とも無料枠0の応答。請求を有効にすれば使える状態</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">OpenAI API</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">出なかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">—</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">残高0の応答</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">Hugging Face の推論API</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">出なかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">—</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">410と402の応答（終了・要課金）</td></tr>
-</tbody></table>
+</tbody></table></div>
     <p>意外だったのは、<strong>APIの残高が0でも、同じ会社の無料Web版では画像が出た</strong>ことです。ChatGPTはAPIが使えない状態でも、無料のWeb版では1枚出ました。「APIが使えないから画像は作れない」と判断するのは早すぎました。</p>
     <p>ただし、Web版は人が画面で操作する前提のサービスです。プログラムから自動で操作すると、規約に触れたり、アカウントを止められたりするおそれがあります。実際、同じ日に、ログインした別の生成サービスを自動操作していたアカウントが2つ止められました。なので、毎日たくさん作る用途にはWeb版を使わず、手元のPCで動かす方法を中心にしています。</p>
     <p>商用利用の条件も、手段ごとに確かめた範囲が違います。Hugging Faceの2つのモデルは、モデルの説明ページでApache-2.0と確認しました。手元で使ったJuggernaut-XLは、配布ページでCreativeML OpenRAIL-M（出力の利用は可能で、使い方の制限条項がある）と確認しましたが、規約の全文までは読めていません。ChatGPTとGeminiのWeb版、Pollinationsは、この日に規約ページを取得できなかったか確認していないので、ここでは「要確認」とします。</p>

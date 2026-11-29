@@ -27,6 +27,7 @@
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AIの失敗を、なぜ会話ではなくファイルに書くのですか？","acceptedAnswer":{"@type":"Answer","text":"AIは、セッションが終わるとその会話を覚えていないからです。次のセッションが読むのは設定ファイルとメモなので、学んだことは会話の中ではなく、ファイルに書いておく必要があります。"}},{"@type":"Question","name":"台帳の件数が多いのは、失敗が多いということですか？","acceptedAnswer":{"@type":"Answer","text":"そうとは限りません。件数は記録の量で、作業量や書く量にも左右されます。10月が105件と多いのは事実ですが、失敗が増えたからかどうかは、この数字だけでは言えません。"}},{"@type":"Question","name":"「成功したと報告する失敗」は、どう防げますか？","acceptedAnswer":{"@type":"Answer","text":"処理した本数だけでなく、届いていない本数も最後に1行出す形にしました。条件に合う対象N本、まだ取れていないM本、と出すと、止まっていることに気づけます。"}}]}</script>
 <script src="/oc.js" defer></script>
+<style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
 </head>
 <body>
 <header class="site">
@@ -93,14 +94,14 @@
 
     <h2 id="type">3. 10月8日の1日で見つけた、同じ型の3件</h2>
     <p>型の説明に使うのは、数字つきで裏が取れる3件です。すべて2026年10月8日の台帳に書いたものです。</p>
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+<div style="overflow-x:auto"><div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表2：10月8日の台帳から選んだ3件（自分の記録）</caption>
-<thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">型</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">起きたこと</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">気づけなかった理由</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">入れた仕組み</th></tr></thead>
+<thead><tr><th scope="col" style="min-width:104px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">型</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">起きたこと</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">気づけなかった理由</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">入れた仕組み</th></tr></thead>
 <tbody>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">成功したと報告する失敗</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">収集ツールが、取りこぼしたまま正常終了していた</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">ログに「やったこと」しか出ていなかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">最後に「まだ取れていない本数」を1行出す</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">落ちない検査</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">検査を足したのに、壊しても落ちるかを確かめていなかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">通ると「守られている」と思い込める</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">足した日に、わざと壊して落ちるのを見る</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">古い結論の書き写し</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「この環境に node は無い」を毎週書き写していた</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">一度調べた結論を、条件が変わったあとも信じた</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「無い」と書く前に、フォルダ内を1回探す</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 
     <h3>型1：成功したと報告する失敗</h3>
     <p>同じ日に、収集系のツールで似たバグが見つかりました。台帳には、症状が6行並んでいます。たとえば、ウェブページの本文を取り込むツールが、本文を途中で切っていました。602本中121本（20.1%）です。ログには「新規0／既存602」と出ていて、読み終えたように見えていました。</p>
