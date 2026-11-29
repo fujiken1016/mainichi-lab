@@ -39,6 +39,12 @@
 
 ## 割り勘の計算
 
+- [レンタカーの割り勘、免責補償や運転者の扱いまで入れて4人・2日間で計算した](https://mainichi-lab.com/read/rentacar-warikan-menseki-untenshu)
+- [PayPayのグループ支払いで傾斜割り勘、8人・38,500円の端数と辞退者の扱いを計算した](https://mainichi-lab.com/read/paypay-warikan-group-shiharai-keisha-hasu)
+- [コストコの割り勘、払えるのは会員だけ。3人18,600円のカートを3通りで精算した](https://mainichi-lab.com/read/costco-warikan-kaiin-hitori-ga-harau)
+- [カップル旅行の割り勘、手取り30万円と20万円で折半・手取りの比・担当制を計算した](https://mainichi-lab.com/read/couple-ryoko-warikan-tedori-hi-tantou)
+- [ルームシェアの光熱費、基本料金は折半・使った分は在宅日数で割ると何円違うか](https://mainichi-lab.com/read/roomshare-hikari-netsu-kotei-juryo-wake)
+- [忘年会のドタキャンのキャンセル料、誰がいくら払う？12人・3人欠席で3通りに計算した](https://mainichi-lab.com/read/bounenkai-dotakyan-cancel-ryo-kaihi-wakekata)
 - [割り勘の分け方を場面別に計算した読みもの11本](https://mainichi-lab.com/read/warikan-bamen-betsu)
 - [同棲の生活費、折半と収入比を手取り30万・20万で計算して比べた](https://mainichi-lab.com/read/dosei-seikatsuhi-warikata)
 - [ドライブの割り勘、運転手の負担を4人・往復300kmで3通り計算した](https://mainichi-lab.com/read/drive-warikan-untenshu)
