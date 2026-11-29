@@ -2,14 +2,20 @@
   var st=document.getElementById('status'),box=document.getElementById('list');
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
   function yen(n){return '¥'+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
-  function fail(msg){st.textContent=msg;box.textContent=''}
+  function fail(msg){skelStop();st.textContent=msg;box.textContent=''}
+  /* J822(K83) 読み込みに0.12秒以上かかる時だけ、商品カードの骨組み（スケルトンスクリーン）を出す */
+  var skelT=setTimeout(function(){
+    box.setAttribute('aria-busy','true');
+    for(var k=0;k<3;k++){var s=el('section','stk');s.appendChild(el('span','fx-skel'));s.lastChild.style.width='55%';s.appendChild(el('span','fx-skel'));s.lastChild.style.width='80%';s.appendChild(el('span','fx-skel'));s.lastChild.style.width='35%';box.appendChild(s)}
+  },120);
+  function skelStop(){clearTimeout(skelT);box.removeAttribute('aria-busy')}
   fetch('/stock/api').then(function(r){
     return r.json().then(function(j){if(!r.ok||j.error)throw new Error(j.error||r.status);return j})}).then(function(d){
     var t=new Date(d.fetchedAt),age=(Date.now()-t.getTime())/3600000;
     var hhmm=t.toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
     if(age>3){st.textContent='最終確認：'+hhmm+'（3時間以上前のデータです。更新が止まっている可能性があります）'}
     else{st.textContent='最終確認：'+hhmm+'（楽天市場）'}
-    box.textContent='';
+    skelStop();box.textContent='';
     d.products.forEach(function(p){
       var s=el('section','stk');
       s.appendChild(el('h2',null,p.name));
