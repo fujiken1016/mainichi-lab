@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ポモドーロタイマー（環境音つき）｜登録不要・ブラウザだけで動く作業用タイマー | 毎日ラボ</title>
+<meta name="description" content="25分集中・5分休憩のポモドーロタイマーに、雨音や焚き火風などの環境音を重ねられる無料ツール。音はブラウザ内で合成するので録音素材は使いません。登録不要で、入力は端末の外に送りません。">
+<link rel="canonical" href="https://mainichi-lab.com/bgm-timer/">
+<meta property="og:site_name" content="毎日ラボ">
+<meta property="og:title" content="ポモドーロタイマー（環境音つき）｜登録不要">
+<meta property="og:description" content="25分集中・5分休憩のタイマーに、雨音・焚き火風・静かなパッドなどの環境音を重ねられる。音はブラウザ内で合成">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mainichi-lab.com/bgm-timer/">
+<meta property="og:image" content="https://mainichi-lab.com/img/home/hero_aigen.webp">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="576">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>
+.timer{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 16px;margin:18px 0;text-align:center}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.modes button{min-height:48px;font:inherit;font-size:.95rem;font-weight:700;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.modes button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-dk)}
+.modes button:disabled{opacity:1;cursor:not-allowed;color:var(--sub)}
+.modes button[aria-pressed="true"]:disabled{color:var(--accent-dk)}
+@media(prefers-color-scheme:dark){.modes button[aria-pressed="true"]{color:var(--accent)}.modes button[aria-pressed="true"]:disabled{color:var(--accent)}}
+#time{font-size:clamp(3.4rem,17vw,5.2rem);font-weight:700;line-height:1.15;margin:20px 0 4px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.round{color:var(--sub);font-size:.95rem}
+.bar{height:8px;background:var(--line);border-radius:999px;margin:14px auto 0;max-width:420px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent)}
+.ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.ctl button{min-height:52px;font:inherit;font-size:1rem;font-weight:700;border-radius:14px;padding:0 22px;cursor:pointer}
+#go{background:var(--accent);color:#fff;border:0;min-width:140px;box-shadow:0 4px 0 var(--accent-dk)}
+#go:active{transform:translateY(3px);box-shadow:0 1px 0 var(--accent-dk)}
+@media(prefers-color-scheme:dark){#go{color:#10281c}}
+.ctl .sub{background:transparent;color:var(--accent-dk);border:1px solid var(--accent)}
+@media(prefers-color-scheme:dark){.ctl .sub{color:var(--accent)}}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#note{min-height:3.4em;margin:16px 0 0;padding:10px 12px;border-radius:12px;background:var(--accent-soft);color:var(--ink);font-size:.95rem;line-height:1.7;text-align:left}
+#note:empty{display:none}
+.today{margin-top:14px;color:var(--sub);font-size:.9rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:18px 0}
+.prose h2{font-size:1.5rem}
+.panel h2{margin-top:0;font-size:1.25rem}
+.panel label{display:block;font-weight:700;font-size:.95rem}
+.panel select,.panel input[type=number]{min-height:48px;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%;max-width:420px;box-sizing:border-box;font-family:inherit}
+.row{margin-top:14px}
+.cust{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.cust[hidden]{display:none}
+.cust label{font-weight:400;font-size:.88rem;color:var(--sub)}
+.cust input{margin-top:4px}
+.panel label.chk{display:flex;align-items:center;gap:10px;min-height:48px;font-weight:400}
+.chk input{-webkit-appearance:none;appearance:none;width:48px;height:48px;flex:none;margin:0 0 0 -12px;border-radius:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='5' fill='none' stroke='%236e6e73' stroke-width='2'/%3E%3C/svg%3E") center/24px 24px no-repeat;cursor:pointer}
+.chk input:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='1' width='22' height='22' rx='6' fill='%232f6f4f'/%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+@media(prefers-color-scheme:dark){.chk input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='5' fill='none' stroke='%239a9aa2' stroke-width='2'/%3E%3C/svg%3E")}.chk input:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='1' width='22' height='22' rx='6' fill='%236fbf94'/%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%2310281c' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}}
+.snd{border-top:1px solid var(--line);padding:10px 0 8px}
+.snd:first-of-type{border-top:0}
+.snd .nm{display:block;font-size:.875rem;color:var(--sub);margin:-6px 0 2px 36px;line-height:1.6;font-weight:400}
+.vol{display:flex;align-items:center;gap:12px;min-height:48px}
+.vol input[type=range]{flex:1;min-height:48px;accent-color:var(--accent);margin:0}
+.vol span{flex:none;min-width:2.6em;text-align:right;color:var(--sub);font-size:.9rem;font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pre{width:100%;border-collapse:collapse}
+.pre th,.pre td{padding:10px 8px;text-align:left;border-bottom:1px solid var(--line);line-height:1.7;font-size:.95rem}
+.pre td.n,.pre th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tbl-wrap{overflow-x:auto}
+.tbl-wrap:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:380px){.cust{grid-template-columns:1fr}}
+</style>
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)mainichi-lab\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
+
+<script src="/oc.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ポモドーロタイマー（環境音つき）","url":"https://mainichi-lab.com/bgm-timer/","description":"25分集中・5分休憩のポモドーロタイマー。雨音・焚き火風・静かなパッドなどの環境音をブラウザ内で合成して重ねられる。登録不要。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"datePublished":"2026-11-29","dateModified":"2026-11-29","publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"}}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><a href="/">🧪 毎日ラボ</a></div>
+    <nav class="gnav">
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap prose">
+    <p class="crumb"><a href="/">ホーム</a><span>›</span>ポモドーロタイマー（環境音つき）</p>
+    <h1>ポモドーロタイマー（環境音つき）</h1>
+    <p class="meta">登録不要・無料・ブラウザだけで動きます。入力も設定も端末の外には送りません</p>
+    <p>25分集中して5分休む、を4回くり返して長めに休む。これが「ポモドーロ・テクニック」の基本の流れです。下のタイマーは、この流れをそのまま回せます。区切りが終わると合図が鳴りますが、<strong>次の区切りは自動では始まりません</strong>。切りのいいところまで作業してから、自分でボタンを押して進めます。</p>
+
+    <section class="timer" aria-label="タイマー">
+      <div class="modes" role="group" aria-label="区切りの種類">
+        <button type="button" id="m-focus" aria-pressed="true">集中</button>
+        <button type="button" id="m-short" aria-pressed="false">休憩</button>
+        <button type="button" id="m-long" aria-pressed="false">長い休憩</button>
+      </div>
+      <div id="time" role="timer" aria-live="off" aria-label="残り時間">25:00</div>
+      <div class="round" id="round">ラウンド 1 / 4・集中</div>
+      <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+      <div class="ctl">
+        <button type="button" id="go">開始</button>
+        <button type="button" id="skip" class="sub">次の区切りへ</button>
+        <button type="button" id="reset" class="sub">最初から</button>
+      </div>
+      <p id="note" role="status" aria-live="polite"></p>
+      <p class="today" id="today">今日の集中：0回（0分）</p>
+    </section>
+
+    <div class="panel">
+      <h2>区切りの長さ</h2>
+      <div class="row">
+        <label for="preset">プリセット（集中・休憩・長い休憩の分数）</label>
+        <select id="preset">
+          <option value="25,5,15" selected>基本　25分・5分・15分</option>
+          <option value="50,10,20">長め　50分・10分・20分</option>
+          <option value="52,17,30">もっと長め　52分・17分・30分</option>
+          <option value="custom">自分で決める</option>
+        </select>
+      </div>
+      <div class="cust" id="cust" hidden>
+        <label for="cf">集中（分）<input id="cf" type="number" inputmode="numeric" min="1" max="180" value="25"></label>
+        <label for="cs">休憩（分）<input id="cs" type="number" inputmode="numeric" min="1" max="60" value="5"></label>
+        <label for="cl">長い休憩（分）<input id="cl" type="number" inputmode="numeric" min="1" max="90" value="15"></label>
+      </div>
+      <p class="round" style="margin-top:10px">進行中は変えられません。止めてから選んでください。</p>
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="chime" checked>区切りの終わりに合図の音を鳴らす</label>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>環境音（合成音）</h2>
+      <p class="round" style="margin-top:0">どれも、このページのプログラムがその場で作る音です。録音素材は使っていません。音量は小さめから上げてください。</p>
+      <div class="snd">
+        <label class="chk"><input type="checkbox" id="s-brown" data-snd="brown">低い雑音（ブラウンノイズ）</label>
+        <span class="nm">換気扇のような、低くこもった音</span>
+        <div class="vol"><input type="range" id="v-brown" min="0" max="100" value="40" aria-label="低い雑音の音量"><span id="p-brown">40%</span></div>
+      </div>
+      <div class="snd">
+        <label class="chk"><input type="checkbox" id="s-rain" data-snd="rain">雨音風</label>
+        <span class="nm">さあっという雨の音と、粒の音</span>
+        <div class="vol"><input type="range" id="v-rain" min="0" max="100" value="40" aria-label="雨音風の音量"><span id="p-rain">40%</span></div>
+      </div>
+      <div class="snd">
+        <label class="chk"><input type="checkbox" id="s-fire" data-snd="fire">焚き火風</label>
+        <span class="nm">低いうなりと、ぱちっという音</span>
+        <div class="vol"><input type="range" id="v-fire" min="0" max="100" value="40" aria-label="焚き火風の音量"><span id="p-fire">40%</span></div>
+      </div>
+      <div class="snd">
+        <label class="chk"><input type="checkbox" id="s-pad" data-snd="pad">静かなパッド</label>
+        <span class="nm">ゆっくり強弱がつく和音</span>
+        <div class="vol"><input type="range" id="v-pad" min="0" max="100" value="40" aria-label="静かなパッドの音量"><span id="p-pad">40%</span></div>
+      </div>
+      <div class="row">
+        <label for="v-master">全体の音量</label>
+        <div class="vol"><input type="range" id="v-master" min="0" max="100" value="50"><span id="p-master">50%</span></div>
+      </div>
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="mute-break">休憩のあいだは環境音を止める</label>
+      </div>
+    </div>
+
+    <h2>使い方</h2>
+    <ol>
+      <li>区切りの長さを選びます。迷ったら、最初のプリセット（25分・5分・15分）のままで始めてください。</li>
+      <li>好みで環境音のチェックを入れます。音を出したくなければ、全部オフのまま使えます（タイマーだけでも動きます）。</li>
+      <li>「開始」を押します。集中が終わると合図が鳴り、画面に次の区切りが出ます。もう一度「開始」を押すと休憩が始まります。</li>
+      <li>集中を4回終えると、次は「長い休憩」になります。画面を閉じても、今日の回数はこのブラウザに残ります。</li>
+    </ol>
+
+    <h2>環境音について</h2>
+    <p>環境音はすべて、このページのプログラムがブラウザの中で波形を計算して作っています。ほかの人の録音や配信された音源は取り込んでいないので、他人の音源の権利を借りる場面はありません。そのかわり、本物の雨や焚き火の録音ほどのリアルさはありません。「作業の後ろで小さく鳴る、輪郭のない音」と考えてください。</p>
+    <ul>
+      <li><strong>低い雑音</strong>：ランダムな信号を積分して低音を強めた音です。</li>
+      <li><strong>雨音風</strong>：高音の雑音を削って面の音にし、短い粒をランダムな間隔で重ねています。</li>
+      <li><strong>焚き火風</strong>：低いうなりに、一瞬で消える鋭い音を不規則な間隔で重ねています。</li>
+      <li><strong>静かなパッド</strong>：4つの純音をわずかにずらし、ゆっくり強弱をつけています。</li>
+    </ul>
+    <p>音量には気をつけてください。イヤホンで長時間聞くときは、小さめの音量にします。iPhoneは、本体横の消音スイッチが入っていると音が出ないことがあります。また、画面を消したりほかのアプリに切り替えたりすると、ブラウザが音を止めることがあります。タイマーの残り時間は時刻で計算しているので、画面を戻したときにはずれていませんが、合図の音はその間は鳴らないことがあります。</p>
+
+    <h2>プリセットの選び方</h2>
+    <div class="tbl-wrap" tabindex="0" role="region" aria-label="プリセットの一覧">
+    <table class="pre"><caption class="sr">プリセットごとの集中・休憩・長い休憩の長さ</caption>
+      <thead><tr><th scope="col">プリセット</th><th scope="col" class="n">集中</th><th scope="col" class="n">休憩</th><th scope="col" class="n">長い休憩</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">基本</th><td class="n">25分</td><td class="n">5分</td><td class="n">15分</td></tr>
+        <tr><th scope="row">長め</th><td class="n">50分</td><td class="n">10分</td><td class="n">20分</td></tr>
+        <tr><th scope="row">もっと長め</th><td class="n">52分</td><td class="n">17分</td><td class="n">30分</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>25分・5分は、ポモドーロ・テクニックで広く使われる区切りです。50分と52分のプリセットは、ほかのタイマーアプリでも選べるようになっている区切りを参考にしました。どれが効くかは作業の種類や人によって違い、この表はどの長さが良いかを示すものではありません。1週間ほど同じ長さで続けてみて、途中で集中が切れるなら短く、区切りのたびに流れが途切れるなら長くする、という使い方を想定しています。</p>
+
+    <h2>ポモドーロ・テクニックとは</h2>
+    <p>1980年代の終わりに、フランチェスコ・シリロ氏が考えた時間の使い方です。名前の「ポモドーロ」はイタリア語でトマトのことで、氏が使っていたトマト形のキッチンタイマーに由来すると言われています。やることを1つ決める、タイマーを25分にセットする、鳴るまで集中する、短く休む、を1回として数えます。タイマーが鳴るまでは、ほかのことに手を出さずに1つの作業を続けるのが決まりです。</p>
+
+    <h2>このツールの動きと、データの扱い</h2>
+    <ul>
+      <li>タイマーの値も、チェックを入れた環境音も、サーバーには送りません。計算はすべて、開いているブラウザの中で行います。</li>
+      <li>今日の集中の回数と合計の分数だけは、このブラウザの中（localStorage）に保存します。別の端末や別のブラウザには引き継がれません。ブラウザの設定で保存を禁止していると、保存されません（タイマーは動きます）。</li>
+      <li>このページを開いたことは、毎日ラボの他のページと同じアクセス解析で数えます。タイマーの操作の中身は計測していません。</li>
+      <li>通知（ブラウザの許可ダイアログ）は使いません。合図は、画面の文字と音だけです。</li>
+    </ul>
+
+    <h2>数字が違うとき・誤りに気づいたとき</h2>
+    <p>残り時間がずれる、音が出ない、使っている機種で動かない、といったことに気づいたときは、<a href="/contact">お問い合わせ</a>から、端末とブラウザの名前、何をしたらどうなったかを添えてご連絡ください。確認して、このページに直した日を書いて直します。</p>
+    <p class="disc">この文章は2026年11月29日に書きました。ポモドーロ・テクニックの出所の説明は一般に知られている範囲のもので、一次資料による検証は行っていません。</p>
+  </div>
+</main>
+<script>
+(function(){
+  var el=function(i){return document.getElementById(i)};
+  var MODES={focus:'集中',short:'休憩',long:'長い休憩'};
+  var dur={focus:25,short:5,long:15};
+  var mode='focus', round=1, running=false, endAt=0, remain=25*60000, total=25*60000;
+  var timerId=null;
+
+  /* ---------- 保存（今日の集中回数だけ・使えなくても動く） ---------- */
+  var KEY='bgmtimer.v1';
+  function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+  function load(){try{var r=JSON.parse(localStorage.getItem(KEY)||'null');if(r&&r.d===today())return r}catch(e){}return {d:today(),n:0,m:0}}
+  function save(r){try{localStorage.setItem(KEY,JSON.stringify(r))}catch(e){}}
+  var stat=load();
+  function showToday(){el('today').textContent='今日の集中：'+stat.n+'回（'+stat.m+'分）'}
+
+  /* ---------- 表示 ---------- */
+  function fmt(ms){var s=Math.max(0,Math.ceil(ms/1000)),m=Math.floor(s/60),r=s%60;return (m<10?'0':'')+m+':'+(r<10?'0':'')+r}
+  function render(ms){
+    var t=fmt(ms);el('time').textContent=t;
+    el('bar').style.width=(total?Math.min(100,(1-ms/total)*100):0)+'%';
+    document.title=(running?t+' '+MODES[mode]+'｜':'')+'ポモドーロタイマー（環境音つき）| 毎日ラボ';
+  }
+  function labels(){
+    el('round').textContent='ラウンド '+round+' / 4・'+MODES[mode];
+    ['focus','short','long'].forEach(function(k){
+      var b=el('m-'+k);b.setAttribute('aria-pressed',k===mode?'true':'false');b.disabled=running;
+    });
+    el('go').textContent=running?'一時停止':(remain<total?'再開':'開始');
+    el('preset').disabled=running;['cf','cs','cl'].forEach(function(i){el(i).disabled=running});
+  }
+  function setMode(m){mode=m;total=remain=dur[m]*60000;render(remain);labels();applyMute()}
+
+  /* ---------- 音（Web Audio・全部その場で合成） ---------- */
+  var ctx=null, master=null, ch={}, wantSnd={brown:false,rain:false,fire:false,pad:false}, vol={brown:.4,rain:.4,fire:.4,pad:.4}, mv=.5, dropTimer=null, crackTimer=null;
+  function ensureCtx(){
+    if(ctx){if(ctx.state==='suspended')ctx.resume();return true}
+    var C=window.AudioContext||window.webkitAudioContext;if(!C)return false;
+    try{ctx=new C()}catch(e){ctx=null;return false}
+    master=ctx.createGain();master.gain.value=mv*mv;var cp=ctx.createDynamicsCompressor();cp.threshold.value=-12;cp.ratio.value=6;master.connect(cp);cp.connect(ctx.destination);return true; /* 全部を最大にしても音が割れないよう、まとめて抑える */
+  }
+  function noiseBuf(kind){
+    var sr=ctx.sampleRate,len=Math.floor(sr*8),b=ctx.createBuffer(1,len,sr),d=b.getChannelData(0),i,last=0;
+    for(i=0;i<len;i++){var w=Math.random()*2-1;if(kind==='brown'){last=(last+0.02*w)/1.02;d[i]=last*3.5}else d[i]=w*0.5}
+    var f=Math.floor(sr*0.5);
+    for(i=0;i<f;i++){var k=i/f;d[i]=d[i]*k+d[len-f+i]*(1-k)} /* 末尾と先頭を混ぜて、繰り返しの継ぎ目を目立たなくする */
+    return b;
+  }
+  function loopSrc(buf){var s=ctx.createBufferSource();s.buffer=buf;s.loop=true;s.start(0);return s}
+  function makeGain(){var g=ctx.createGain();g.gain.value=0;g.connect(master);return g}
+  function build(name){
+    if(ch[name])return ch[name];
+    var g=makeGain(),c={g:g};
+    if(name==='brown'){
+      var s=loopSrc(noiseBuf('brown')),lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=700;s.connect(lp);lp.connect(g);
+    }else if(name==='rain'){
+      var s2=loopSrc(noiseBuf('white')),hp=ctx.createBiquadFilter(),lp2=ctx.createBiquadFilter();
+      hp.type='highpass';hp.frequency.value=900;lp2.type='lowpass';lp2.frequency.value=6500;
+      var base=ctx.createGain();base.gain.value=.55;s2.connect(hp);hp.connect(lp2);lp2.connect(base);base.connect(g);
+      c.drop=g;
+    }else if(name==='fire'){
+      var s3=loopSrc(noiseBuf('brown')),lp3=ctx.createBiquadFilter();lp3.type='lowpass';lp3.frequency.value=380;
+      var rum=ctx.createGain();rum.gain.value=.9;s3.connect(lp3);lp3.connect(rum);rum.connect(g);
+      c.drop=g;
+    }else if(name==='pad'){
+      var lp4=ctx.createBiquadFilter();lp4.type='lowpass';lp4.frequency.value=1100;lp4.connect(g);
+      var fr=[146.83,220.0,277.18,369.99]; /* D3 A3 C#4 F#4（Dメジャー7風） */
+      fr.forEach(function(f,i){
+        [-1.6,1.6].forEach(function(det){
+          var o=ctx.createOscillator();o.type='sine';o.frequency.value=f;o.detune.value=det*(i+1);
+          var og=ctx.createGain();og.gain.value=.07;
+          var lfo=ctx.createOscillator(),lg=ctx.createGain();lfo.frequency.value=.045+i*.017;lg.gain.value=.04;lfo.connect(lg);lg.connect(og.gain);
+          o.connect(og);og.connect(lp4);o.start(0);lfo.start(0);
+        });
+      });
+    }
+    ch[name]=c;return c;
+  }
+  function burst(dest,freq,q,level,dec,type){
+    var n=Math.floor(ctx.sampleRate*dec),b=ctx.createBuffer(1,n,ctx.sampleRate),d=b.getChannelData(0);
+    for(var i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3);
+    var s=ctx.createBufferSource();s.buffer=b;
+    var f=ctx.createBiquadFilter();f.type=type;f.frequency.value=freq;f.Q.value=q;
+    var gg=ctx.createGain();gg.gain.value=level;
+    s.connect(f);f.connect(gg);gg.connect(dest);s.start();
+  }
+  function schedule(){
+    if(dropTimer){clearTimeout(dropTimer);dropTimer=null}
+    if(crackTimer){clearTimeout(crackTimer);crackTimer=null}
+    if(!ctx)return;
+    if(playing('rain')){
+      (function d(){
+        if(!playing('rain'))return;
+        burst(ch.rain.g,1800+Math.random()*3500,2+Math.random()*3,.35+Math.random()*.5,.02+Math.random()*.03,'bandpass');
+        dropTimer=setTimeout(d,25+Math.random()*110);
+      })();
+    }
+    if(playing('fire')){
+      (function c(){
+        if(!playing('fire'))return;
+        var big=Math.random()<.18;
+        burst(ch.fire.g,big?1200+Math.random()*800:2400+Math.random()*3000,.8,big?.9:.3+Math.random()*.35,big?.05:.012+Math.random()*.02,'highpass');
+        crackTimer=setTimeout(c,40+Math.random()*(big?700:420));
+      })();
+    }
+  }
+  var muteNow=false;
+  function playing(n){return wantSnd[n]&&!muteNow}
+  function applyMute(){
+    muteNow=el('mute-break').checked&&running&&mode!=='focus';
+    /* 休憩に入った直後（まだ開始前）は止めない。開始してから止める */
+    applySounds();
+  }
+  function applySounds(){
+    if(!ctx)return;
+    var t=ctx.currentTime;
+    ['brown','rain','fire','pad'].forEach(function(n){
+      if(wantSnd[n]){
+        var c=build(n),target=playing(n)?(vol[n]*vol[n]):0;
+        if(n==='rain'||n==='fire')target*=1.2;
+        c.g.gain.cancelScheduledValues(t);c.g.gain.setTargetAtTime(target,t,.25);
+      }else if(ch[n]){
+        ch[n].g.gain.cancelScheduledValues(t);ch[n].g.gain.setTargetAtTime(0,t,.2);
+      }
+    });
+    schedule();
+  }
+  function chimeNow(){
+    if(!el('chime').checked||!ensureCtx())return;
+    var t=ctx.currentTime;
+    [784,988,1175].forEach(function(f,i){
+      var o=ctx.createOscillator(),o2=ctx.createOscillator(),g=ctx.createGain(),at=t+i*.35;
+      o.type='sine';o.frequency.value=f;o2.type='sine';o2.frequency.value=f*2;
+      g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(.16,at+.02);g.gain.exponentialRampToValueAtTime(.0008,at+1.6);
+      var g2=ctx.createGain();g2.gain.value=.25;o2.connect(g2);g2.connect(g);o.connect(g);g.connect(ctx.destination);
+      o.start(at);o2.start(at);o.stop(at+1.7);o2.stop(at+1.7);
+    });
+  }
+
+  document.querySelectorAll('[data-snd]').forEach(function(cb){
+    cb.addEventListener('change',function(){
+      var n=cb.getAttribute('data-snd');
+      if(cb.checked&&!ensureCtx()){cb.checked=false;el('note').textContent='このブラウザでは音を出せませんでした。タイマーだけで使えます。';return}
+      wantSnd[n]=cb.checked;applySounds();
+    });
+    var n=cb.getAttribute('data-snd');
+    el('v-'+n).addEventListener('input',function(){
+      vol[n]=this.value/100;el('p-'+n).textContent=this.value+'%';applySounds();
+    });
+  });
+  el('v-master').addEventListener('input',function(){
+    mv=this.value/100;el('p-master').textContent=this.value+'%';
+    if(master)master.gain.setTargetAtTime(mv*mv,ctx.currentTime,.05);
+  });
+  el('mute-break').addEventListener('change',applyMute);
+
+  /* ---------- タイマー本体（終了時刻から計算するので、タブが裏に回ってもずれない） ---------- */
+  function tick(){
+    if(!running)return;
+    var left=endAt-Date.now();
+    if(left<=0){finish();return}
+    remain=left;render(left);
+  }
+  function start(){
+    if(running)return;
+    ensureCtx();
+    running=true;endAt=Date.now()+remain;
+    el('note').textContent='';
+    timerId=setInterval(tick,250);
+    labels();applyMute();render(remain);
+  }
+  function pause(){
+    if(!running)return;
+    remain=Math.max(0,endAt-Date.now());running=false;clearInterval(timerId);
+    labels();applyMute();render(remain);
+  }
+  function nextMode(){
+    if(mode==='focus')return round>=4?'long':'short';
+    return 'focus';
+  }
+  function advance(){
+    var wasBreak=mode!=='focus',wasLong=mode==='long';
+    var nm=nextMode();
+    if(wasLong)round=1;else if(wasBreak)round+=1;
+    setMode(nm);
+  }
+  function finish(){
+    running=false;clearInterval(timerId);
+    var was=mode;
+    if(was==='focus'){stat.n+=1;stat.m+=dur.focus;save(stat);showToday()}
+    advance();
+    chimeNow();
+    var msg=was==='focus'?'集中が終わりました。次は'+MODES[mode]+'（'+dur[mode]+'分）です。準備ができたら「開始」を押してください。'
+      :(was==='long'?'長い休憩が終わりました。最初のラウンドに戻りました。準備ができたら「開始」を押してください。':'休憩が終わりました。次は集中（'+dur.focus+'分）です。準備ができたら「開始」を押してください。');
+    el('note').textContent=msg;
+    labels();applyMute();render(remain);
+  }
+  el('go').addEventListener('click',function(){running?pause():start()});
+  el('skip').addEventListener('click',function(){
+    if(running){running=false;clearInterval(timerId)}
+    advance();el('note').textContent='次の区切り（'+MODES[mode]+'）に進みました。「開始」で始まります。';
+    labels();applyMute();render(remain);
+  });
+  el('reset').addEventListener('click',function(){
+    if(running){running=false;clearInterval(timerId)}
+    round=1;setMode('focus');el('note').textContent='最初のラウンドに戻しました。';
+    labels();applyMute();render(remain);
+  });
+  ['focus','short','long'].forEach(function(k){
+    el('m-'+k).addEventListener('click',function(){if(running)return;setMode(k);el('note').textContent='';});
+  });
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)tick()});
+
+  /* ---------- 区切りの長さ ---------- */
+  function clamp(v,a,b,d){v=Math.round(+v);if(!(v>=a))return d;return v>b?b:v}
+  function setDur(f,s,l){
+    dur.focus=f;dur.short=s;dur.long=l;
+    if(!running){total=remain=dur[mode]*60000;render(remain);labels()}
+  }
+  function readPreset(){
+    var v=el('preset').value;
+    if(v==='custom'){
+      el('cust').hidden=false;
+      setDur(clamp(el('cf').value,1,180,25),clamp(el('cs').value,1,60,5),clamp(el('cl').value,1,90,15));
+    }else{
+      el('cust').hidden=true;var p=v.split(',').map(Number);
+      el('cf').value=p[0];el('cs').value=p[1];el('cl').value=p[2];setDur(p[0],p[1],p[2]);
+    }
+  }
+  el('preset').addEventListener('change',readPreset);
+  ['cf','cs','cl'].forEach(function(i){el(i).addEventListener('input',readPreset)});
+
+  showToday();labels();render(remain);
+})();
+</script>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-29">2026年11月29日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/disclaimer">免責事項</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+    <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
+  </div>
+</footer>
+</body>
+</html>

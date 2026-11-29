@@ -65,6 +65,7 @@
 - [方言ラボ（方言の変換・クイズ・診断と解説記事）](https://hogen.mainichi-lab.com/)
 - [雀トレ（麻雀の初心者向け練習・点数計算・何切るドリル）](https://mahjong.mainichi-lab.com/)
 - [トレ飯相棒（食事記録とPFC）](https://meshi.mainichi-lab.com/)
+- [ポモドーロタイマー（雨音風・焚き火風などの合成環境音つき・登録不要）](https://mainichi-lab.com/bgm-timer/)
 
 ## このサイトについて
 
