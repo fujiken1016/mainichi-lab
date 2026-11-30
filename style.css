@@ -216,3 +216,23 @@ time{white-space:nowrap}
 /* 横に溢れる表の手がかり（<640px）。.tscroll の中の表が広がるとき、横にスクロールできると分かるようにする */
 .tscroll::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
 @media(min-width:640px){.tscroll::before{display:none}}
+
+/* 2026-11-30 J925（K86・K83・#13 画像図表）：判定期間中だった /read 9面の反映。見た目のみ・本文の語は不変 */
+/* 横棒グラフ（SVG→HTML。375px でも文字が本文サイズ。数値は棒の右に常に出す） */
+.hbars{max-width:640px;margin:0 auto}
+.hb-row{margin:0 0 14px}
+.hb-l{display:block;font-size:1rem;line-height:1.6;color:var(--ink);word-break:auto-phrase}
+.hb-line{display:flex;align-items:center;gap:10px}
+.hb-track{flex:1;min-width:0}
+.hb-track i{display:block;height:22px;border-radius:4px;min-width:3px}
+.hb-v{flex:none;min-width:3.2em;font-size:1rem;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.hb-note{font-size:.9375rem;line-height:1.8;color:var(--sub);margin:4px 0 0;text-wrap:pretty;word-break:auto-phrase}
+/* 3列以上の表は狭い画面で列が潰れる（1行2字）ので、列数に応じた最小幅を確保して横に流す（手がかりは .tscroll::before） */
+.tscroll table.w3{min-width:420px}
+.tscroll table.w4{min-width:520px}
+.tscroll table.w5{min-width:640px}
+/* 図中の文字は 320px まで縮んでも 13px 以上に（viewBox 335 の図は 16px 指定） */
+svg.fig335 text{font-size:16px}
+table.c1w th:first-child,table.c1w td:first-child{min-width:9em}
+.tscroll table.w3 th[scope=col]{white-space:nowrap}
+svg.fig335 text[font-size="18"]{font-size:18px}
