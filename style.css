@@ -66,7 +66,7 @@ main{padding:8px 0 44px}
 /* ---------- cards ---------- */
 .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px}
 @media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
-.card{display:block;background:var(--card);border:0;border-radius:24px;box-shadow:var(--shadow-sm);
+.card{display:block;background:var(--card);border:0;border-radius:12px;box-shadow:var(--shadow-sm);
   padding:20px;text-decoration:none;color:var(--ink);
   transition:transform .15s ease,box-shadow .15s ease}
 .card:active{transform:scale(.98)}
@@ -128,6 +128,8 @@ main{padding:8px 0 44px}
 .legal ul,.legal ol,.prose ul,.prose ol{padding-left:1.35em;margin:10px 0}
 .prose li{margin-top:6px}
 .prose p{margin-top:14px}
+/* J938 規約系ページ（.legal）の段落間隔を本文16pxの1em以上に。/read の .prose には触れない */
+.legal p{margin-top:16px}
 .prose .meta{color:var(--sub);font-size:.875rem;margin:0 0 8px}
 .prose blockquote{border-left:3px solid var(--accent);background:var(--accent-soft);
   padding:12px 14px;border-radius:0 10px 10px 0;margin:18px 0}
