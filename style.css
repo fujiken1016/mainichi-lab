@@ -53,14 +53,14 @@ main{padding:8px 0 44px}
 /* ---------- hero ---------- */
 .hero{margin-top:14px;padding:22px 20px;background:var(--card);border:1px solid var(--line);
   border-radius:16px}
-.hero h1{font-size:1.22rem;line-height:1.6;margin-bottom:12px}
-.hero p{font-size:.92rem;color:var(--ink);margin-bottom:12px}
+.hero h1{font-size:1.8rem;line-height:1.45;margin-bottom:14px;text-wrap:balance;word-break:auto-phrase}
+.hero p{font-size:1rem;color:var(--ink);margin-bottom:16px}
 .hero p:last-child{margin-bottom:0}
 .hero .muted{color:var(--sub);font-size:.875rem}
 
 /* ---------- section heads ---------- */
 .sec{margin-top:44px}
-.sec>h2{font-size:1.12rem;margin-bottom:6px}
+.sec>h2{font-size:1.375rem;line-height:1.4;margin-bottom:8px}
 .sec>.lead{color:var(--sub);font-size:.88rem;margin-bottom:16px}
 
 /* ---------- cards ---------- */
@@ -118,7 +118,12 @@ main{padding:8px 0 44px}
 .legal h1,.prose h1{font-size:2rem;font-weight:700;line-height:1.4;margin:22px 0 12px}
 .legal h2,.prose h2{font-size:1.08rem;margin:34px 0 8px;padding-top:4px}
 .prose h3{font-size:.98rem;margin:24px 0 6px}
-.legal p,.legal li{font-size:.93rem;color:var(--ink)}
+.legal p,.legal li{font-size:1rem;color:var(--ink)}
+/* 2026-11-30 J917（K86・design_sweep）：規約系ページの h2 が本文の1.16倍・段落間隔0pxだった。読みものと同じ 1.375rem／本文1rem／段落14px に揃える */
+.legal h2{font-size:1.375rem;line-height:1.4;margin:44px 0 10px;padding-top:0;text-wrap:balance;word-break:auto-phrase}
+.legal p{margin-top:14px;word-break:auto-phrase}
+.legal h3{font-size:1.1875rem;line-height:1.4;margin:28px 0 6px;text-wrap:balance;word-break:auto-phrase}
+.legal h1{text-wrap:balance;word-break:auto-phrase}
 .prose p,.prose li{font-size:1rem;color:var(--ink)}
 .legal ul,.legal ol,.prose ul,.prose ol{padding-left:1.35em;margin:10px 0}
 .prose li{margin-top:6px}
@@ -172,7 +177,7 @@ footer.site a:hover{color:var(--ink)}
 .prose h1,.prose h2,.prose h3,.prose p,.prose li,.prose figcaption,.post-list .t,.post-list .d{word-break:auto-phrase}
 .prose h1,.prose h2,.prose h3,.post-list .t{text-wrap:balance}
 .prose p,.prose li,.prose td,.prose th,.prose figcaption{text-wrap:pretty}
-.prose th,.prose nav li a{text-wrap:balance}
+.prose th,.prose td,.prose caption,.prose nav li a{text-wrap:balance}
 @media(min-width:1024px){.prose td{text-wrap:balance}}
 .prose td,.prose th{overflow-wrap:anywhere;word-break:auto-phrase}
 .prose a.open{overflow-wrap:anywhere}
@@ -183,3 +188,29 @@ footer.site a:hover{color:var(--ink)}
 @media(prefers-color-scheme:dark){.hero .hero-img,.svc .svc-img{filter:brightness(.88)}}
 /* 2026-11-29 J877：トップのカード箇条書きで最終行に1〜2文字だけ残る（孤立文字）を文節折り返し＋バランスで解消 */
 .svc .facts li,.svc p,.svc .who,.hero p{word-break:auto-phrase;text-wrap:pretty}
+
+/* 2026-11-30 J917（K78・K83）：手順・判定の流れ図。HTMLの ol だけで組む（画像は使わない）。番号の丸＋縦線でつなぎ、図番号つきの figcaption を付ける */
+figure.flow{margin:24px 0;padding:0}
+figure.flow ol{list-style:none;margin:0;padding:0;counter-reset:fl}
+figure.flow li{position:relative;margin:0;padding:0 0 20px 52px;min-height:36px;font-size:1rem;line-height:1.75;counter-increment:fl}
+figure.flow li:last-child{padding-bottom:0}
+figure.flow li::before{content:counter(fl);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:1rem;line-height:1;display:flex;align-items:center;justify-content:center}
+figure.flow li::after{content:"";position:absolute;left:17px;top:40px;bottom:4px;width:2px;background:var(--line)}
+figure.flow li:last-child::after{display:none}
+figure.flow li strong{display:block;font-weight:700}
+figure.flow li,figure.flow figcaption{word-break:auto-phrase}
+figure.flow figcaption{text-wrap:balance}
+figure.flow figcaption{font-size:.9375rem;line-height:1.85;color:var(--sub);margin-top:12px}
+@media(prefers-color-scheme:dark){figure.flow li::before{color:#10281c}}
+
+/* 2026-11-30 J917（typography_probe）：見出し・ラベル・表題・見出し行・規約系の箇条書きで、最終行が1〜2字だけになる孤立文字を、行を均等に割って防ぐ。文節単位（auto-phrase）で折る */
+h1,h2,h3,dt,label,caption,figcaption,.crumb,.what,.res,.legal li,.legal b,.legal .price,.work-cta-sub{text-wrap:balance;word-break:auto-phrase}
+/* 短い数値・用語のセルは途中で折らない（「5,122円」の「円」だけが次の行に落ちるのを防ぐ） */
+.prose td.nw,.prose th.nw{white-space:nowrap}
+
+/* 日付は途中で行をまたがない（320px で「2026年11月29日」が割れる） */
+time{white-space:nowrap}
+
+/* 横に溢れる表の手がかり（<640px）。.tscroll の中の表が広がるとき、横にスクロールできると分かるようにする */
+.tscroll::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
+@media(min-width:640px){.tscroll::before{display:none}}

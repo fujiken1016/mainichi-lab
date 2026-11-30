@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
-<style>table.cal{width:100%;border-collapse:collapse}table.cal th,table.cal td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.calc{border:1px solid var(--line);padding:16px;margin:16px 0}.calc input{font-size:18px;min-height:48px;width:8em;padding:4px 8px}.calc ul{margin:12px 0 0;padding-left:1.2em}.calc li{margin:6px 0;line-height:1.8}.tw{overflow-x:auto}/* J818(K83) トースト通知＋シェイク。トースト＝0.25秒で上から降りて2.2秒（長文は5秒＋×で閉じる）／シェイク＝0.4秒・左右に4往復。prefers-reduced-motion では動かさず静止表示 */
+<style>table.cal{width:100%;border-collapse:collapse}table.cal th,table.cal td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.calc{border:1px solid var(--line);padding:16px;margin:16px 0}.calc input{font-size:18px;min-height:48px;width:8em;padding:4px 8px}.calc ul{margin:12px 0 0;padding-left:1.2em}.calc li{margin:6px 0;line-height:1.8}.tw{overflow-x:auto}.tw::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}@media(min-width:640px){.tw::before{display:none}}.tw table.cal th,.tw table.cal td{white-space:nowrap}.tw table.cal.c4 th:last-child,.tw table.cal.c4 td:last-child{white-space:normal;min-width:13em}@media(max-width:639px){.stk{overflow:visible}.stk::before{display:none}.stk table.cal,.stk table.cal tbody,.stk table.cal tr,.stk table.cal th,.stk table.cal td{display:block;white-space:normal;border:0}.stk table.cal thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.stk table.cal tr{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 12px}.stk table.cal th{font-size:1.125rem;padding:0 0 4px}.stk table.cal td{padding:2px 0}.stk table.cal tbody th::before{content:"2026年分の給与収入　";font-size:.875rem;font-weight:400;color:var(--sub)}.stk table.cal td[data-l]::before{content:attr(data-l) "：";color:var(--sub)}.stk table.cal.c4 td:last-child{min-width:0}}/* J818(K83) トースト通知＋シェイク。トースト＝0.25秒で上から降りて2.2秒（長文は5秒＋×で閉じる）／シェイク＝0.4秒・左右に4往復。prefers-reduced-motion では動かさず静止表示 */
 .fx-toast{position:fixed;left:50%;top:max(12px,env(safe-area-inset-top));z-index:2147483000;display:flex;align-items:center;gap:4px;width:max-content;max-width:min(92vw,440px);padding:12px 16px;border-radius:12px;background:#1f2933;color:#fff;font-size:16px;line-height:1.5;box-shadow:0 6px 20px rgba(0,0,0,.25);transform:translate(-50%,calc(-100% - 24px));opacity:0;visibility:hidden;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s linear .25s}
 .fx-toast.on{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s}
 .fx-toast.fx-err{background:#8a1c1c}
@@ -45,7 +45,6 @@
       <a href="/">ホーム</a>
       <a href="/story">毎日ラボとは</a>
       <a href="/read/">読みもの</a>
-      <a href="/about">運営者情報</a>
       <a href="/contact">お問い合わせ</a>
     </nav>
   </div>
@@ -64,13 +63,13 @@
       <ul id="out" aria-live="polite"></ul>
     </div>
     <h2>壁の一覧</h2>
-    <div class="tw"><table class="cal"><thead><tr><th scope="col">2026年分の収入（給与のみ）</th><th scope="col">2025年分</th><th scope="col">合計所得</th><th scope="col">何が変わるか</th></tr></thead><tbody>
-    <tr><th scope="row">136万円</th><td>123万円</td><td>62万円</td><td>配偶者（同一生計配偶者）・扶養親族の所得要件の上限。超えると配偶者は「配偶者特別控除」の側になる。</td></tr>
-    <tr><th scope="row">159万円</th><td>150万円</td><td>85万円</td><td>19歳以上23歳未満の子の特定親族特別控除が満額（63万円）でいられる上限。</td></tr>
-    <tr><th scope="row">163万円</th><td>150万円</td><td>89万円</td><td>勤労学生の所得要件の上限（2025年分は合計所得85万円）。</td></tr>
-    <tr><th scope="row">178万円</th><td>160万円</td><td>104万円</td><td>本人の所得税がかからない目安（給与所得控除74万円＋基礎控除104万円。ほかの控除は考えない場合）。</td></tr>
-    <tr><th scope="row">197万円</th><td>188万円</td><td>123万円</td><td>特定親族特別控除がなくなる上限。</td></tr>
-    <tr><th scope="row">207万円</th><td>201万5,999円</td><td>133万円</td><td>配偶者特別控除の対象になる上限（段階的に小さくなる）。</td></tr>
+    <div class="tw stk"><table class="cal c4"><thead><tr><th scope="col">2026年分の収入（給与のみ）</th><th scope="col">2025年分</th><th scope="col">合計所得</th><th scope="col">何が変わるか</th></tr></thead><tbody>
+    <tr><th scope="row">136万円</th><td data-l="2025年分">123万円</td><td data-l="合計所得">62万円</td><td>配偶者（同一生計配偶者）・扶養親族の所得要件の上限。超えると配偶者は「配偶者特別控除」の側になる。</td></tr>
+    <tr><th scope="row">159万円</th><td data-l="2025年分">150万円</td><td data-l="合計所得">85万円</td><td>19歳以上23歳未満の子の特定親族特別控除が満額（63万円）でいられる上限。</td></tr>
+    <tr><th scope="row">163万円</th><td data-l="2025年分">150万円</td><td data-l="合計所得">89万円</td><td>勤労学生の所得要件の上限（2025年分は合計所得85万円）。</td></tr>
+    <tr><th scope="row">178万円</th><td data-l="2025年分">160万円</td><td data-l="合計所得">104万円</td><td>本人の所得税がかからない目安（給与所得控除74万円＋基礎控除104万円。ほかの控除は考えない場合）。</td></tr>
+    <tr><th scope="row">197万円</th><td data-l="2025年分">188万円</td><td data-l="合計所得">123万円</td><td>特定親族特別控除がなくなる上限。</td></tr>
+    <tr><th scope="row">207万円</th><td data-l="2025年分">201万5,999円</td><td data-l="合計所得">133万円</td><td>配偶者特別控除の対象になる上限（段階的に小さくなる）。</td></tr>
     </tbody></table></div>
     <h2>19歳以上23歳未満の子：特定親族特別控除額（2026年分）</h2>
     <div class="tw"><table class="cal"><thead><tr><th scope="col">子の合計所得金額</th><th scope="col">給与だけの場合の収入</th><th scope="col">控除額</th></tr></thead><tbody><tr><th scope="row">62万円超85万円以下</th><td>136万円超159万円以下</td><td>63万円</td></tr><tr><th scope="row">85万円超90万円以下</th><td>159万円超164万円以下</td><td>61万円</td></tr><tr><th scope="row">90万円超95万円以下</th><td>164万円超169万円以下</td><td>51万円</td></tr><tr><th scope="row">95万円超100万円以下</th><td>169万円超174万円以下</td><td>41万円</td></tr><tr><th scope="row">100万円超105万円以下</th><td>174万円超179万円以下</td><td>31万円</td></tr><tr><th scope="row">105万円超110万円以下</th><td>179万円超184万円以下</td><td>21万円</td></tr><tr><th scope="row">110万円超115万円以下</th><td>184万円超189万円以下</td><td>11万円</td></tr><tr><th scope="row">115万円超120万円以下</th><td>189万円超194万円以下</td><td>6万円</td></tr><tr><th scope="row">120万円超123万円以下</th><td>194万円超197万円以下</td><td>3万円</td></tr></tbody></table></div>
