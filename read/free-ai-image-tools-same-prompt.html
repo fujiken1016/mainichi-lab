@@ -27,6 +27,37 @@
 </script>
 <script src="/oc.js" defer></script>
 <style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
+<style>:root{--j49-s:var(--card);--j49-l:var(--line);--j49-ink:var(--ink);--j49-b:var(--accent);--j49-bt:var(--card)}
+
+/* ---- J1149 検証のポイント番号枠・マーカー・良い/気になる箱・画面下固定バー（このページ内だけ・共有CSS不変）
+   手本＝マイベスト U5(番号丸バッジ+白カード+灰枠)・U11(マーカー linear-gradient(transparent 60%,橙薄 60%))・U12(良い=暖色枠/気になる=灰枠 角丸4〜6)・U3(画面下固定 64px・主ボタン1本) ---- */
+:root{--j49-warm-bg:#fff9f3;--j49-warm-bd:#f0c391;--j49-mk:rgba(255,218,176,.6)}
+@media(prefers-color-scheme:dark){:root{--j49-warm-bg:rgba(255,170,90,.12);--j49-warm-bd:rgba(255,170,90,.5);--j49-mk:rgba(255,196,120,.24)}}
+body ol.j49-pts{list-style:none;margin:16px 0;padding:0;counter-reset:j49;background:var(--j49-s);border:1px solid var(--j49-l);border-radius:8px}
+body ol.j49-pts>li{counter-increment:j49;position:relative;margin:0;padding:12px 14px 12px 56px;border-top:1px solid var(--j49-l);min-height:52px;line-height:1.9;word-break:auto-phrase;text-wrap:pretty}
+body ol.j49-pts>li:first-child{border-top:0}
+body ol.j49-pts>li::before{content:counter(j49);position:absolute;left:14px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--j49-b);color:var(--j49-bt);font-size:14px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center}
+body ol.j49-pts .t{display:block;font-size:1.0625em;font-weight:700;line-height:1.5;margin-bottom:2px;word-break:auto-phrase;text-wrap:balance}
+mark.j49-mk{background:linear-gradient(transparent 60%,var(--j49-mk) 60%);color:inherit;font-weight:700;padding:0}
+.j49-gc{display:grid;gap:10px;margin:16px 0}
+.j49-gc>div{border:1px solid var(--j49-l);border-radius:6px;padding:12px 14px;background:var(--j49-s)}
+.j49-gc>div.g{background:var(--j49-warm-bg);border-color:var(--j49-warm-bd)}
+.j49-gc .t{display:block;font-weight:700;line-height:1.5;margin:0 0 4px;font-size:1.0625em}
+.j49-gc ul{margin:0;padding-left:1.25em}
+.j49-gc li{margin:3px 0;line-height:1.8;word-break:auto-phrase;text-wrap:pretty}
+@media(min-width:640px){.j49-gc{grid-template-columns:1fr 1fr}}
+.j49-bar{display:none}
+@media(max-width:767px){
+ html{scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+ .j49-bar:not([hidden]){position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;gap:12px;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0px));background:var(--j49-s);border-top:1px solid var(--j49-l);box-shadow:0 -1px 2px rgba(0,0,0,.08)}
+ body.j49-on{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+ .j49-bar-t{flex:1 1 auto;min-width:0;font-size:14px;font-weight:700;line-height:1.5;color:var(--j49-ink);word-break:auto-phrase;text-wrap:pretty}
+ .j49-bar-b{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;border-radius:8px;background:var(--j49-b);color:var(--j49-bt);font-size:16px;font-weight:700;line-height:1.3;text-decoration:none;white-space:nowrap;box-shadow:0 3px 0 rgba(0,0,0,.28)}
+ .j49-bar-b:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
+ .j49-bar-b:focus-visible{outline:3px solid var(--j49-ink);outline-offset:2px}
+}
+@media print{.j49-bar{display:none!important}body.j49-on{padding-bottom:0}}
+</style>
 </head>
 <body>
 <header class="site">
@@ -54,7 +85,7 @@
     </figure>
 
     <p>このサイトの読みものには、記事ごとに挿絵を2枚以上入れています。毎日のように記事を書くと、画像も毎日要ります。有料の画像生成サービスを契約せずにどこまで回せるのかを知りたくて、2026年10月17日に、無料で使えそうなAI画像生成の手段を10通り、同じお題で一度に試しました。</p>
-    <p>先に結論です。10手段のうち、その日に画像が出たのは<strong>5手段</strong>でした。APIで使う方法は、無料枠が0か残高が0で4手段とも出ませんでした。いちばん使いやすかったのは、<strong>手元のPCで動かす方法（約32秒で1枚・回数の上限なし・0円）</strong>です。その後、記事用に作った29枚のうち、使えたのは19枚でした。</p>
+    <p>先に結論です。10手段のうち、その日に画像が出たのは<strong>5手段</strong>でした。APIで使う方法は、無料枠が0か残高が0で4手段とも出ませんでした。いちばん使いやすかったのは、<strong><mark class="j49-mk">手元のPCで動かす方法（約32秒で1枚・回数の上限なし・0円）</mark></strong>です。その後、記事用に作った29枚のうち、使えたのは19枚でした。</p>
 
     <nav class="related-posts" aria-label="目次">
       <h2>目次</h2>
@@ -100,7 +131,7 @@
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">OpenAI API</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">出なかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">—</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">残高0の応答</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">Hugging Face の推論API</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">出なかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">—</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">410と402の応答（終了・要課金）</td></tr>
 </tbody></table></div>
-    <p>意外だったのは、<strong>APIの残高が0でも、同じ会社の無料Web版では画像が出た</strong>ことです。ChatGPTはAPIが使えない状態でも、無料のWeb版では1枚出ました。「APIが使えないから画像は作れない」と判断するのは早すぎました。</p>
+    <p>意外だったのは、<strong><mark class="j49-mk">APIの残高が0でも、同じ会社の無料Web版では画像が出た</mark></strong>ことです。ChatGPTはAPIが使えない状態でも、無料のWeb版では1枚出ました。「APIが使えないから画像は作れない」と判断するのは早すぎました。</p>
     <p>ただし、Web版は人が画面で操作する前提のサービスです。プログラムから自動で操作すると、規約に触れたり、アカウントを止められたりするおそれがあります。実際、同じ日に、ログインした別の生成サービスを自動操作していたアカウントが2つ止められました。なので、毎日たくさん作る用途にはWeb版を使わず、手元のPCで動かす方法を中心にしています。</p>
     <p>商用利用の条件も、手段ごとに確かめた範囲が違います。Hugging Faceの2つのモデルは、モデルの説明ページでApache-2.0と確認しました。手元で使ったJuggernaut-XLは、配布ページでCreativeML OpenRAIL-M（出力の利用は可能で、使い方の制限条項がある）と確認しましたが、規約の全文までは読めていません。ChatGPTとGeminiのWeb版、Pollinationsは、この日に規約ページを取得できなかったか確認していないので、ここでは「要確認」とします。</p>
     <p>なお、GeminiのAPIは請求を有効にすると使える状態でした（上の表）。画像の費用は測っていませんが、音声合成（TTS）なら、読み上げる字数から音声の長さと料金を出せる<a href="/gemini-tts-cost/">Gemini TTSの費用計算機</a>を用意しています。</p>
@@ -156,18 +187,31 @@
 
     <h2 id="junban">6. いま使っている順番</h2>
     <p>この結果から、記事の挿絵は次の順番で作っています。</p>
-    <ol>
-      <li><strong>手元のPC（SDXL Lightning）。</strong>回数を気にせず何枚でも作り直せるので、雰囲気の挿絵とアイキャッチはまずここ</li>
-      <li><strong>ChatGPTかGeminiの無料Web版を、自分の手で。</strong>和室のように「その場所らしさ」が要る絵、手元で何度やってもうまくいかない絵だけ</li>
-      <li><strong>Hugging Faceの公開デモ。</strong>速いが、無料枠が1日数枚で尽きるので、試しに使う程度</li>
-      <li><strong>自分で図を書く。</strong>数字・矢印・文字が入る図は最初からこれ。このサイトのグラフは全部この方法です</li>
+    <ol class="j49-pts" aria-label="いま使っている4つの順番">
+      <li><b class="t">手元のPC（SDXL Lightning）</b>回数を気にせず何枚でも作り直せるので、雰囲気の挿絵とアイキャッチはまずここ</li>
+      <li><b class="t">ChatGPTかGeminiの無料Web版を、自分の手で</b>和室のように「その場所らしさ」が要る絵、手元で何度やってもうまくいかない絵だけ</li>
+      <li><b class="t">Hugging Faceの公開デモ</b>速いが、無料枠が1日数枚で尽きるので、試しに使う程度</li>
+      <li><b class="t">自分で図を書く</b>数字・矢印・文字が入る図は最初からこれ。このサイトのグラフは全部この方法です</li>
     </ol>
     <p>手元で動かす方法は、最初の準備（ソフトとモデルのダウンロード）に手間がかかります。それでも、毎日使うなら、1日の枠を気にしなくていいことの方が大きいと感じています。準備に必要な容量や手順は、使うPCによって違うので、ここでは書いていません。</p>
+
+        <h3>1番目の「手元のPC」：実測でわかった点</h3>
+    <div class="j49-gc">
+      <div class="g"><b class="t">良かった点</b><ul>
+        <li>約32秒で1枚（10月17日の実測）</li>
+        <li>回数の上限がない・0円</li>
+        <li>何度でも作り直せるので、雰囲気の挿絵に向く</li>
+      </ul></div>
+      <div><b class="t">気になる点</b><ul>
+        <li>「和室」は描けなかった（4枚のうち和室らしくなったのはFLUXだけ）</li>
+        <li>最初の準備（ソフトとモデルのダウンロード）に手間がかかる</li>
+      </ul></div>
+    </div>
 
     <h2 id="matome">まとめ</h2>
     <ul>
       <li>2026年10月17日に無料のAI画像生成10手段を同じお題で試し、画像が出たのは<strong>5手段</strong>。APIの4手段は、無料枠0か残高0で出ませんでした</li>
-      <li>手元のPCで動かす方法は<strong>約32秒で1枚・上限なし・0円</strong>。お題への忠実さは、公開デモのFLUXの方が上でした</li>
+      <li>手元のPCで動かす方法は<strong><mark class="j49-mk">約32秒で1枚・上限なし・0円</mark></strong>。お題への忠実さは、公開デモのFLUXの方が上でした</li>
       <li>記事用に作った<strong>29枚のうち19枚</strong>を使いました。没の理由は、文字のような模様・物の形・図の意味・写真風の4つでした</li>
     </ul>
     <p>次の1アクションとして、自分のブログで使いたい絵を1つ決めて、同じお題を2〜3の手段に出してみてください。1回並べるだけで、自分の用途にどれが合うかがかなり分かります。</p>
@@ -200,5 +244,15 @@
     <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
   </div>
 </footer>
+<div class="j49-bar" id="j49-bar" role="region" aria-label="記事の見どころへ移動" hidden><div class="j49-bar-t" id="j49-bar-t"></div><a class="j49-bar-b" id="j49-bar-b" href="#">結果の表へ</a></div>
+<script>(function(){var bar=document.getElementById('j49-bar');if(!bar)return;
+var steps=[["table","10手段の結果を表で見る","結果の表へ"],["junban","いま使っている順番","順番へ"],["matome","結論を3行で読む","まとめへ"]];var t=document.getElementById('j49-bar-t'),b=document.getElementById('j49-bar-b'),cur=-2,tick=false;
+function upd(){tick=false;var vh=window.innerHeight,n=-1;
+for(var i=0;i<steps.length;i++){var el=document.getElementById(steps[i][0]);if(el&&el.getBoundingClientRect().top>vh*.7){n=i;break;}}
+var show=(window.scrollY||0)>vh*.6&&n>=0;
+if(n!==cur&&n>=0){t.textContent=steps[n][1];b.textContent=steps[n][2];b.setAttribute('href','#'+steps[n][0]);}
+cur=n;bar.hidden=!show;document.body.classList.toggle('j49-on',show);}
+function req(){if(!tick){tick=true;requestAnimationFrame(upd);}}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();})();</script>
 </body>
 </html>
