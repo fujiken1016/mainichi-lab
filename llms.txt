@@ -93,6 +93,15 @@
 - [ふるさと納税で上限額を超えるといくら自己負担？年の途中で収入が減る年の上限も数字で](https://mainichi-lab.com/read/furusato-nozei-jogengaku-chouka-jikofutan-shunyu-gen-hyo)
 - [医療費控除・iDeCoがあるとふるさと納税の上限額はいくら下がる？年収別の表](https://mainichi-lab.com/read/furusato-nozei-jogengaku-iryohi-ideco-sagaru-kingaku-hyo)
 
+## 年金の繰上げ・繰下げと在職老齢年金（増減率・損益分岐・加給年金・みなし増額を日本年金機構の資料で整理）
+
+- [年金の繰上げ・繰下げ・働きながら受ける数字まとめ：目的別に探す](https://mainichi-lab.com/read/nenkin-kurisage-kuriage-zairou-kakyu-kazu-ichiran-guide)
+- [年金の繰下げ・繰上げの増減率と損益分岐：1か月ごとの早見表（累計が逆転する年齢つき）](https://mainichi-lab.com/read/nenkin-kurisage-kuriage-zougenritsu-sonekibunki-nenrei-hayami-hyo)
+- [在職老齢年金の支給停止額を計算表に：基準額65万円（令和8年度）で月給・賞与別にいくら止まるか](https://mainichi-lab.com/read/zairou-rourei-nenkin-shikyu-teishi-r8-65man-keisan-hyo)
+- [繰下げで加給年金・振替加算はどうなる？待機中に失う額と取り戻す年数の表](https://mainichi-lab.com/read/kakyu-nenkin-furikae-kasan-kurisage-taiki-sonshitsu-hyo)
+- [年金を70歳過ぎてから請求すると？5年さかのぼりの「みなし増額」を請求年齢別の表で](https://mainichi-lab.com/read/nenkin-70sai-igo-seikyu-sakanobori-minashi-zogaku-hyo)
+- [年金の繰上げ受給でできなくなること・減る金額：60〜64歳の年金額と判定表](https://mainichi-lab.com/read/nenkin-kuriage-gengaku-dekinakunaru-koto-hantei-hyo)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
