@@ -17,7 +17,7 @@
 - [KDPのペーパーバックを自作の組版で入稿した実測：余白・背幅・表紙の数字（A5・62ページ）](https://mainichi-lab.com/read/kdp-paperback-specs-measured)
 - [Qiita記事を19本書いて分かった、「伸びる型」が自分には効かなかった話](https://mainichi-lab.com/read/qiita-19-articles-measured)
 - [アフィリエイトの「穴場ジャンル」を案件数で探した記録：16カテゴリを6週あけて数え直した（実測）](https://mainichi-lab.com/read/affiliate-niche-count-measured)
-- [同じ広告主でもASPを変えると、アフィリエイト単価は5〜7倍違う（実例つき）](https://mainichi-lab.com/read/asp-fee-comparison)
+- [同じ広告主でもASPで掲載単価は違う：比べる前に「成果の条件」をそろえる（実例つき）](https://mainichi-lab.com/read/asp-fee-comparison)
 - [ブログの挿絵を無料で作れるAI画像生成、10手段を同じお題で試した（実測）](https://mainichi-lab.com/read/free-ai-image-tools-same-prompt)
 - [AIの予約タスクを約100本回して、週の利用上限を使い切った記録（実測）](https://mainichi-lab.com/read/scheduled-tasks-model-inherit)
 
