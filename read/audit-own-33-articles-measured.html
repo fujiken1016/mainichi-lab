@@ -21,7 +21,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/audit-own-33-articles-measured/fig1_fail_by_period.png","headline":"自分のブログ記事33本を自作の検査に通したら、落ちた6本のうち5本は基準を作る前の記事だった（実測）","description":"mainichi-lab.comの読みもの33本に、自作の記事チェックを2026年11月11日に実行した結果です。不合格は6本で、うち5本は基準を作る前の8月13日公開でした。落ちた29項目の内訳と、この検査では言えないことも書きます。","inLanguage":"ja","datePublished":"2026-11-11T10:00:00+09:00","dateModified":"2026-11-23","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/audit-own-33-articles-measured"},"url":"https://mainichi-lab.com/read/audit-own-33-articles-measured"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/audit-own-33-articles-measured/fig1_fail_by_period.png","headline":"自分のブログ記事33本を自作の検査に通したら、落ちた6本のうち5本は基準を作る前の記事だった（実測）","description":"mainichi-lab.comの読みもの33本に、自作の記事チェックを2026年11月11日に実行した結果です。不合格は6本で、うち5本は基準を作る前の8月13日公開でした。落ちた29項目の内訳と、この検査では言えないことも書きます。","inLanguage":"ja","datePublished":"2026-11-11T10:00:00+09:00","dateModified":"2026-12-01","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/audit-own-33-articles-measured"},"url":"https://mainichi-lab.com/read/audit-own-33-articles-measured"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"自作の記事検査を33本に当てた実測","item":"https://mainichi-lab.com/read/audit-own-33-articles-measured"}]}
 </script>
@@ -55,6 +55,7 @@
 
     <p>僕は個人サイト「毎日ラボ」の読みものを、自作の検査スクリプトで機械的にチェックしてから公開しています。この検査を、すでに公開している33本すべてに当て直してみました（2026年11月11日に実行）。</p>
     <p>先に結論です。<strong>33本のうち27本が合格、6本が不合格でした。不合格の6本のうち5本は、検査基準を作った2026年9月4日より前の、8月13日に公開した記事です。</strong>基準を作った後に公開した28本のうち、落ちたのは割り勘のまとめページ1本だけでした。ただし、基準に合わせて書いた記事が基準に通るのは当たり前なので、これは「基準が正しい」証拠ではありません。読まれたかどうかも、今回は測っていません。</p>
+    <div class="note"><p><strong>12月1日の追記：</strong>この結果は11月11日の基準で数えたものです。その後に検査へ項目を足して129本に当て直すと、9月7日〜11月10日の27本は20本が不合格になりました。くわしくは<a href="#saisoku">第8節</a>に書きました。</p></div>
 
     <nav class="related-posts" aria-label="目次">
       <h2>目次</h2>
@@ -66,6 +67,7 @@
         <li><a href="#hub">5. 基準を作った後で、1本だけ落ちた理由</a></li>
         <li><a href="#genkai">6. この結果から言えないこと</a></li>
         <li><a href="#howto">7. 自分の記事で同じことをするなら</a></li>
+        <li><a href="#saisoku">8. 12月1日の再測定：基準を足したら、足す前の記事の多くが落ちた</a></li>
         <li><a href="#faq">よくある質問</a></li>
         <li><a href="#matome">まとめ</a></li>
       </ul>
@@ -74,6 +76,7 @@
     <h2 id="tehon">1. よくある公開前チェックリストと、足りなかったもの</h2>
     <p>検索して上位に出た、レンタルサーバー会社の「ブログ記事の公開前チェックリスト」を開きました（2026年11月11日）。タイトル・リード・構成・見出し・本文・モバイル・SEOの基本の7グループ、全25項目が並んでいます。「タイトルは30文字前後」「リードは300〜400字」のように目安の数字も書かれていて、そのまま使える内容です。</p>
     <p>一方で、書き手が自分の記事に当てたら何本が落ちたか、という数字は載っていません。結論を冒頭に置く構成でも、表を使った比較でもなく、項目の一覧が中心でした。この記事で書くのは、そこです。項目の一覧ではなく、<strong>自分の記事に当てた結果の数字</strong>を出します。</p>
+<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">検索上位のチェックリスト記事に、あったものと無かったもの（2026年11月11日に開いて確認）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">あった</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">無かった</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">構成</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">7グループ・全25項目の一覧</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">結論を冒頭に置く構成、表での比較</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">目安の数字</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「タイトルは30文字前後」「リードは300〜400字」</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">書き手が自分の記事に当てた結果</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">落ちた本数</th><td style="padding:8px 8px 8px 0;;vertical-align:top">なし</td><td style="padding:8px 0 8px 8px;;vertical-align:top">何本が落ちたか</td></tr></tbody></table></div>
 
     <h2 id="what">2. 僕の検査は何を数えているのか</h2>
     <p>検査は、記事のHTMLを読んで、数えられるものだけを数えます。内容の正しさや文章のうまさは見ません。主な項目は表1のとおりです。</p>
@@ -124,6 +127,11 @@
 
     <h2 id="hub">5. 基準を作った後で、1本だけ落ちた理由</h2>
     <p>9月以降に公開した記事で唯一落ちたのは、2026年11月1日に公開した「割り勘の分け方を場面別に計算した読みもの5本」というまとめページです。本文は1,676字で、画像が0枚、数字26件のうち21件（81%）に出典や時点がありませんでした。</p>
+    <ul>
+      <li>本文：1,676字</li>
+      <li>画像：0枚</li>
+      <li>数字26件のうち21件（81%）に出典・時点なし</li>
+    </ul>
     <p>個別の記事を想定した検査を、5本の記事をつなぐ一覧のようなページにも同じ強さで当てるのは、そもそも筋が違うかもしれません。ただ、読む人から見ると、数字だけが並んで出どころが分からないのは変わりません。どう直すか、あるいは直さずに検査の対象から外すかは、まだ決めていません。</p>
 
     <h2 id="genkai">6. この結果から言えないこと</h2>
@@ -143,8 +151,28 @@
       <li>落ちた記事を直すか、直さないなら理由を書くかを決めます。</li>
     </ol>
 
+
+    <h2 id="saisoku">8. 12月1日の再測定：基準を足したら、足す前の記事の多くが落ちた</h2>
+    <p>この記事を書いた11月11日の後、検査に3つの項目を足しました（11月26日）。「図・画像は800字につき1枚」「各h2の節に図・表・画像・リストのどれかを最低1つ」「視覚要素をはさまない地の文は700字まで」です。文字ばかりで読みづらい、という僕自身の判断で、数値は上位記事を測ったものではなく僕が置いた線です。</p>
+    <p>12月1日に、読みもの129本（一覧ページを除く）へ同じ検査を当て直しました。<strong>11月11日は「基準を作った後の28本は1本を除いて合格」でしたが、同じ時期（9月7日〜11月10日）の27本は、今は20本が不合格です。</strong></p>
+    <figure class="pic">
+      <img src="/read/img/audit-own-33-articles-measured/j1111-remeasure129.webp" width="1440" height="1047" alt="読みもの129本に自作の検査を当て直した結果の棒グラフ。8月13日公開の5本は5本が不合格、9月7日から11月10日の27本は20本が不合格、11月11日から25日の37本は32本が不合格、11月26日以降の60本は0本が不合格。" loading="lazy">
+      <figcaption>図4：公開時期ごとの不合格の本数（2026年12月1日の再測定）</figcaption>
+    </figure>
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：公開時期ごとの結果（2026年12月1日の再測定。読みもの129本・一覧ページを除く）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">公開時期</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">本数</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">不合格</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">本文の長さ（中央値）</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">8月13日公開（基準を作る前）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">5本</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">5本</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">3,174字</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">9月7日〜11月10日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">27本</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">20本</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">5,406字</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">11月11日〜11月25日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">37本</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">32本</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">4,182字</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">11月26日以降</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">60本</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0本</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">3,765字</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">合計</th><td style="padding:8px 8px 8px 0;;vertical-align:top">129本</td><td style="padding:8px 8px 8px 0;;vertical-align:top">57本</td><td style="padding:8px 0 8px 8px;;vertical-align:top"></td></tr></tbody></table></div>
+    <p>不合格57本のうち49本は、落ちた理由が視覚要素の項目だけです。文章そのものを直したわけではなく、物差しに項目を足したら、足す前の記事が落ちました。</p>
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：不合格57本に付いた理由（1本に複数付く。2026年12月1日）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">理由</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">本数</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">各h2の節に、図・表・画像・リストが1つも無い節がある</th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">52本</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">図・画像が800字につき1枚に足りない</th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">31本</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">視覚要素をはさまない地の文が700字を超える</th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">17本</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">表・箇条書き・目次の不足</th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">5本</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">D以外（出典・時点、まとめ、一文の長さ、本文の長さ、utm）</th><td style="padding:8px 0 8px 8px;;vertical-align:top">8本</td></tr></tbody></table></div>
+    <p>11月26日以降の60本が0本なのは、足した基準を見ながら書いたからです。11月11日に「基準に合わせて書いた記事が通るのは当然」と書いたのと同じ構図で、基準が良いかどうかの証拠にはなりません。</p>
+    <p>基準を作る前の8月13日公開の5本は、3週間たった今も5本とも不合格です。割り勘のまとめページも、今回は「一文が90字を超える文が30文中3つ（10%）」と「数値65件のうち54件（83%）に出典・時点なし」で落ちました。直すか、検査の対象から外すかは、まだ決めていません。</p>
+    <ul>
+      <li><strong>言えること：</strong>物差しを後から足すと、足す前の記事は大きく落ちる</li>
+      <li><strong>言えないこと：</strong>落ちた記事が読みづらいか、検索でどう扱われるかは、この測定では分かりません</li>
+      <li><strong>次にすること：</strong>落ちた57本のうち、表示の多い記事から視覚要素を足し、前後の表示・クリックを測る</li>
+    </ul>
+
     <h2 id="faq">よくある質問</h2>
     <h3>記事の文字数は何字以上必要ですか？</h3>
+<div class="note"><p><strong>答え：</strong>Googleに好みの文字数はありません。僕の3,000字は自分用の線です。</p></div>
     <p>Googleは公式に、好みの文字数はないと書いています（検索セントラル「役に立つ、信頼できる、ユーザー第一のコンテンツ」、2026年11月11日取得）。この記事の3,000字は、僕が読み通せるかを見るために置いた自分の線で、検索の条件ではありません。</p>
     <h3>この検査ツールは公開していますか？</h3>
     <p>公開していません。手元のスクリプトで、記事のHTMLから表・画像・文字数・出典の手がかりなどを数えているだけです。数える項目は表1に書いたので、同じものは自分で作れます。</p>
@@ -173,7 +201,7 @@
   </div>
 </main>
 
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-11">2026年11月11日</time>　最終更新：<time datetime="2026-11-23">2026年11月23日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-11">2026年11月11日</time>　最終更新：<time datetime="2026-12-01">2026年12月1日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
