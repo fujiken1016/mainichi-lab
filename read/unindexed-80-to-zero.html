@@ -21,7 +21,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/unindexed-80-to-zero/hero_aigen.webp","headline":"「検出 - インデックス未登録」80件が0件になるまでの記録（実測）","description":"Search Consoleで「検出 - インデックス未登録」が80件たまっていた個人サイトで、原因を全件調べ、内部リンクと登録リクエストで手当てした記録です。1日に69件の登録リクエストが通ったこと、80件が0件になっても「参照元ページ」の表示は変わらなかったことを、観測日つきで書きます。","inLanguage":"ja","datePublished":"2026-11-03T10:00:00+09:00","dateModified":"2026-11-03T10:00:00+09:00","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/unindexed-80-to-zero"},"url":"https://mainichi-lab.com/read/unindexed-80-to-zero"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/unindexed-80-to-zero/hero_aigen.webp","headline":"「検出 - インデックス未登録」80件が0件になるまでの記録（実測）","description":"Search Consoleで「検出 - インデックス未登録」が80件たまっていた個人サイトで、原因を全件調べ、内部リンクと登録リクエストで手当てした記録です。1日に69件の登録リクエストが通ったこと、80件が0件になっても「参照元ページ」の表示は変わらなかったことを、観測日つきで書きます。","inLanguage":"ja","datePublished":"2026-11-03T10:00:00+09:00","dateModified":"2026-12-01","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/unindexed-80-to-zero"},"url":"https://mainichi-lab.com/read/unindexed-80-to-zero"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"インデックス未登録80件が0件になるまで","item":"https://mainichi-lab.com/read/unindexed-80-to-zero"}]}
 </script>
@@ -65,6 +65,7 @@
         <li><a href="#result">5. 6日後の結果：80件が0件に</a></li>
         <li><a href="#unknown">6. 分かっていないこと</a></li>
         <li><a href="#lesson">7. 同じ状態の人に伝えたいこと</a></li>
+        <li><a href="#after">8. その後：0のままではなかった（11月25日まで）</a></li>
         <li><a href="#matome">まとめ</a></li>
       </ul>
     </nav>
@@ -171,7 +172,12 @@
     <p>404の3件は、9月16日に中身を調べました。2件は、本文の文字列をGoogleがURLと読み違えたもので、該当するリンクはサイトのどこにもありませんでした。残り1件は、配信サービスのメールアドレス保護の仕組みが使う、もともと404を返すアドレスでした。どれも直す必要はありませんでした。</p>
 
     <h2 id="unknown">6. 分かっていないこと</h2>
-    <p>いちばん正直に書いておきたいのは、ここです。</p>
+    <p>いちばん正直に書いておきたいのは、ここです。先に、分かっていることと分かっていないことを分けます。</p>
+    <ul>
+      <li>分かっていること：9月9日に、未登録は0件、登録済みは189ページでした（表3）</li>
+      <li>分かっていないこと：内部リンクと登録リクエストのどちらが効いたのか</li>
+      <li>分かっていないこと：URL検査の「参照元ページ」が、載ったあとも動かなかった理由</li>
+    </ul>
     <p>手当ての前に「これが変われば内部リンクが効いた証拠だ」と決めていた指標がありました。URL検査の「参照元ページ」です。ところが、変換ページの代表として見ていた1ページは、9月9日にはインデックスに載っていたのに、<strong>「参照元ページ」は「検出されませんでした」のまま</strong>でした。9月16日に見ても同じでした。</p>
     <p>そのページの「前回のクロール」は9月3日で、ちょうど登録リクエストを送った日です。なので、<strong>このページについては、内部リンクより登録リクエストのほうが直接効いた可能性が高い</strong>と見ています（推定）。一方で、変換ページの親（一覧ページ）は9月4日の時点で「参照元ページ」にトップとクイズの一覧が表示されるようになっていて、内部リンクをGoogleが認識し始めた形跡もありました。</p>
     <p>内部リンク、登録リクエスト、修正の検証、サイトマップの再送信を2日間でまとめてやったので、どれがどれだけ効いたのかは切り分けられません。立ち上げたばかりのサイトなので、何もしなくても時間がたてば載っていった可能性も残ります。同じ時期のサーバーエラーと検索の表示回数の動きは、<a href="/read/search-503-recovery-measured">503を出したあとの実測</a>に書きました。</p>
@@ -187,12 +193,23 @@
       <li><strong>効いたかどうかの指標を1つに絞りすぎない。</strong>結果（インデックス登録）が先に出て、見ていた指標が動かないこともありました。</li>
     </ol>
 
+    <h2 id="after">8. その後：0のままではなかった（11月25日まで）</h2>
+    <p>この記事の結論は、9月9日の確認です。その後も毎週、同じ「ページのインデックス登録」の画面で数字を取り直していました。表は、そのうち値が動いた9回分です（9月16日・9月30日・11月4日は前の回と同じ値でした）。測定日と、Search Consoleに出ているデータの日付は、数日から2週間ずれる回があります。</p>
+<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：週次の再測定（Search Console「ページのインデックス登録」）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">測定日（2026年）</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">検出 - インデックス未登録（件）</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">インデックス登録済み（ページ）</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">9月9日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">189</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">9月23日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">189</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">10月8日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">186</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">10月15日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">185</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">10月21日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">183</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">10月28日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">191</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">11月11日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">223</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">11月18日</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">12</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">234</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">11月25日</th><td style="padding:8px 8px 8px 0;;vertical-align:top">15</td><td style="padding:8px 0 8px 8px;;vertical-align:top">235</td></tr></tbody></table></div>
+<figure class="pic">
+      <img src="/read/img/unindexed-80-to-zero/j1102-weekly.webp" width="1440" height="1522" alt="検出 - インデックス未登録の件数の週次推移。9月9日0件、9月23日1件、10月8日0件、10月15日0件、10月21日0件、10月28日1件、11月11日2件、11月18日12件、11月25日15件" loading="lazy">
+      <figcaption>図：「検出 - インデックス未登録」の週次の件数（Search Consoleの週次再測定。測定日と実データの日付は数日〜2週間ずれる日がある）</figcaption>
+    </figure>
+    <p>読み取れることは2つあります。ひとつは、登録済みのページが189から235に増えていることです。サイトにページを足すのに合わせて、載っています。もうひとつは、「検出 - 未登録」が10月21日まで0〜1件で保たれたあと、11月に入って2件、12件、15件と積み上がったことです。11月18日の回は、登録済みが51ページ増えた週で、未登録が12件出ました。新しく公開したページのクロール待ちの可能性があります（推定）。ただ、この12件と15件がどのURLかは、取っていません。</p>
+    <p>9月9日の「0件」は、手当ての結果として本当の数字でした。ただ、「0のまま保たれる」とは言えませんでした。ページを増やすたびに、クロール待ちは出てきます。次にやるのは、15件のURLを書き出して、記事・変換ページ・クイズの種類ごとに数えることと、内部リンクが届いているかをURL検査の「参照元ページ」で見ることです。</p>
+
     <h2 id="matome">まとめ</h2>
     <ul>
       <li>2026年9月3日に<strong>80件</strong>あった「検出 - インデックス未登録」は、9月9日の確認で<strong>0件</strong>になり、登録済みのページは91から189に増えました</li>
       <li>原因の中心は、インデックス済みのページから届く内部リンクの少なさでした。変換ページ30件の平均は0.5本でした</li>
       <li>登録リクエストは9月4日に69件送り、上限の表示は出ませんでした。4件のエラーは再試行で通りました</li>
       <li>何が効いたのかは切り分けられていません。「参照元ページ」の表示は、インデックスに載ったあとも変わりませんでした</li>
+      <li>その後の週次の再測定（11月25日まで）では、「検出 - 未登録」は11月18日に12件、25日に15件。0のままではありませんでした。登録済みは235ページです</li>
     </ul>
     <p>次の1アクションとして、自分のサイトのSearch Consoleで「検出 - インデックス未登録」を開き、一覧を書き出して、ページの種類ごとに数えてみてください。何件が同じ種類かが分かるだけで、手を入れる場所が決まります。</p>
     <p>ほかにも、自分で運営して測った記録を書いています。<a href="/read/gsc-anonymous-queries-exam-day">Search Consoleのクエリ表が見えなかった日</a>もどうぞ。</p>
@@ -209,7 +226,7 @@
   </div>
 </main>
 
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-03">2026年11月3日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-03">2026年11月3日</time>　最終更新：<time datetime="2026-12-01">2026年12月1日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
