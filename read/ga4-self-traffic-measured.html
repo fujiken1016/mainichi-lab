@@ -21,7 +21,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/ga4-self-traffic-measured/hero_aigen.webp","headline":"個人サイトのGA4、表示回数の17〜42%は本番以外のホストだった（実測）","description":"自分で運営する2つのサイトのGA4を、ホスト名ごとに分けて数えました。開発中の自分のアクセス(localhost)とCloudflareの既定ドメイン(pages.dev)が、表示回数の17〜42%を占めていた記録と、除外フィルタを作るときに分かったGA4の仕様を、観測日つきで書きます。","inLanguage":"ja","datePublished":"2026-11-01T10:00:00+09:00","dateModified":"2026-11-01T10:00:00+09:00","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/ga4-self-traffic-measured"},"url":"https://mainichi-lab.com/read/ga4-self-traffic-measured"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/ga4-self-traffic-measured/hero_aigen.webp","headline":"個人サイトのGA4、表示回数の17〜42%は本番以外のホストだった（実測）","description":"自分で運営する2つのサイトのGA4を、ホスト名ごとに分けて数えました。開発中の自分のアクセス(localhost)とCloudflareの既定ドメイン(pages.dev)が、表示回数の17〜42%を占めていた記録と、除外フィルタを作るときに分かったGA4の仕様を、観測日つきで書きます。","inLanguage":"ja","datePublished":"2026-11-01T10:00:00+09:00","dateModified":"2026-12-01","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/ga4-self-traffic-measured"},"url":"https://mainichi-lab.com/read/ga4-self-traffic-measured"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"GA4に混ざっていた本番以外のホスト","item":"https://mainichi-lab.com/read/ga4-self-traffic-measured"}]}
 </script>
@@ -54,7 +54,12 @@
     </figure>
 
     <p>僕は個人でいくつかの小さなWebサイトを運営していて、アクセス解析にはGoogleアナリティクス4（GA4）を使っています。立ち上げから1か月ほどたったころ（2026年8月14日と9月3日に実測）、GA4の「表示回数」をホスト名（どのドメインで見られたか）ごとに分けてみました。</p>
-    <p>先に結論です。2026年8月6日〜9月2日の28日間で、表示回数のうち本番ドメイン以外が占めた割合は、<strong>1つ目のサイト群で17.2%、2つ目で42.1%</strong>（574中99、140中59）でした（9月3日に確認）。中身は、開発中の自分のアクセス（localhost・127.0.0.1）と、Cloudflare Pagesが最初に割り当てる既定ドメイン（〜.pages.dev）です。どちらも、何もしなければ本番の数字と同じ表に足されます。同じCloudflare Pagesでは、運用メモがURLで読める状態も見つかりました。対処を6通り試した記録は<a href="/read/cf-pages-hide-internal-files">Cloudflare Pagesで内部ファイルを404にする方法</a>です。公開する側に鍵が混ざっていないかを自分のリポジトリで探した記録は<a href="/read/claude-code-secret-scan-measured">Claude Codeに秘密を読ませない設定と、鍵を探した結果</a>にあります。</p>
+    <p>先に結論です。2026年8月6日〜9月2日の28日間で、表示回数のうち本番ドメイン以外が占めた割合は、<strong>1つ目のサイト群で17.2%、2つ目で42.1%</strong>（574中99、140中59）でした（9月3日に確認）。中身は次の2つです。</p>
+    <ul>
+      <li>開発中の自分のアクセス（localhost・127.0.0.1）</li>
+      <li>Cloudflare Pagesが最初に割り当てる既定ドメイン（〜.pages.dev）</li>
+    </ul>
+    <p>どちらも、何もしなければ本番の数字と同じ表に足されます。同じCloudflare Pagesでは、運用メモがURLで読める状態も見つかりました。対処を6通り試した記録は<a href="/read/cf-pages-hide-internal-files">Cloudflare Pagesで内部ファイルを404にする方法</a>です。公開する側に鍵が混ざっていないかを自分のリポジトリで探した記録は<a href="/read/claude-code-secret-scan-measured">Claude Codeに秘密を読ませない設定と、鍵を探した結果</a>にあります。</p>
 
     <nav class="related-posts" aria-label="目次">
       <h2>目次</h2>
@@ -65,12 +70,19 @@
         <li><a href="#bot">4. 国別に見たら、日本からは1人だった</a></li>
         <li><a href="#spec">5. 除外しようとして分かったGA4の仕様</a></li>
         <li><a href="#howto">6. 小さなサイトで最初にやること</a></li>
+        <li><a href="#after">7. その後：開発環境ではタグを読み込まない設定を入れた</a></li>
         <li><a href="#matome">まとめ</a></li>
       </ul>
     </nav>
 
     <h2 id="tehon">1. よく読まれている解説と、足りなかったもの</h2>
-    <p>書く前に、「GA4 自分のアクセス 除外」で検索して上位の解説記事を開きました（2026年10月29日）。どれも手順は丁寧で、社内のIPアドレスを「内部トラフィック」として定義してフィルタで外す方法、Googleタグマネージャーで自分のブラウザに目印のCookieを付ける方法、ホスト名でステージング環境を外す方法が紹介されていました。「フィルタはいきなり有効にせず、まずテスト状態で確認する」という注意も共通しています。</p>
+    <p>書く前に、「GA4 自分のアクセス 除外」で検索して上位の解説記事を開きました（2026年10月29日）。どれも手順は丁寧で、紹介されていた方法は次の3つです。</p>
+    <ul>
+      <li>社内のIPアドレスを「内部トラフィック」として定義して、フィルタで外す</li>
+      <li>Googleタグマネージャーで、自分のブラウザに目印のCookieを付ける</li>
+      <li>ホスト名で、ステージング環境を外す</li>
+    </ul>
+    <p>「フィルタはいきなり有効にせず、まずテスト状態で確認する」という注意も共通しています。</p>
     <p>一方で、「実際にどれくらい混ざるのか」という数字は、開いた記事のどれにも載っていませんでした。手順は分かっても、自分のサイトでやる価値があるのかは判断できません。そこで、自分のサイトの数字をそのまま出すことにしました。</p>
 
     <h2 id="hostname">2. ホスト名で分けた結果（2回分）</h2>
@@ -164,11 +176,30 @@
     </ol>
     <p>母数の小さいサイトほど、この数十回の差で「伸びた」「落ちた」の判断が変わります。僕は検索での伸びを判断するときは、GA4ではなくSearch Consoleの数字を使うようにしました。Search Consoleは検索結果での表示とクリックだけを数えるので、開発中の自分のアクセスは入りません。</p>
 
+    <h2 id="after">7. その後：開発環境ではタグを読み込まない設定を入れた</h2>
+    <p>第6節の2番目に、「開発環境では、そもそもタグを読み込まない」と書きました。この方法は、その後に実際に入れました。</p>
+    <p>2026年11月6日の更新（変更の記録で確認）で、GA4のタグを読み込む前に、いま開いているホスト名が本番のドメインかどうかを調べるようにしています。違えば、タグを読み込みません。localhostやpages.dev、プレビュー用のアドレスでは、計測が始まりません。</p>
+    <p>12月1日に、これが全ページに入っているかを数えました。14サイトのサイトマップに載っている全ページを本番から取得し、タグを読み込む前に、ホスト名の判定があるかを調べています。</p>
+<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：GA4タグの前に本番ホストの判定があるページ（2026年12月1日・本番から取得）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">サイト群</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ページ数</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">判定あり（測定時点）</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">宅建の学習サイト</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">137</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">137</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">方言の学習サイト</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">155</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">155</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">食事記録アプリ</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">24</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">24</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">麻雀の学習サイト</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">31</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">31</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">ゲームのルール解説3サイト</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">88</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">88</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">英語版のトレカ情報サイト</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">3</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">小さなツール5サイト</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">10</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">10</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">ポータル（このサイト）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">141</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">137</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">合計</th><td style="padding:8px 8px 8px 0;;vertical-align:top">589</td><td style="padding:8px 0 8px 8px;;vertical-align:top">585</td></tr></tbody></table></div>
+<figure class="pic">
+      <img src="/read/img/ga4-self-traffic-measured/j1105-guard589.webp" width="1440" height="717" alt="14サイト589ページのうち、GA4のタグを読み込む前に本番のホスト名かどうかを判定しているページは585、判定が無かったページは4。" loading="lazy">
+      <figcaption>図2：GA4タグの前の「本番ホストだけ」の判定の有無（14サイト589ページ・2026年12月1日に本番から取得）</figcaption>
+    </figure>
+    <p>判定が無かった4ページは、ポータルの読みものでした。ほかの137ページには入っているのに、この4ページだけ古い書き方のまま、タグが直接読み込まれていました。</p>
+    <p>この4ページは、タグが入っているかを数える検査（<a href="/read/tracking-audit-235-urls">GA4計測の全数検査</a>）を通っていました。その検査は、測定IDが本文にあるかどうかしか見ていないからです。「タグが入っている」と「本番でだけ送られる」は、別の検査でした。</p>
+    <p>12月1日に、この4ページにも同じ判定を入れました。</p>
+    <h3>まだ測っていないこと</h3>
+    <ul>
+      <li>GA4の画面でホスト名ごとの表示回数を測り直していません。ログインが要る画面で、自動では操作しない運用のため、今回は取得できませんでした。11月6日以降に本番以外の表示が減ったかどうかは、次にGA4を開くときに数えます</li>
+      <li>判定は、本番のドメイン（毎日ラボ・勝負ラボ・GitHub Pages）だけを通す書き方です。第3節のように、既定ドメインに検索から来た本物の訪問者がいても、その訪問は計測されなくなります。本番のURLに寄せること（canonicalや転送）が前提です</li>
+    </ul>
+
     <h2 id="matome">まとめ</h2>
     <ul>
       <li>2026年8月6日〜9月2日の表示回数のうち、<strong>本番以外のホストはサイト群Aで17.2%、サイト群Bで42.1%</strong>でした</li>
       <li>localhostは<strong>2人で46回</strong>＝自分の開発中のアクセスです。既定ドメインには、検索から来た本物の訪問者も混ざっていました</li>
       <li>「内部トラフィック」フィルタはルールが無いと効かず、<strong>ホスト名フィルタはテストのままだと数字を変えません</strong></li>
+      <li>12月1日の測り直し：開発環境ではタグを読まない判定は、14サイト589ページのうち585ページに入っていました。入っていなかった4ページは、同日に直しています</li>
     </ul>
     <p>次の1アクションとして、自分のGA4で「ページとスクリーン」にホスト名を足し、本番以外のホストが何回あるかを数えてみてください。数分で終わります。</p>
     <p>ほかにも、自分で運営して測った記録を書いています。<a href="/read/search-503-recovery-measured">503を出したあとのSearch Console実測</a>や、<a href="/read/gsc-anonymous-queries-exam-day">Search Consoleのクエリ表が見えなかった日</a>もどうぞ。</p>
@@ -185,7 +216,7 @@
   </div>
 </main>
 
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-01">2026年11月1日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-01">2026年11月1日</time>　最終更新：<time datetime="2026-12-01">2026年12月1日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>

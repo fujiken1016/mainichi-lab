@@ -19,14 +19,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XRJ40EFR6C');
-</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/tracking-audit-235-urls/hero_aigen.webp", "headline": "235ページのGA4計測を全数検査したら、タグ欠落0でも「出口」を測れない面が72あった（実測）", "description": "個人で運営する10サイト・235ページを、GA4タグと計測用JSの有無で全数検査しました（2026年9月）。タグの欠落は0件。ところが、読者がページから出ていくリンクを測れるかで数え直すと、50ページ中11ページと、別のサイトの61ページ全部が測れていませんでした。検査ツール自身の誤判定も含めて記録します。", "inLanguage": "ja", "datePublished": "2026-11-09T10:00:00+09:00", "dateModified": "2026-11-09T10:00:00+09:00", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/tracking-audit-235-urls"}, "url": "https://mainichi-lab.com/read/tracking-audit-235-urls"}</script>
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/tracking-audit-235-urls/hero_aigen.webp", "headline": "235ページのGA4計測を全数検査したら、タグ欠落0でも「出口」を測れない面が72あった（実測）", "description": "個人で運営する10サイト・235ページを、GA4タグと計測用JSの有無で全数検査しました（2026年9月）。タグの欠落は0件。ところが、読者がページから出ていくリンクを測れるかで数え直すと、50ページ中11ページと、別のサイトの61ページ全部が測れていませんでした。検査ツール自身の誤判定も含めて記録します。", "inLanguage": "ja", "datePublished": "2026-11-09T10:00:00+09:00", "dateModified":"2026-12-01", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/tracking-audit-235-urls"}, "url": "https://mainichi-lab.com/read/tracking-audit-235-urls"}</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "GA4計測の全数検査", "item": "https://mainichi-lab.com/read/tracking-audit-235-urls"}]}
 </script>
@@ -64,7 +58,7 @@
 
     <nav class="related-posts" aria-label="目次">
       <h2>目次</h2>
-      <ul><li><a href="#tehon">1. 先に読んだ3本と、足りなかったもの</a></li><li><a href="#tag">2. タグの全数検査：235ページで欠落0</a></li><li><a href="#ver">3. 計測用のJSが5つの版に分かれていた</a></li><li><a href="#exit">4. 「出口」で数え直すと、11ページが測れていなかった</a></li><li><a href="#tool">5. 検査ツールのほうが間違えていた</a></li><li><a href="#tcg">6. 毎日更新しているページが、61ページ全部ゼロだった</a></li><li><a href="#fire">7. 本当に送信されているか：半分だけ確かめた</a></li><li><a href="#dirty">8. 測れてはいるが、名前が化けている流入</a></li><li><a href="#how">9. 同じ検査を自分でやる手順</a></li><li><a href="#matome">まとめ</a></li></ul>
+      <ul><li><a href="#tehon">1. 先に読んだ3本と、足りなかったもの</a></li><li><a href="#tag">2. タグの全数検査：235ページで欠落0</a></li><li><a href="#ver">3. 計測用のJSが5つの版に分かれていた</a></li><li><a href="#exit">4. 「出口」で数え直すと、11ページが測れていなかった</a></li><li><a href="#tool">5. 検査ツールのほうが間違えていた</a></li><li><a href="#tcg">6. 毎日更新しているページが、61ページ全部ゼロだった</a></li><li><a href="#fire">7. 本当に送信されているか：半分だけ確かめた</a></li><li><a href="#dirty">8. 測れてはいるが、名前が化けている流入</a></li><li><a href="#how">9. 同じ検査を自分でやる手順</a></li><li><a href="#after">10. その後：2026年12月1日に測り直した</a></li><li><a href="#matome">まとめ</a></li></ul>
     </nav>
 
     <h2 id="tehon">1. 先に読んだ3本と、足りなかったもの</h2>
@@ -100,8 +94,13 @@
     <p>この段階だけを見ると「計測は完璧」と言いたくなります。でも、ここで言えるのは「タグが置いてある」までです。</p>
 
     <h2 id="ver">3. 計測用のJSが5つの版に分かれていた</h2>
-    <p>9月9日の検査で、もう1つ見つかったことがあります。各サイトが読み込んでいる計測JSのファイルを、中身のハッシュ値（md5）で比べたところ、正本から外れた5つの版が動いていました。サイトを作るたびにファイルをコピーして、それぞれで少しずつ直していたのが原因です。</p>
-    <p>古い版には、「ページのどの枠のリンクが押されたか」を記録する項目がありませんでした。表2の「計測JS欠落0」は、ファイルが置いてあるという意味でしかなく、同じ項目が取れているとは限らなかったわけです。9月14日に、手元の11個のコピーを1つの版にそろえ、本番の9ホストでハッシュ値が一致することを確かめました。</p>
+    <p>9月9日の検査で、もう1つ見つかったことがあります。各サイトが読み込んでいる計測JSのファイルを、中身のハッシュ値（md5）で比べました。</p>
+    <ul>
+      <li>正本から外れた5つの版が動いていました</li>
+      <li>原因は、サイトを作るたびにファイルをコピーして、それぞれで少しずつ直していたことです</li>
+      <li>古い版には、「ページのどの枠のリンクが押されたか」を記録する項目がありませんでした</li>
+    </ul>
+    <p>表2の「計測JS欠落0」は、ファイルが置いてあるという意味でしかなく、同じ項目が取れているとは限らなかったわけです。9月14日に、手元の11個のコピーを1つの版にそろえ、本番の9ホストでハッシュ値が一致することを確かめました。</p>
 
     <h2 id="exit">4. 「出口」で数え直すと、11ページが測れていなかった</h2>
     <p>僕のサイトで知りたいのは、ページを見た人数よりも、そのページから教材や本の紹介ページへ何人が移ったかです。そこで、9月14日に検査の物差しを変えました。</p>
@@ -147,8 +146,18 @@
 
     <h2 id="tool">5. 検査ツールのほうが間違えていた</h2>
     <p>正直に書くと、最初に出た数字はNG11ではなく、NG20でした（2026年9月14日時点の初回判定）。</p>
-    <p>出口を判定する自作の検査スクリプトが、2種類のリンクを取り逃していました。1つは電子書籍の商品ページへのリンク、もう1つは「https:」を省いて「//」から始まる書き方の提携先リンクです。どちらも本当は測れる出口なのに、「出口なし」と判定していました。</p>
-    <p>気づいたきっかけは、粗い別の方法との突き合わせです。全ページを取得して、出口になりうるドメイン名を文字列で数えるだけの検査を別に走らせ、2つの結果が食い違ったページを1つずつ見ました。直したあとの11ページは、文字列の検査でも出口のドメインが0件で、2つの方法の結果が一致しています。</p>
+    <p>出口を判定する自作の検査スクリプトが、2種類のリンクを取り逃していました。</p>
+    <ul>
+      <li>電子書籍の商品ページへのリンク</li>
+      <li>「https:」を省いて「//」から始まる書き方の提携先リンク</li>
+    </ul>
+    <p>どちらも本当は測れる出口なのに、「出口なし」と判定していました。</p>
+    <p>気づいたきっかけは、粗い別の方法との突き合わせです。</p>
+    <ul>
+      <li>全ページを取得して、出口になりうるドメイン名を文字列で数えるだけの検査を別に走らせた</li>
+      <li>2つの結果が食い違ったページを、1つずつ見た</li>
+      <li>直したあとの11ページは、文字列の検査でも出口のドメインが0件で、2つの方法の結果が一致した</li>
+    </ul>
     <p>もう1つ、トップページは「判定不能」のまま残しました。出口のリンクは書いてあるのですが、画面の切り替えに使う、CSSで隠された分岐の中にあるためです。HTMLを読むだけの検査では、見えているかどうかを決められません。そこで、幅375pxのスマホ表示で実際に描画して、4本の出口が画面内に見えることを目で確かめました（実測）。検査の結果は判定不能のままですが、実害はないと判断しています。</p>
 
     <h2 id="tcg">6. 毎日更新しているページが、61ページ全部ゼロだった</h2>
@@ -179,7 +188,17 @@
 
     <h2 id="dirty">8. 測れてはいるが、名前が化けている流入</h2>
     <p>9月16日の検査では、もう1つ、数えても見えない問題が残りました。宅建の学習サイトには、短いURL「/note」から別のページへ飛ばす転送設定があり、その転送先のURLに「noteのプロフィールから来た」という印（utmパラメータ）が付いていました。</p>
-    <p>この転送は、noteのプロフィールに貼ったリンク用に作ったものです。ところが、検索から「/note」のURLに来た人も同じ転送を通るので、GA4の上では「note経由」の訪問に化けます。タグも計測JSもそろっていて、記録は取れている。それでも、流入元の名前が間違っている状態です。直すにはnote側のリンクの貼り替えとセットになるので、2026年9月16日の時点では未修正として記録しました。</p>
+    <p>この転送は、noteのプロフィールに貼ったリンク用に作ったものです。ところが、検索から「/note」のURLに来た人も同じ転送を通るので、GA4の上では「note経由」の訪問に化けます。</p>
+    <ul>
+      <li>タグも計測JSもそろっている</li>
+      <li>記録は取れている</li>
+      <li>それでも、流入元の名前が間違っている</li>
+    </ul>
+    <p>直すにはnote側のリンクの貼り替えとセットになるので、2026年9月16日の時点では未修正として記録しました。</p>
+<figure class="pic">
+      <img src="/read/img/tracking-audit-235-urls/j1105-note-flow.webp" width="1440" height="1321" alt="短いURL「/note」を通る人の流れ。noteのプロフィールから来た人も、検索から来た人も同じ転送を通り、転送先に「noteから来た」という印が付くので、GA4では全員がnote経由の訪問として記録される。" loading="lazy">
+      <figcaption>図2：転送を通ると、検索から来た人まで「note経由」に化ける流れ（自作の図）</figcaption>
+    </figure>
     <p>本番以外のホストからの記録が混ざっていた件は、<a href="/read/ga4-self-traffic-measured">GA4に混ざっていた本番以外のホストの実測</a>に書いています。あちらは「余計なものが入っている」、この記事は「入っているが足りない・名前が違う」という話です。</p>
 
     <h2 id="how">9. 同じ検査を自分でやる手順</h2>
@@ -195,6 +214,27 @@
     </ol>
     <p>2と3だけで終えると、僕のように「欠落0」で安心してしまいます。僕の実測では、4から先をやって初めて、72ページの穴が見えました。</p>
 
+    <h2 id="after">10. その後：2026年12月1日に測り直した</h2>
+    <p>12月1日に、同じ検査ツールをもう一度回しました。タグの検査は全サイトの全URLに、出口の検査は宅建の学習サイトに当てています。</p>
+<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表5：9月16日と12月1日のタグ検査（tracking_audit.py・存在しないURLへの探りを含む）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">2026年9月16日</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">2026年12月1日</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">検査したURL</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">235</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">604</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">GA4タグの欠落</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">計測JSの欠落</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">収益リンクの本数</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">118</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">454</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">そのうち未計測</th><td style="padding:8px 8px 8px 0;;vertical-align:top">0</td><td style="padding:8px 0 8px 8px;;vertical-align:top">0</td></tr></tbody></table></div>
+    <p>URLの数は約2.6倍（604÷235）になりましたが、タグと計測JSの欠落は0のままでした。新しく増えた小さなツールのサイト5つ（15URL）は、収益リンクが0本で計測JSを入れていないため、不合格ではなく警告として出ています。</p>
+    <p>ただし、これは第2節と同じ「タグが置いてある」までの検査です。出口の検査は、結果が違いました。</p>
+    <h3>出口を測れないページは、77になっていた</h3>
+    <p>宅建の学習サイトの出口検査（exit_audit.py）を、サイトマップの全137URLに当てました。「出口」の定義は第4節と同じで、note・Kindle・ASP・受注窓口へのリンクが本文にあるかどうかです。9月14日に配線して0にした時点は、50ページでした。</p>
+<figure class="pic">
+      <img src="/read/img/tracking-audit-235-urls/j1105-exit137.webp" width="1440" height="979" alt="宅建の学習サイト137ページの出口検査の結果の棒グラフ。測れる出口があるOKが54、出口が無いNGが77、警告が1、判定不能が1、除外が4。" loading="lazy">
+      <figcaption>図3：宅建の学習サイト137ページの出口検査の結果（2026年12月1日・自作の図）</figcaption>
+    </figure>
+    <ul>
+      <li>NGは77ページで、すべて /blog/ 配下です。/blog/ は97ページあり、OKは19ページ、WARNは1ページでした</li>
+      <li>サイト全体では、OKが54ページ、除外が4ページ（運営者情報・問い合わせ・プライバシー・免責）、判定不能が1ページです</li>
+      <li>NGの1ページ（賃貸不動産経営管理士の記事）を開くと、外へのリンクは試験の公式ページだけで、自社の出口は無く、フッターにポータルへの誘導が1本あるだけでした</li>
+    </ul>
+    <p>増えたページに出口が置かれていないのか、9月14日に直した11ページが戻ったのかは、77ページの内訳を作っていないので分かりません。</p>
+    <p>分かるのは、検査ツールがあるのに、77ページが残っていたことです。ツールを作ることと、ページを足すたびに回すことは、別の作業でした。</p>
+    <p>今回測ったのは宅建の学習サイトだけです。9月17日に61ページ全部ゼロだったトレカのカレンダーは、測り直していません。</p>
+    <p>同じ日に測ったGA4の別の話は、<a href="/read/ga4-self-traffic-measured">GA4の表示回数に混ざっていた本番以外のホスト</a>に書きました。タグの検査を通っていたのに、本番でだけ送る判定が入っていなかったページが4つありました。</p>
+
     <h2 id="matome">まとめ</h2>
     <ul>
       <li>2026年9月16日時点の実測で、10サイト・235ページのGA4タグと計測JSの欠落は0件でした</li>
@@ -202,6 +242,7 @@
       <li>出口で数え直すと（9月14日・17日の実測）、宅建の学習サイトで50ページ中11、トレカのカレンダーで61ページ中61が測れていませんでした</li>
       <li>最初の判定はNG20で、検査ツール側の取り逃しでした。別の粗い方法と突き合わせて見つけています</li>
       <li>クリックのイベントが積まれることまでは確認し、Googleへの送信は未確認です</li>
+      <li>12月1日の測り直し：タグと計測JSの欠落は604URLでも0。ただし宅建の学習サイトの出口検査は、137ページ中77ページがNGでした</li>
     </ul>
     <p>次の1アクションとして、自分のサイトで「いちばん表示が多いページ」を1つ開き、そのページから外へ出るリンクが記録の対象になっているかだけ確かめてみてください。タグの有無を見るより、こちらのほうが穴が見つかります。</p>
     <p>ほかにも、自分で運営して測った記録を書いています。<a href="/read/nine-sites-search-traffic-share">9サイトの検索クリックの内訳</a>や、<a href="/read/unindexed-80-to-zero">インデックス未登録80件が0件になるまで</a>もどうぞ。自作ツールを全部の組み合わせで数えて見つかった壊れ方は<a href="/read/dialect-converter-417-of-432-broken">方言変換ツール432通りの検査</a>に書きました。公開済みの自分の記事33本を検査に通し直した結果は<a href="/read/audit-own-33-articles-measured">自作の検査で記事を当て直した記録</a>です。</p>
@@ -218,7 +259,7 @@
   </div>
 </main>
 
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-09">2026年11月9日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-09">2026年11月9日</time>　最終更新：<time datetime="2026-12-01">2026年12月1日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
