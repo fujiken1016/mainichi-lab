@@ -55,6 +55,20 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"ガソリン代の割り勘","item":"https://mainichi-lab.com/read/gasolinedai-warikan-nenpi"}]}
 </script>
 <script src="/oc.js" defer></script>
+<style id="j1147">
+/* J1147 手本寄せ（マイベスト/@cosme の数値採寸＝memory/benchmark_mybest_cosme.md D節）。このページ内だけ・共有CSS不変
+   行間 1.85→1.7／見出しの字間 .04em・行間1.35／カード角丸 12→8・画像 12→4／カードに弱い影／補助面色 +3（薄暖・灰帯・薄寒） */
+:root{--j-warm:#fff4e8;--j-band:#f3f1ec;--j-cool:#f1f9fb;--j-shadow:0 1px 2px rgba(0,0,0,.2)}
+@media(prefers-color-scheme:dark){:root{--j-warm:#2a2018;--j-band:#242427;--j-cool:#13222a;--j-shadow:0 1px 2px rgba(0,0,0,.6)}}
+.prose p,.prose li,.prose td,.prose th,.prose figcaption{line-height:1.7}
+.prose h1,.prose>h2,.prose>h3{letter-spacing:.04em;line-height:1.35}
+.prose nav[aria-label="目次"],.prose .note,.prose nav.related-posts{border-radius:8px}
+.prose nav[aria-label="目次"]{background:var(--j-cool);box-shadow:var(--j-shadow)}
+.prose .note{background:var(--j-warm);box-shadow:var(--j-shadow)}
+.prose th{background:var(--j-band)}
+.prose figure.pic img,.post-list .pimg{border-radius:4px}
+.prose figure.pic figcaption{line-height:1.7}
+</style>
 </head>
 <body>
 <header class="site">
