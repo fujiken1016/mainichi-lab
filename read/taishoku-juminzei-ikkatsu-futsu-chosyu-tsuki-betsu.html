@@ -50,7 +50,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu/hero_own.webp", "headline": "退職後の住民税はいつ・いくら払うか、退職月ごとの一括徴収と普通徴収", "description": "退職後の住民税の払い方を退職月別に整理。年額15万円（月12,500円）の例で、3月末退職は4・5月分25,000円を最後の給与から一括、12月末退職は残り62,500円を納付書か一括で。横浜市の案内で1〜4月・6〜12月の違いも。", "inLanguage": "ja", "datePublished": "2026-11-29T10:00:00+09:00", "dateModified": "2026-11-29", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about"}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu"}, "url": "https://mainichi-lab.com/read/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu/hero_own.webp", "headline": "退職後の住民税はいつ・いくら払うか、退職月ごとの一括徴収と普通徴収", "description": "退職後の住民税の払い方を退職月別に整理。年額15万円（月12,500円）の例で、3月末退職は4・5月分25,000円を最後の給与から一括、12月末退職は残り62,500円を納付書か一括で。横浜市の案内で1〜4月・6〜12月の違いも。", "inLanguage": "ja", "datePublished": "2026-11-29T10:00:00+09:00", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about"}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu"}, "url": "https://mainichi-lab.com/read/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu"}</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "退職後の住民税はいつ・いくら払うか、退職月ごとの一括徴収と普通徴収", "item": "https://mainichi-lab.com/read/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu"}]}
 </script>
@@ -93,6 +93,7 @@
         <li><a href="#rei">4. 12月末に辞める例</a></li>
         <li><a href="#chosa">5. 検索上位が書いていること</a></li>
         <li><a href="#tsukau">6. 自分の数字で使うとき</a></li>
+        <li><a href="#r9">7. 条文で確かめた：一括で引けるのは「翌月以降」の分だけ</a></li>
         <li><a href="#matome">まとめ</a></li>
         <li><a href="#shuten">出典</a></li>
       </ul>
@@ -148,6 +149,22 @@
     </ol>
     <p>退職金にかかる住民税は、この表とは別に、退職所得控除を引いた額に10%がかかり、退職時に天引きされます。計算は<a href="/read/taishokukin-zeikin-taishoku-shotoku-koujo-hyou">退職金の税金の早見表</a>にあります。年の途中で辞めて、年内に再就職しないときの所得税は<a href="/read/chuto-taishoku-kakutei-shinkoku-kanpu-gensen-hyo">確定申告の還付の表</a>を見てください。払うのが難しいときは、住む区市町村の窓口に、払い方の相談ができます。</p>
 
+    <h2 id="r9">7. 条文で確かめた：一括で引けるのは「翌月以降」の分だけ。足りないときは超えたときに限る（12月2日に確認）</h2>
+    <p>11月29日の時点では、「最後の給与や退職金で足りないときの扱いは確かめる」と書くにとどまっていました。12月2日に、e-Gov法令API v2で地方税法第321条の5（令和8年11月24日施行の版）を直接読みました。</p>
+    <p><strong>条文は、退職した月の「翌月以降」の分だけを、一括で引ける対象にしています。</strong>退職した月の分は、ふだんどおり最後の給与から引かれます。</p>
+<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表5：地方税法第321条の5（第2項）の定め方（12月2日に条文を確認。6月1日〜12月31日・1月1日〜4月30日の退職）</caption><thead><tr><th scope="col" style="white-space:normal;min-width:0;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">退職</th><th scope="col" style="white-space:normal;min-width:0;padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">条文の書き方と、読み方</th></tr></thead><tbody><tr><th scope="row" style="white-space:nowrap;min-width:0;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">6〜12月</th><td style="white-space:normal;min-width:0;padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top"><strong>条文</strong>：本人の申出があるときに、翌月以降の月割額を一括で徴収できる<br><strong>読み方</strong>：申出がなければ、特別徴収は止まる。残りは自分で払う普通徴収（※筆者の読み）</td></tr><tr><th scope="row" style="white-space:nowrap;min-width:0;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">1〜4月</th><td style="white-space:normal;min-width:0;padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top"><strong>条文</strong>：5月31日までに払われる給与や退職手当等が、月割額の全額を超えるときに限り、全額を一括で徴収する<br><strong>読み方</strong>：申出は条文にない。ただし、給与・退職金が残りを超えるときだけ</td></tr><tr><th scope="row" style="white-space:nowrap;min-width:0;padding:8px 8px 8px 0;vertical-align:top;font-weight:700">5月</th><td style="white-space:normal;min-width:0;padding:8px 0 8px 8px;vertical-align:top"><strong>条文</strong>：この期間の定めはない<br><strong>読み方</strong>：5月は12回目の月。この年度の残りは、5月分で終わる（※筆者の読み）</td></tr></tbody></table></div>
+    <p>年額15万円・月12,500円で、数字に当てはめます。3月末に辞めると、「翌月以降」は4月と5月の2回分で、25,000円です。3月分の12,500円は、ふだんどおり引かれます。</p>
+<figure style="margin:18px 0"><svg viewBox="0 0 335 196" width="100%" role="img" aria-label="退職月別の翌月以降の分。4月末は12,500円、3月末は25,000円、1月末は50,000円、12月末は62,500円、9月末は100,000円。"><g font-size="14" fill="var(--ink)"><text x="1" y="16" fill="var(--sub)">退職月別・一括の対象になる「翌月以降」の分</text><text x="1" y="47">4月末</text><rect x="60" y="28" width="21.2" height="26" rx="4" fill="var(--line)" stroke="var(--sub)"/><text x="88.2" y="47" font-weight="700">12,500円</text><text x="1" y="81">3月末</text><rect x="60" y="62" width="42.5" height="26" rx="4" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="109.5" y="81" font-weight="700">25,000円</text><text x="1" y="115">1月末</text><rect x="60" y="96" width="85.0" height="26" rx="4" fill="var(--line)" stroke="var(--sub)"/><text x="152.0" y="115" font-weight="700">50,000円</text><text x="1" y="149">12月末</text><rect x="60" y="130" width="106.2" height="26" rx="4" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="173.2" y="149" font-weight="700">62,500円</text><text x="1" y="183">9月末</text><rect x="60" y="164" width="170.0" height="26" rx="4" fill="var(--line)" stroke="var(--sub)"/><text x="237.0" y="183" font-weight="700">100,000円</text></g></svg><figcaption style="font-size:.9rem;color:var(--sub);margin-top:8px">図5：年額15万円の例で、条文の「翌月以降」にあたる額（※筆者の計算。棒の長さは額の比）</figcaption></figure>
+    <p>1〜4月の退職でも、一括になるのは、5月31日までに払われる給与や退職手当等が、この額を超えるときだけです。条文は「超えるものがあるときに限り」と書いています。</p>
+    <p>超えないときに、残りをどう払うかは、条文に書かれていません。住む区市町村に確かめてください。</p>
+    <p>条文の第3項は、勤め先に、もう一つの手続きを求めています。給与の支払いがなくなった人の氏名と、すでに引いた月割額の合計などを書いた届出書を、市町村長に出すことです。</p>
+    <ul>
+      <li>この届出書は、勤め先が出す書類。本人が出す書類ではない</li>
+      <li>辞めるときに、勤め先へ「市区町村へ届出書を出したか」を聞いておくと安心</li>
+      <li>納付書が届かないときは、住む区市町村の住民税の窓口へ</li>
+    </ul>
+    <p><a href="/read/taishoku-go-okane-nagare-kigen-kingaku-hayami">退職後のお金の流れの早見表</a>に、年金や健康保険の期限をまとめています。退職金の税金は<a href="/read/taishokukin-zeikin-taishoku-shotoku-koujo-hyou">退職金の税金の早見表</a>、年内に再就職しないときの所得税は<a href="/read/chuto-taishoku-kakutei-shinkoku-kanpu-gensen-hyo">確定申告の還付の表</a>にあります。</p>
+
     <h2 id="matome">まとめ</h2>
     <p>退職後の住民税は、前の年の所得で決まり、辞めた月で払い方が変わります。要点は次の4つです。</p>
     <ul>
@@ -155,6 +172,7 @@
       <li>1〜4月退職は一括徴収。最後の給与の手取りが減る（最後の給与や退職金で足りないときの扱いは、区市町村に確認）</li>
       <li>6〜12月退職は、納付書で払うか、申し出て一括</li>
       <li>5月退職や納期は、市区町村で違う。確かめる</li>
+      <li>地方税法第321条の5：一括で引けるのは退職月の「翌月以降」の分。1〜4月退職は、5月31日までの給与・退職手当等が残りを超えるときに限る（12月2日に条文を確認）</li>
     </ul>
     <p>次の1アクションは、手元の住民税の通知書（6月分）で年額を確かめ、12から引かれた回数を引くことです。</p>
 
@@ -162,10 +180,11 @@
     <ul>
       <li>横浜市「特別徴収の切替依頼書」（https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/zeikin/jigyosya/shizei/choshu/kirikaeiraisyo.html ／退職日ごとの徴収方法・納期。2026年11月29日に取得）</li>
       <li>横浜市「退職した従業員の住民税の取扱い」（https://www.city.yokohama.lg.jp/faq/kukyoku/somu/hojin-kazei/20230227132728016.html ／2026年11月29日に取得）</li>
-      <li>地方税法第321条の5（https://laws.e-gov.go.jp/law/325AC0000000226 ／未徴収税額の一括徴収。浜田市の資料の記載を、検索結果で確認）</li>
+      <li>地方税法第321条の5（https://laws.e-gov.go.jp/law/325AC0000000226 ／未徴収税額の一括徴収。11月29日は浜田市の資料の記載を検索結果で確認。12月2日に、e-Gov法令API v2で条文を直接読んで確認。令和8年11月24日施行の版）</li>
       <li>協会けんぽ「令和8年3月分からの保険料額表（東京支部）」（https://www.kyoukaikenpo.or.jp/assets/R8_13tokyo.pdf ／表3の健康保険料・厚生年金保険料）</li>
       <li>国税庁「給与所得の源泉徴収税額表（令和8年分）月額表」（https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/01.htm ／表3の所得税6,430円。2026年11月29日に取得）</li>
       <li>マネーフォワード クラウド給与「退職後の住民税」（https://biz.moneyforward.com/payroll/basic/96454/ ／2026年11月29日に開いて確認）</li>
+      <li>地方税法 第321条の5（e-Gov法令API v2 https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226 ／第1項〜第3項。令和8年11月24日施行の版を2026年12月2日に取得し、条文の本文を抽出）</li>
       <li>表1〜表3と図1〜図4の金額は、筆者の仮定（年額15万円）による計算です。実際の年額・納期・払い方は、区市町村の通知で確かめてください</li>
     </ul>
 
@@ -185,7 +204,7 @@
   </div>
 </main>
 
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-29">2026年11月29日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-29">2026年11月29日</time>　最終更新：<time datetime="2026-12-02">2026年12月2日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
