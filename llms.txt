@@ -84,6 +84,15 @@
 - [高額療養費の年間上限でいくら得か：毎月の医療費別に、12か月の自己負担を比べる](https://mainichi-lab.com/read/kogaku-ryoyohi-nenkan-jogen-simulation)
 - [退職後も傷病手当金をもらい続けられる？退職日の出勤・加入期間・任意継続を日付で判定](https://mainichi-lab.com/read/shobyo-teatekin-taishoku-keizoku-kyufu-hantei)
 
+## ふるさと納税の計算と手続き（上限額・控除の内訳・ワンストップ・確定申告を一次資料で整理）
+
+- [ふるさと納税の数字まとめ：上限額・控除の内訳・手続きと期限を、目的別に探す](https://mainichi-lab.com/read/furusato-nozei-jogengaku-tetsuzuki-kigen-kazu-ichiran-guide)
+- [ふるさと納税の控除上限額を年収別に早見表にした（令和8年の寄附・独身／配偶者控除／大学生の子）](https://mainichi-lab.com/read/furusato-nozei-jogengaku-nenshu-betsu-r8-hayami-hyo)
+- [ふるさと納税の「2,000円」の中身：所得税と住民税の控除を、確定申告とワンストップで比べた表](https://mainichi-lab.com/read/furusato-nozei-kojo-uchiwake-shotokuzei-juminzei-hyo)
+- [ふるさと納税のワンストップ特例と確定申告はどちら？5自治体・1月10日の条件と判定表](https://mainichi-lab.com/read/furusato-nozei-onestop-kakutei-shinkoku-hantei-hyo)
+- [ふるさと納税で上限額を超えるといくら自己負担？年の途中で収入が減る年の上限も数字で](https://mainichi-lab.com/read/furusato-nozei-jogengaku-chouka-jikofutan-shunyu-gen-hyo)
+- [医療費控除・iDeCoがあるとふるさと納税の上限額はいくら下がる？年収別の表](https://mainichi-lab.com/read/furusato-nozei-jogengaku-iryohi-ideco-sagaru-kingaku-hyo)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
