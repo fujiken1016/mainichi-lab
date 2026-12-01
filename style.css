@@ -10,7 +10,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
-  background:var(--bg);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased;
+  background:var(--bg);color:var(--ink);line-height:1.8;-webkit-font-smoothing:antialiased;
   overflow-wrap:break-word;word-break:normal}
 img{max-width:100%;height:auto}
 .wrap{max-width:680px;margin:0 auto;padding:0 20px}
