@@ -102,6 +102,15 @@
 - [年金を70歳過ぎてから請求すると？5年さかのぼりの「みなし増額」を請求年齢別の表で](https://mainichi-lab.com/read/nenkin-70sai-igo-seikyu-sakanobori-minashi-zogaku-hyo)
 - [年金の繰上げ受給でできなくなること・減る金額：60〜64歳の年金額と判定表](https://mainichi-lab.com/read/nenkin-kuriage-gengaku-dekinakunaru-koto-hantei-hyo)
 
+## 相続・贈与の税金（基礎控除・配偶者の税額軽減・暦年贈与と7年加算・精算課税・小規模宅地等を国税庁の資料で整理）
+
+- [相続・贈与の数字まとめ：期限カレンダーと、基礎控除・税額・110万円・7年加算の早見表](https://mainichi-lab.com/read/sozoku-zouyo-kigen-kazu-ichiran-guide)
+- [相続税の基礎控除と税額の早見表：法定相続人の数と遺産額で、いくらかかるか](https://mainichi-lab.com/read/sozokuzei-kisokoujo-sogaku-hayami-hyo-houtei-souzokunin-su)
+- [配偶者の税額軽減は1億6,000万円まで：一次と二次の合計税額を、妻の取得割合別の表で](https://mainichi-lab.com/read/haigusha-zeigaku-keigen-nijisozoku-gokei-hikaku-hyo)
+- [暦年贈与の110万円と贈与税の早見表：生前贈与加算が3年から7年に延びていく年（令和9年〜13年）別の表](https://mainichi-lab.com/read/rekinen-zouyo-110man-zouyozei-7nen-kasan-hayami-hyo)
+- [相続時精算課税と暦年課税のどちらが得か：110万円・2,500万円・20%を金額別の表で](https://mainichi-lab.com/read/sozokuji-seisan-kazei-rekinen-hikaku-kikan-hyo)
+- [小規模宅地等の特例で土地の評価はいくら下がる？330㎡80%減・200㎡50%減の減額表と要件](https://mainichi-lab.com/read/shokibo-takuchi-tokurei-gengaku-gaku-yoken-hantei-hyo)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
