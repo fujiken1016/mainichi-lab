@@ -102,6 +102,15 @@
 - [配偶者控除・配偶者特別控除の早見表（令和8年分）：妻の年収で夫の所得税はいくら変わる？](https://mainichi-lab.com/read/haigusha-tokubetsu-koujo-r8-otto-kiraku-hyo)
 - [令和8年分の所得税は年収別にいくら減る？令和7年分と比べた表（独身・給与だけ）](https://mainichi-lab.com/read/shotokuzei-r7-r8-nenshu-betsu-hikaku)
 
+## ランニング・マラソンの数字（ペース・タイム予想・暑さ・制限時間・時計の距離を、論文と公式資料で整理）
+
+- [ランニング・マラソンの数字まとめ：ペース・タイム予想・心拍・練習量・補給・暑さ・制限時間を目的別に探す](https://mainichi-lab.com/read/running-marathon-keisan-ichiran-mokuteki-betsu-guide)
+- [週間走行距離と練習ペースからフルの予想タイム：Tanda式の表と、当てはまる範囲（サブ3.5〜サブ4.5）](https://mainichi-lab.com/read/marathon-tanda-weekly-km-training-pace-predicted-time)
+- [夏のランニングはペースが何%落ちる？気温別の落ち幅を、マラソン延べ約180万件の記録から表にした](https://mainichi-lab.com/read/running-heat-pace-slowdown-temperature-table)
+- [マラソンの制限時間7時間は1kmあたり何分？関門のペースと、走って歩いて間に合う配分の表](https://mainichi-lab.com/read/marathon-seigen-jikan-7h-pace-kanmon-run-walk-table)
+- [マラソンで時計の距離が42.195kmと合わないのはなぜ？公認コースの測り方と、ずれ別のペースの読み替え表](https://mainichi-lab.com/read/marathon-watch-distance-course-measurement-pace-gap)
+- [サブ4になる確率ごとの10kmのタイム：Riegel式と市民ランナーの誤差から逆算した表](https://mainichi-lab.com/read/sub4-10km-required-time-probability-riegel-table)
+
 ## ペース表
 
 - [ハーフマラソンのペース表：目標タイム別の5kmごとの通過と、最後の1.0975km](https://mainichi-lab.com/read/half-marathon-pace-table)

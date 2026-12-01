@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サブ4になる確率ごとの10kmのタイム：逆算表 | 毎日ラボ</title>
+<meta name="description" content="サブ4になる確率ごとの10kmのタイム。Riegel式（指数1.07）と、市民ランナーの調査（Vickers 2016）の誤差の表から、達成確率ごとに逆算。50%で49分15秒、75%で47分11秒、90%で44分55秒。サブ5・サブ4.5・サブ3.5・サブ3の表と、ハーフ・5kmのタイムつき。">
+<link rel="canonical" href="https://mainichi-lab.com/read/sub4-10km-required-time-probability-riegel-table">
+<meta property="og:site_name" content="毎日ラボ">
+<meta property="og:title" content="サブ4になる確率ごとの10kmのタイム：逆算表">
+<meta property="og:description" content="サブ4の確率50%に相当する10kmは49分15秒、75%で47分11秒。Riegel式と誤差の表から逆算。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mainichi-lab.com/read/sub4-10km-required-time-probability-riegel-table">
+<meta property="og:image" content="https://mainichi-lab.com/read/img/sub4-10km-required-time-probability-riegel-table/og_own.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mainichi-lab.com/read/img/sub4-10km-required-time-probability-riegel-table/og_own.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style id="read-visual">
+.tscroll::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
+@media(min-width:640px){.tscroll::before{display:none}}
+.prose .tscroll td,.prose .tscroll th[scope=col]{white-space:nowrap}
+.prose .tscroll th[scope=row]{min-width:12em}
+:root{--shadow-sm:0 1px 2px rgba(23,23,34,.06),0 1px 3px rgba(23,23,34,.10)}
+.prose h1{font-size:1.875rem;line-height:1.4;margin:22px 0 12px}
+.prose>h2{font-size:1.375rem;line-height:1.4;margin:52px 0 12px;padding-top:0}
+.prose>h2::before{content:"";display:block;width:32px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:12px}
+.prose>p{margin-top:1.25rem}
+.prose>h3{font-size:1.1875rem;line-height:1.4;margin:32px 0 8px}
+.prose figure.pic{margin:20px 0 24px}
+.prose figure.pic.top{margin:16px 0 24px}
+.prose figure.pic img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-sm);background:var(--accent-soft)}
+.prose figure.pic figcaption{font-size:.9375rem;line-height:1.85;color:var(--sub);margin-top:8px}
+.prose nav[aria-label="目次"]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 10px;margin:28px 0 8px}
+.prose nav[aria-label="目次"] h2{font-size:1.375rem;line-height:1.4;margin:12px 0 0}
+.prose nav.related-posts ul.post-list{padding-left:0}
+.prose nav.related-posts li a.rl{position:relative;min-height:79px;padding:15px 0 15px 128px}
+.prose nav.related-posts .rt{position:absolute;left:0;top:15px;width:112px;height:63px;border-radius:8px;object-fit:cover}
+@media(prefers-color-scheme:dark){.prose figure.pic img,.prose nav.related-posts .rt{filter:brightness(.88)}}
+.prose h1,.prose h2,.prose h3,.prose p,.prose li,.prose a,.prose figcaption{word-break:auto-phrase}
+.prose h1,.prose h2,.prose h3{text-wrap:balance}
+.prose p,.prose li,.prose td,.prose th,.prose figcaption{text-wrap:pretty}
+.prose th,.prose nav li a{text-wrap:balance}
+@media(min-width:1024px){.prose td{text-wrap:balance}}
+.prose td{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/sub4-10km-required-time-probability-riegel-table/hero_own.webp", "headline": "サブ4になる確率ごとの10kmのタイム：Riegel式と市民ランナーの誤差から逆算した表", "description": "サブ4になる確率ごとの10kmのタイム。Riegel式（指数1.07）と、市民ランナーの調査（Vickers 2016）の誤差の表から、達成確率ごとに逆算。50%で49分15秒、75%で47分11秒、90%で44分55秒。サブ5・サブ4.5・サブ3.5・サブ3の表と、ハーフ・5kmのタイムつき。", "inLanguage": "ja", "datePublished": "2026-12-01T10:00:00+09:00", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about"}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/sub4-10km-required-time-probability-riegel-table"}, "url": "https://mainichi-lab.com/read/sub4-10km-required-time-probability-riegel-table"}</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "サブ4になる確率ごとの10kmのタイム：Riegel式と市民ランナーの誤差から逆算した表", "item": "https://mainichi-lab.com/read/sub4-10km-required-time-probability-riegel-table"}]}
+</script>
+<script src="/oc.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><a href="/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-right:8px"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 19l-5-10V3"/><path d="M7.5 15h9"/></svg>毎日ラボ</a></div>
+    <nav class="gnav">
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/" aria-current="page">読みもの</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap prose">
+    <p class="crumb"><a href="/">ホーム</a><span>›</span><a href="/read/">読みもの</a><span>›</span>サブ4になる確率ごとの10kmのタイム</p>
+
+    <h1>サブ4になる確率ごとの10kmのタイム：Riegel式と市民ランナーの誤差から逆算した表</h1>
+    <p class="meta">2026年12月1日 ／ フジケン</p>
+
+<figure class="pic top">
+      <img src="/read/img/sub4-10km-required-time-probability-riegel-table/hero_own.webp" width="1440" height="1291" alt="サブ4の10kmのタイム。達成確率50%で49分15秒、75%で47分11秒、90%で44分55秒" fetchpriority="high">
+      <figcaption>図1：サブ4の確率別の10km</figcaption>
+    </figure>
+    <p>「サブ4を狙うには、10kmは何分で走れればいいのか」。検索すると、「52分」「50分」と、少しずつ違う答えが出てきます。</p>
+    <p>この記事は、Riegel式の予想と、実際のフルのタイムの差を調べた研究の表から、<b>サブ4になる確率ごとの10kmのタイム</b>を逆算しました。サブ5からサブ3まで、目標別の表も付けています。</p>
+    <p>rundidaのレースタイム予測ページには、サブ4は10K約52分、ハーフ約1時間55分以内という記述があります。逆算の表は載っていませんでした（2026年12月1日に確認）。</p>
+
+    <nav class="related-posts" aria-label="目次">
+      <h2>目次</h2>
+      <ul>
+        <li><a href="#ketsuron">1. 先に結論</a></li>
+        <li><a href="#gyaku">2. サブ4の確率別</a></li>
+        <li><a href="#mokuhyo">3. サブ5〜サブ3の10km</a></li>
+        <li><a href="#shiki">4. 使った式と誤差の表</a></li>
+        <li><a href="#keisan">5. 逆算のしかた</a></li>
+        <li><a href="#chui">6. 確認できなかったこと</a></li>
+        <li><a href="#chigai">7. ほかのページとの違い</a></li>
+        <li><a href="#matome">まとめ</a></li>
+        <li><a href="#shuten">出典</a></li>
+      </ul>
+    </nav>
+
+
+    <h2 id="ketsuron">1. 先に結論：サブ4の10kmは、半数で49:15、4分の3で47:11</h2>
+    <p><strong>Riegel式（指数1.07）の論文の誤差の分布を10kmに当てて逆算すると、10kmが49分15秒は、フルが4時間以内になる確率が50%に相当します。47分11秒なら75%、44分55秒なら90%です（計算上の値で、人の実測の割合ではありません）。</strong></p>
+    <ul>
+      <li>指数1.06のそのままの計算では、サブ4の10kmは52分10秒。これは「誤差を見ない」値</li>
+      <li>Riegel式は、フルの予想が約半数の人で10分以上速すぎる（Vickers 2016・指数1.07）</li>
+      <li>誤差を見ると、50%の確率なら、10kmは約3分速くなる</li>
+    </ul>
+    <p>論文の「短いほうの距離」は、その人の最長の非マラソンのレースです。この記事は、10km・ハーフ・5kmに当てはめました。5kmは、論文が確かめていない当てはめです。</p>
+    <figure class="pic">
+      <img src="/read/img/sub4-10km-required-time-probability-riegel-table/f2.webp" width="1440" height="1321" alt="逆算の手順。目標のタイムを決め、確率に対応する誤差を引き、指数1.07の倍率で割り、自分の記録と比べる" loading="lazy">
+      <figcaption>図2：逆算の手順</figcaption>
+    </figure>
+
+    <h2 id="gyaku">2. 表1：サブ4の達成確率ごとの10km・ハーフ・5km</h2>
+    <p>表1は、サブ4（4時間以内）になる確率ごとに、必要な予想タイムと、10km・ハーフ・5kmのタイムを並べたものです。</p>
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：サブ4（4:00:00以内）の達成確率ごとに必要な、Riegel式の予想と、10km・ハーフ・5kmのタイム（指数1.07・※筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">達成確率</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">Riegel式のフルの予想</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">10km</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ハーフ</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">5km</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">10%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">4:02:53</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:52:03</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1:55:41</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0:24:47</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">25%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3:57:12</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:50:50</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1:52:59</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0:24:13</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">50%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3:49:51</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:49:15</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1:49:29</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0:23:28</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">75%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3:40:13</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:47:11</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1:44:54</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0:22:29</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">90%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;;vertical-align:top">3:29:36</td><td style="padding:8px 8px 8px 0;;vertical-align:top">0:44:55</td><td style="padding:8px 8px 8px 0;;vertical-align:top">1:39:50</td><td style="padding:8px 0 8px 8px;;vertical-align:top">0:21:24</td></tr></tbody></table></div>
+    <figure class="pic">
+      <img src="/read/img/sub4-10km-required-time-probability-riegel-table/f3.webp" width="1440" height="859" alt="サブ4の達成確率ごとの10kmのタイム。25%で50分50秒、50%で49分15秒、75%で47分11秒、90%で44分55秒" loading="lazy">
+      <figcaption>図3：確率ごとの10km</figcaption>
+    </figure>
+    <p>50%の確率なら、10kmは49:15、ハーフは1:49:29、5kmは23:28です。90%の確率を求めると、10kmは44:55になり、50%の人より4分以上速い記録が要ります。</p>
+
+    <h2 id="mokuhyo">3. 表2：サブ5〜サブ3の10km</h2>
+    <p>目標のタイムごとに、10kmに必要な記録を出しました。「1.06でそのまま」の列は、誤差を見ない値で、50%より約3分遅い記録になります。</p>
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表2：目標別の、10kmに必要なタイム。指数1.06のそのまま／達成確率50%・75%・90%（指数1.07と誤差の分布・※筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">目標</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">1.06でそのまま</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">50%</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">75%</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">90%</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サブ5（5:00）<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1:05:13</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1:02:06</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1:00:03</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0:57:46</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サブ4.5（4:30）<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:58:42</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:55:41</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:53:37</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0:51:20</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サブ4（4:00）<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:52:10</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:49:15</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:47:11</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0:44:55</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サブ3.5（3:30）<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:45:39</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:42:49</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0:40:46</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0:38:29</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">サブ3（3:00）<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;;vertical-align:top">0:39:08</td><td style="padding:8px 8px 8px 0;;vertical-align:top">0:36:24</td><td style="padding:8px 8px 8px 0;;vertical-align:top">0:34:20</td><td style="padding:8px 0 8px 8px;;vertical-align:top">0:32:03</td></tr></tbody></table></div>
+    <p>サブ3.5なら、50%の確率で10kmは0:42:49です。サブ5は、50%で10kmが1:02:06です。</p>
+
+    <h2 id="shiki">4. 使った式と、誤差の表</h2>
+    <p>Riegel式は、フルの予想タイム＝10kmのタイム×（42.195÷10）のk乗です。論文は指数1.07で検証しました。</p>
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：式の係数（距離比のk乗）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">指数k</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">10km→フルの倍率</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ハーフ→フルの倍率</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">10kmが50:00のフル</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">1.06<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">4.600倍</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2.085倍</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">3:50:01</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">1.07<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;;vertical-align:top">4.667倍</td><td style="padding:8px 8px 8px 0;;vertical-align:top">2.099倍</td><td style="padding:8px 0 8px 8px;;vertical-align:top">3:53:21</td></tr></tbody></table></div>
+    <p>表4は、論文（Vickers & Vertosick 2016）のTable 4です。論文の調査は2,303人ですが、予想の誤差は、フル・ほかの2距離を申告した人の検証データ（本文ではN=156）で計算されています。Table 4の人数は、本文には明記がありません。「予想−実際」の値を、この記事では「実際−予想」に反転して使っています。</p>
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：Vickers 2016のTable 4。Riegel式（指数1.07）のフルの予想と、実際の差（誤差の評価に使われた人数は、本文に明記がない）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">順位（百分位）</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">論文の値（予想−実際）</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">実際−予想（この記事で反転）</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">5%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">−36:17</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">＋0:36:17</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">10%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">−30:24</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">＋0:30:24</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">25%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">−19:47</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">＋0:19:47</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">33%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">−16:50</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">＋0:16:50</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">50%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">−10:09</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">＋0:10:09</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">67%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">−5:08</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">＋0:05:08</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">75%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">−2:48</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">＋0:02:48</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">90%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">＋2:53</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">−0:02:53</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">95%<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;;vertical-align:top">＋5:12</td><td style="padding:8px 0 8px 8px;;vertical-align:top">−0:05:12</td></tr></tbody></table></div>
+    <figure class="pic">
+      <img src="/read/img/sub4-10km-required-time-probability-riegel-table/f4.webp" width="1440" height="933" alt="Riegel式のフルの予想は、約半数の人で10分以上速すぎ、約4分の1の人で約20分以上速すぎた" loading="lazy">
+      <figcaption>図4：式の外れ方</figcaption>
+    </figure>
+    <p>50%のところが−10:09です。Riegel式のフルの予想は、半数の人で10分09秒以上速すぎる、という意味です。ここから、「実際−予想」の中央値が＋10分09秒になります。</p>
+
+    <h2 id="keisan">5. 逆算のしかた</h2>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表5：50%の逆算の手順（指数1.07・※筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">手順</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">値</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サブ4</th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">4:00:00（14,400秒）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">誤差の中央値を引く</th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">−10:09（Vickers 2016）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">Riegel式の予想の上限</th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">3:49:51</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">10kmの倍率</th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">4.667</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">10kmのタイム</th><td style="padding:8px 0 8px 8px;;vertical-align:top">0:49:15</td></tr></tbody></table></div>
+    <p>サブ4を4:00:00（14,400秒）とします。確率50%なら、実際−予想の中央値＋10:09を引いて、Riegel式の予想が3:49:51以下になる人が、半数でサブ4です。</p>
+    <p>3:49:51を、10kmの倍率4.667で割ると、49:15です。同じ計算を、確率ごと、目標ごとに繰り返したのが、表1・表2です。</p>
+    <p>10kmが50:00の人は、<a href="/read/10km-to-marathon-predicted-time">10kmからフルの予想タイムの記事</a>で、Riegel式が3:50:01、指数1.07が3:53:21と出ています。この記事の表では、50%を少し下回る位置です。</p>
+
+    <h2 id="chui">6. 確認できなかったことと、注意</h2>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表6：確認できなかったこと・使うときの注意</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">状況</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">誤差の分布<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">全員まとめた分布。速い人・遅い人で違うかは確かめていない（予想によらず同じと仮定）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">短いほうの距離<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">論文は「最長の非マラソンのレース」を使う。この表は10km・ハーフ・5kmにそのまま当てた</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">論文の本文<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">要旨とPubMed CentralのTable 4まで。式の補足資料（Additional file）は未読</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">日本の大会<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">対象はインターネット調査の2,303人。国は論文の要旨からは分からない</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">体調・コース・気温<span style="color:var(--sub);font-size:.8em;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;;vertical-align:top">表に入っていない。暑さは<a href="/read/running-heat-pace-slowdown-temperature-table">気温別の表</a></td></tr></tbody></table></div>
+    <p>論文のTable 4は、PubMed Centralに載っている論文の本文を、2026年12月1日に読みました。</p>
+
+    <h2 id="chigai">7. ほかのページとの違い</h2>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表7：ほかのページとこの記事の違い（2026年12月1日に確認）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">rundida</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">この記事</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">サブ4の10km</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">約52分</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">50%で49:15、75%で47:11（確率つき）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">5K・ハーフ</th><td style="padding:8px 8px 8px 0;;vertical-align:top">約25分・約1時間55分</td><td style="padding:8px 0 8px 8px;;vertical-align:top">指数1.06の計算とほぼ一致</td></tr></tbody></table></div>
+    <p>rundidaのページは、サブ4を5K約25分、10K約52分、ハーフ約1時間55分としています。式1.06でそのまま計算した値と、ほぼ一致します（表2の左列）。</p>
+    <p>この記事は、論文の誤差の分布を足して、確率ごとの値にしました。52分で走れても、サブ4が確実ではない理由が、数字で見えます。</p>
+    <p>練習量から予想する別の式は<a href="/read/marathon-tanda-weekly-km-training-pace-predicted-time">Tanda式の記事</a>に、VDOTとの差は<a href="/read/vdot-equivalent-race-time-table">VDOT換算表</a>にあります。</p>
+
+    <h2 id="matome">まとめ</h2>
+    <ul>
+      <li>サブ4になる確率50%の10kmは49:15、75%は47:11、90%は44:55（筆者の計算）</li>
+      <li>指数1.06でそのままなら52:10。誤差を見ない値。指数1.07では、フルは半数が10分以上遅くなる</li>
+      <li>サブ5・サブ4.5・サブ3.5・サブ3の10kmは表2</li>
+      <li>誤差の表は、論文の全体の分布。個人の差は表にない</li>
+    </ul>
+    <p>次の1アクションは、表2で自分の目標の行を探し、直近の10kmの記録がどの確率の列に近いかを見ることです。</p>
+
+    <h2 id="shuten">出典</h2>
+    <ul>
+      <li>Vickers AJ, Vertosick EA. An empirical study of race times in recreational endurance runners. BMC Sports Science, Medicine and Rehabilitation 2016;8:26（https://pmc.ncbi.nlm.nih.gov/articles/PMC5000509/ ／2026年12月1日に本文のTable 4を確認。2,303人・Riegel式k＝1.07）</li>
+      <li>Riegel PS. Athletic Records and Human Endurance. American Scientist 1981;69(3):285-290（原論文は未確認）</li>
+      <li>rundida「マラソン予想タイム計算ツール」（https://rundida.com/ja/tools/race-time-predictor/ ／2026年12月1日に確認）</li>
+      <li>本文のタイムはすべて筆者の計算です（ハーフ21.0975km・フル42.195km。秒未満は四捨五入）。実際の記録は、体調・練習・コース・天候で変わります</li>
+    </ul>
+
+    <nav class="related-posts" aria-label="関連記事">
+      <h2>ほかの読みもの</h2>
+    <ul class="post-list">
+      <li><a class="rl" href="/read/10km-to-marathon-predicted-time"><img class="rt" src="/read/img/10km-to-marathon-predicted-time/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">10kmの記録からフルマラソンの予想タイム：Riegel式の表と、フルで外れやすい理由</span></a></li>
+      <li><a class="rl" href="/read/vdot-equivalent-race-time-table"><img class="rt" src="/read/img/vdot-equivalent-race-time-table/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">VDOT換算表：5kmのタイムから10km・ハーフ・フルの目安を計算した（Riegel式との差つき）</span></a></li>
+      <li><a class="rl" href="/read/marathon-pace-table-sub4"><img class="rt" src="/read/img/marathon-pace-table-sub4/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">サブ4・サブ4.5・サブ5のペース表：5kmごとの通過タイムと時速</span></a></li>
+      <li><a class="rl" href="/read/marathon-tanda-weekly-km-training-pace-predicted-time"><img class="rt" src="/read/img/marathon-tanda-weekly-km-training-pace-predicted-time/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">週間走行距離と練習ペースからフルの予想タイム：Tanda式の表と、当てはまる範囲（サブ3.5〜サブ4.5）</span></a></li>
+      <li><a class="rl" href="/read/running-pace-conversion-table"><img class="rt" src="/read/img/running-pace-conversion-table/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">ランニングのペース換算表：1kmのペースから5km・10km・ハーフ・フルのタイムと時速</span></a></li>
+    </ul>
+    </nav>
+
+    
+
+    <p class="updated">2026年12月1日公開</p>
+    <a class="back" href="/read/">← 読みもの一覧へ</a>
+  </div>
+</main>
+
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-12-01">2026年12月1日</time>　最終更新：<time datetime="2026-12-01">2026年12月1日</time></p>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/disclaimer">免責事項</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+    <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
+  </div>
+</footer>
+</body>
+</html>
