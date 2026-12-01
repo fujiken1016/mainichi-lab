@@ -44,9 +44,11 @@
   .prose details.theme li{margin:0}
   .prose details.theme li a{display:flex;align-items:center;min-height:48px;padding:6px 0;border-top:1px solid var(--line);text-decoration:none}
 @media(max-width:559px){
-  .post-list li a:has(.pimg){padding:14px 0 14px 128px;min-height:92px}
-  .post-list .pimg{position:absolute;left:0;top:14px;width:112px;height:63px;margin:0;border-radius:8px;box-shadow:none}
+  .post-list li a:has(.pimg){padding:14px 0 14px 140px;min-height:98px}
+  .post-list .pimg{position:absolute;left:0;top:14px;width:124px;height:70px;margin:0;border-radius:8px;box-shadow:none}
   .post-list .d{display:none}
+  /* J1141: 題名が4〜5行になるとサムネの下に大きな空白ができる（note・東洋経済は題名2〜3行で省略）→ 2行で省略（全文はHTMLに残る） */
+  .post-list .t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
 }
 </style>
 </head>
