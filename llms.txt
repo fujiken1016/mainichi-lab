@@ -111,6 +111,16 @@
 - [相続時精算課税と暦年課税のどちらが得か：110万円・2,500万円・20%を金額別の表で](https://mainichi-lab.com/read/sozokuji-seisan-kazei-rekinen-hikaku-kikan-hyo)
 - [小規模宅地等の特例で土地の評価はいくら下がる？330㎡80%減・200㎡50%減の減額表と要件](https://mainichi-lab.com/read/shokibo-takuchi-tokurei-gengaku-gaku-yoken-hantei-hyo)
 
+## 住宅ローン控除（令和8年入居の借入限度額・年ごとの控除額・中古住宅・初年度の確定申告・共働きの借り方・住民税の枠を国税庁と財務省の資料で整理）
+
+- [住宅ローン控除の数字まとめ：令和8年に入居する人の借入限度額・年数・手続きの期限と早見表](https://mainichi-lab.com/read/jutaku-loan-koujo-kingaku-kigen-kazu-ichiran-guide)
+- [住宅ローン控除の借入限度額と控除期間（令和8年入居）：新築・買取再販・中古×区分別の早見表](https://mainichi-lab.com/read/jutaku-loan-koujo-kariire-gendogaku-r8-kubun-betsu-hayami-hyo)
+- [住宅ローン控除はいくら戻る？借入額・金利別に13年間の控除額を年ごとに計算した表（令和8年入居）](https://mainichi-lab.com/read/jutaku-loan-koujo-nenbetsu-koujogaku-kariire-kingaku-kinri-hyo)
+- [中古住宅の住宅ローン控除（令和8年入居）：築年数・耐震・面積・所得の判定表と、10年から13年になる条件](https://mainichi-lab.com/read/jutaku-loan-koujo-chuko-chikunen-taishin-menseki-hantei-hyo)
+- [住宅ローン控除の初年度は確定申告：必要書類と期限、2年目に年末調整へ切り替わるまでの手続き一覧](https://mainichi-lab.com/read/jutaku-loan-koujo-shonendo-kakutei-shinkoku-nenmatsu-chosei-tetsuzuki-hyo)
+- [共働き夫婦の住宅ローン控除：単独・ペアローン・連帯債務で、13年間の控除額はいくら変わるか](https://mainichi-lab.com/read/jutaku-loan-koujo-tomobataraki-pair-loan-renta-koujogaku-hikaku-hyo)
+- [住宅ローン控除が所得税から引ききれない年収と、住民税から引かれる額の表（令和8年入居・上限9.75万円）](https://mainichi-lab.com/read/jutaku-loan-koujo-hikikirenai-shotokuzei-juminzei-nenshu-betsu-hyo)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
