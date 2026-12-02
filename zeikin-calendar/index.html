@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
-<style>.cal td,.cal th{padding:12px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.7}.cal{width:100%;border-collapse:collapse}.cal th{white-space:nowrap;font-weight:700}
+<style>/* J1185(K96) .prose a{color:accent} が .btn の白文字に勝って、ダウンロードボタンの文字が緑地に緑で消えていた。ここで .btn を優先。375pxでは全幅56px */.prose a.btn{color:#fff}@media(prefers-color-scheme:dark){.prose a.btn{color:#10281c}}@media(max-width:560px){.prose a.btn{display:flex;width:100%;min-height:56px;font-size:1rem}}.cal td,.cal th{padding:12px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.7}.cal{width:100%;border-collapse:collapse}.cal th{white-space:nowrap;font-weight:700}
 /* J917(K83) トースト通知＋シェイク。トースト＝0.25秒で上から降りて2.2秒（長文は5秒＋×で閉じる）／シェイク＝0.4秒・左右に4往復。prefers-reduced-motion では動かさず静止表示 */
 .fx-toast{position:fixed;left:50%;top:max(12px,env(safe-area-inset-top));z-index:2147483000;display:flex;align-items:center;gap:4px;width:max-content;max-width:min(92vw,440px);padding:12px 16px;border-radius:12px;background:#1f2933;color:#fff;font-size:16px;line-height:1.5;box-shadow:0 6px 20px rgba(0,0,0,.25);transform:translate(-50%,calc(-100% - 24px));opacity:0;visibility:hidden;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s linear .25s}
 .fx-toast.on{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s}

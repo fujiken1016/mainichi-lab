@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
-<style>.calc label{display:block;font-weight:700;margin:14px 0 4px}.calc input{width:100%;max-width:320px;min-height:48px;font-size:18px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;box-sizing:border-box}.calc small{display:block;color:var(--sub,#53536b);line-height:1.7;margin-top:4px}.res{margin:20px 0;padding:16px;border:1px solid var(--line);border-radius:12px;line-height:1.9}.res strong{font-size:20px}.cal td,.cal th{padding:12px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.7}.cal{width:100%;border-collapse:collapse}.cal th{white-space:nowrap;font-weight:700}/* J818(K83) トースト通知＋シェイク。トースト＝0.25秒で上から降りて2.2秒（長文は5秒＋×で閉じる）／シェイク＝0.4秒・左右に4往復。prefers-reduced-motion では動かさず静止表示 */
+<style>/* J1185(K96) 375pxでは、ラベル＋値の2列表を行カード化（値の列が細く6行に割れていた）／入力欄を結果カードと同じ全幅に（320px止まりで右端が揃わない） */@media(max-width:560px){.cal.kv tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.cal.kv tr:last-child{border-bottom:0}.cal.kv th,.cal.kv td{display:block;padding:0;border:0}.cal.kv th{white-space:normal;margin-bottom:4px}html .calc input,html .calc select{max-width:none}html .calc select{width:100%;min-height:48px;box-sizing:border-box}}.calc label{display:block;font-weight:700;margin:14px 0 4px}.calc input{width:100%;max-width:320px;min-height:48px;font-size:18px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;box-sizing:border-box}.calc small{display:block;color:var(--sub,#53536b);line-height:1.7;margin-top:4px}.res{margin:20px 0;padding:16px;border:1px solid var(--line);border-radius:12px;line-height:1.9}.res strong{font-size:20px}.cal td,.cal th{padding:12px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.7}.cal{width:100%;border-collapse:collapse}.cal th{white-space:nowrap;font-weight:700}/* J818(K83) トースト通知＋シェイク。トースト＝0.25秒で上から降りて2.2秒（長文は5秒＋×で閉じる）／シェイク＝0.4秒・左右に4往復。prefers-reduced-motion では動かさず静止表示 */
 .fx-toast{position:fixed;left:50%;top:max(12px,env(safe-area-inset-top));z-index:2147483000;display:flex;align-items:center;gap:4px;width:max-content;max-width:min(92vw,440px);padding:12px 16px;border-radius:12px;background:#1f2933;color:#fff;font-size:16px;line-height:1.5;box-shadow:0 6px 20px rgba(0,0,0,.25);transform:translate(-50%,calc(-100% - 24px));opacity:0;visibility:hidden;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s linear .25s}
 .fx-toast.on{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .25s ease-out,opacity .25s ease-out,visibility 0s}
 .fx-toast.fx-err{background:#8a1c1c}
@@ -71,7 +71,7 @@
     </div>
     <div class="res" id="res" aria-live="polite">字数を入れると結果が出ます。</div>
     <h2>計算のしくみ</h2>
-    <table class="cal"><tbody>
+    <table class="cal kv"><tbody>
       <tr><th scope="row">音声の長さ</th><td>字数 ÷ 1分あたりの字数 × 60秒</td></tr>
       <tr><th scope="row">出力の料金</th><td>音声の秒数 × 25トークン ÷ 100万 × 単価（2026年中は Flash が$9、Flash-Lite が$6。2027年1月1日からは倍の$18と$12）</td></tr>
       <tr><th scope="row">入力の料金</th><td>文章のトークン数 ÷ 100万 × 単価（2026年中は$0.50、2027年から$1.00）。日本語は1字を約1トークンとして数えた目安です</td></tr>
