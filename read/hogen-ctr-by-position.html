@@ -46,6 +46,10 @@
 @media(min-width:1024px){.prose td{text-wrap:balance}}
 .prose td{overflow-wrap:anywhere;word-break:auto-phrase}
 .prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
+.prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
+.prose .tscroll.fit::before{display:none}
+.prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
@@ -129,7 +133,7 @@
       <img src="/read/img/hogen-ctr-by-position/bucket_own.webp" width="1280" height="720" alt="平均順位の帯ごとのクリック率の棒グラフ。6.5位未満が7.10%、6.5〜8位が3.92%、8〜9位が1.84%、9位以上が2.03%" loading="lazy">
       <figcaption>図2：平均順位の帯ごとのクリック率（34ページの合計・2026年9月1日〜28日）（※筆者の実測）</figcaption>
     </figure>
-    <div class="tscroll"><table>
+    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table>
       <thead><tr><th scope="col">平均順位の帯</th><th scope="col">ページ数</th><th scope="col">クリック</th><th scope="col">表示回数</th><th scope="col">クリック率</th></tr></thead>
       <tbody>
       <tr><th scope="row">6.5位より上</th><td>7</td><td>224</td><td>3,155</td><td>7.1%</td></tr>
@@ -142,7 +146,7 @@
 
     <h2 id="onaji">5. 同じ順位でも差が出たページ</h2>
     <p>2026年9月の28日で、表示が多いページと、特に目立つページを並べます。</p>
-    <div class="tscroll"><table>
+    <div class="tscroll rs" style="overflow-x:auto;margin:18px 0"><table>
       <thead><tr><th scope="col">ページ</th><th scope="col">クリック</th><th scope="col">表示回数</th><th scope="col">クリック率</th><th scope="col">平均順位</th></tr></thead>
       <tbody><tr><th scope="row">岡山弁</th><td>109</td><td>969</td><td>11.2%</td><td>5.2</td></tr><tr><th scope="row">伊予弁</th><td>54</td><td>601</td><td>9.0%</td><td>6.2</td></tr><tr><th scope="row">土佐弁</th><td>48</td><td>1,834</td><td>2.6%</td><td>6.8</td></tr><tr><th scope="row">鹿児島弁（薩摩）</th><td>38</td><td>2,055</td><td>1.8%</td><td>8.2</td></tr><tr><th scope="row">博多弁</th><td>19</td><td>1,567</td><td>1.2%</td><td>8.7</td></tr><tr><th scope="row">京都弁</th><td>6</td><td>657</td><td>0.9%</td><td>8.7</td></tr><tr><th scope="row">沖縄弁</th><td>15</td><td>1,086</td><td>1.4%</td><td>9.7</td></tr></tbody>
     </table></div>

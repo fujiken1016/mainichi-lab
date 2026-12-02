@@ -46,6 +46,17 @@
 @media(min-width:1024px){.prose td{text-wrap:balance}}
 .prose td{overflow-wrap:anywhere;word-break:auto-phrase}
 .prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+/* J1187(K96): 3列以上の文章表は375pxで列が約100pxに潰れ6行に割れる＝1行を1枚のカードにする（手本：マイベストの比較は1商品1カード） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
@@ -135,7 +146,7 @@
 
     <h2 id="nenrei">5. 18歳と23歳以上は、136万円でゼロになる</h2>
     <p>特定親族特別控除の階段があるのは、19〜22歳だけです。16〜18歳と、23歳以上の子には、この階段がありません。</p>
-    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：12月31日時点の年齢ごとの、親が受けられる所得税の控除（子が給与だけの場合・令和8年分）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">12月31日の年齢</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">子の年収が136万円以下</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">136万円超</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">16〜18歳</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">扶養控除38万円</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">なし（136万円でゼロ）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">19〜22歳</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">特定扶養親族63万円</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">特定親族特別控除63万→3万円（159万円・197万円まで）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">23歳以上（大学院生など）</th><td style="padding:8px 8px 8px 0;;vertical-align:top">扶養控除38万円</td><td style="padding:8px 0 8px 8px;;vertical-align:top">なし（136万円でゼロ）</td></tr></tbody></table></div>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：12月31日時点の年齢ごとの、親が受けられる所得税の控除（子が給与だけの場合・令和8年分）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">12月31日の年齢</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">子の年収が136万円以下</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">136万円超</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">16〜18歳</th><td data-label="子の年収が136万円以下" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">扶養控除38万円</td><td data-label="136万円超" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">なし（136万円でゼロ）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">19〜22歳</th><td data-label="子の年収が136万円以下" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">特定扶養親族63万円</td><td data-label="136万円超" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">特定親族特別控除63万→3万円（159万円・197万円まで）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">23歳以上（大学院生など）</th><td data-label="子の年収が136万円以下" style="padding:8px 8px 8px 0;;vertical-align:top">扶養控除38万円</td><td data-label="136万円超" style="padding:8px 0 8px 8px;;vertical-align:top">なし（136万円でゼロ）</td></tr></tbody></table></div>
     <figure class="pic">
       <img src="/read/img/daigakusei-baito-tokutei-shinzoku-oya-shotokuzei/f3.webp" width="1440" height="794" alt="19〜22歳は159万円まで63万円で197万円まで少しずつ減る。16〜18歳と23歳以上は136万円まで38万円で、超えるとゼロ" loading="lazy">
       <figcaption>図3：年齢で控除の減り方が違う</figcaption>

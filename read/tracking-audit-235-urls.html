@@ -26,6 +26,12 @@
 </script>
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
 <style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
+<style id="j1187-tables">
+.prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
+.prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
+.prose .tscroll.fit::before{display:none}
+.prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
+</style>
 </head>
 <body>
 <header class="site">
@@ -111,7 +117,7 @@
       <li>問い合わせ窓口</li>
     </ul>
     <p>そのリンクを計測JSが記録できれば<strong>「測れる出口」</strong>と数えます。サイト内の別ページへの誘導は、出口に数えません。</p>
-<table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表3：宅建の学習サイト50ページの「出口」検査（2026年9月14日時点の実測）</caption>
 <thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">判定</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">配線前</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">配線後</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">中身</th></tr></thead>
 <tbody>
@@ -119,7 +125,7 @@
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">測れる出口がない（NG）</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">11</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">外部への出口0本。サイト内の別ページへの誘導だけ</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">判定不能</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">トップページ。リンクがCSSで隠れた分岐の中にある</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">除外</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">4</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">4</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">運営者情報・問い合わせ・プライバシー・免責</td></tr>
-</tbody></table>
+</tbody></table></div>
 
     <p>NGの11ページは、どれも宅建の解説記事でした。サイト内のまとめページへ誘導するリンクはあっても、そこから先の出口が本文に1本もありません。中には、このサイトで検索からの表示がいちばん多い記事も入っていました。人がいちばん来るページで、出ていく先を何も測っていなかったことになります。</p>
     <p>同じ日に、11ページそれぞれの文脈に合う出口を、既存の案内枠の中に1本ずつ置きました。共通のテンプレートは変えていません。もう一度検査した実測で、<strong>NGは11から0、OKは34から45</strong>になりました。</p>
@@ -173,7 +179,7 @@
     <p>リンクが計測対象になっていても、クリックしたときに本当に記録が飛ぶかは別の話です。9月14日に、計測JSの版をそろえたあと、宅建の学習サイトの2ページで確かめました。</p>
     <p>教材へのリンクを押すと、ブラウザの中の記録用の配列（dataLayer）に、クリックのイベントが、商品・押したページ・枠の名前つきで積まれることを確認しました。学習の開始ボタンのイベントも、同じように積まれていました。</p>
     <p>ただし、そこからGoogleのサーバーへ実際にデータ（ビーコン）が送られたかは、確かめきれていません。検査に使ったブラウザのツールが、この種の送信を通信の記録に残さなかったためです。dataLayerまでは正常なので、実害がある可能性は低いと見ていますが、確定させるにはGA4のリアルタイム表示などで裏を取る必要があります。ここは「未確認」です。</p>
-<table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表4：検査の段階ごとに分かったこと</caption>
 <thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">見たもの</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">日付</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">結果</th></tr></thead>
 <tbody>
@@ -183,7 +189,7 @@
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">ページに「測れる出口」があるか</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2026年9月14日・17日</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">宅建50ページ中11、トレカ61ページ中61がなし</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">クリックでイベントが積まれるか</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2026年9月14日</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2ページで確認（dataLayerまで）</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">Googleにビーコンが届いたか</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2026年9月14日</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">未確認（ツールで捕捉できず）</td></tr>
-</tbody></table>
+</tbody></table></div>
 
 
     <h2 id="dirty">8. 測れてはいるが、名前が化けている流入</h2>
@@ -216,7 +222,7 @@
 
     <h2 id="after">10. その後：2026年12月1日に測り直した</h2>
     <p>12月1日に、同じ検査ツールをもう一度回しました。タグの検査は全サイトの全URLに、出口の検査は宅建の学習サイトに当てています。</p>
-<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表5：9月16日と12月1日のタグ検査（tracking_audit.py・存在しないURLへの探りを含む）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">2026年9月16日</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">2026年12月1日</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">検査したURL</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">235</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">604</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">GA4タグの欠落</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">計測JSの欠落</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">収益リンクの本数</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">118</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">454</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">そのうち未計測</th><td style="padding:8px 8px 8px 0;;vertical-align:top">0</td><td style="padding:8px 0 8px 8px;;vertical-align:top">0</td></tr></tbody></table></div>
+<div class="tscroll rs fit" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表5：9月16日と12月1日のタグ検査（tracking_audit.py・存在しないURLへの探りを含む）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">2026年9月16日</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">2026年12月1日</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">検査したURL</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">235</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">604</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">GA4タグの欠落</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">計測JSの欠落</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">収益リンクの本数</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">118</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">454</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">そのうち未計測</th><td style="padding:8px 8px 8px 0;;vertical-align:top">0</td><td style="padding:8px 0 8px 8px;;vertical-align:top">0</td></tr></tbody></table></div>
     <p>URLの数は約2.6倍（604÷235）になりましたが、タグと計測JSの欠落は0のままでした。新しく増えた小さなツールのサイト5つ（15URL）は、収益リンクが0本で計測JSを入れていないため、不合格ではなく警告として出ています。</p>
     <p>ただし、これは第2節と同じ「タグが置いてある」までの検査です。出口の検査は、結果が違いました。</p>
     <h3>出口を測れないページは、77になっていた</h3>

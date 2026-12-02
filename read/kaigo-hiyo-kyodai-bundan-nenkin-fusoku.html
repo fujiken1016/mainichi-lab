@@ -46,6 +46,10 @@
 @media(min-width:1024px){.prose td{text-wrap:balance}}
 .prose td{overflow-wrap:anywhere;word-break:auto-phrase}
 .prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
+.prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
+.prose .tscroll.fit::before{display:none}
+.prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
@@ -122,7 +126,7 @@
 
     <h2 id="fusoku">4. 親の収入を引いて、毎月の不足を出す</h2>
     <p>親の年金の手取りが月94,000円なら、多床室の不足は15,930円、ユニット型個室の不足は52,980円です。</p>
-    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：親の収入（仮定）を引いた、毎月の不足額（※筆者の計算。親の年金の手取りを月94,000円と仮定）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">部屋</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">費用の目安</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">不足額</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">多床室</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">109,930円</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">15,930円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">ユニット型個室</th><td style="padding:8px 8px 8px 0;;vertical-align:top">146,980円</td><td style="padding:8px 0 8px 8px;;vertical-align:top">52,980円</td></tr></tbody></table></div>
+    <div class="tscroll rs fit" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：親の収入（仮定）を引いた、毎月の不足額（※筆者の計算。親の年金の手取りを月94,000円と仮定）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">部屋</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">費用の目安</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">不足額</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">多床室</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">109,930円</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">15,930円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">ユニット型個室</th><td style="padding:8px 8px 8px 0;;vertical-align:top">146,980円</td><td style="padding:8px 0 8px 8px;;vertical-align:top">52,980円</td></tr></tbody></table></div>
     <p>民法879条は、扶養の程度や方法を決めるとき、扶養を受ける人の需要と、扶養する人の資力などを考慮するとしています。親の収入や預貯金は、需要の見方に関わるため、先に確かめておきます。親の預貯金から出すのか、子が出すのかも、先に決めておくと、あとで混ざりません。</p>
 
     <h2 id="wake">5. 3人の子で分ける：均等、手取りの比、現物</h2>
