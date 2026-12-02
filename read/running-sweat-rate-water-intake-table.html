@@ -59,6 +59,40 @@
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "マラソンの水分補給は1時間に何ml？体重差から発汗量を出し、2%以内の飲む量を計算した", "item": "https://mainichi-lab.com/read/running-sweat-rate-water-intake-table"}]}
 </script>
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+<style id="j1212">
+.j18w{--bd:var(--line);--text:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:32px 0 0}
+/*J1133 CTA型A：書影つき商品カード（このページ内だけ・共有CSS不変。J1118 の mahjong-beginner-books と同じ値）*/
+.book.j18{border:1px solid var(--bd);border-radius:12px;background:rgba(255,255,255,.04);padding:12px 12px 14px;margin:12px 0 0}
+.book.j18 .t{font-size:16px;font-weight:700;line-height:1.6;color:var(--text);word-break:auto-phrase;text-wrap:pretty}
+.book.j18 .by{font-size:14px;color:var(--sub);margin-top:2px}
+.book.j18 p{margin-top:8px;font-size:15px;line-height:1.8}
+.j18w .book.j18{border:0;background:none;padding:10px 0 0;margin:6px 0 0}
+/*J1139 K95：表紙は左に浮かせて文字を回り込ませる（表紙の下に空白を作らない）。表紙104×146＝1:1.4・手本7件の中央値＝design_guidelines §5-2-e*/
+.j18-row{display:contents}.book.j18{display:flow-root}.book.j18 .buy,.book.j18 .alt{clear:both}
+.j18-cover{float:left;width:104px;height:146px;margin:0 12px 6px 0;display:flex;align-items:center;justify-content:center;border-radius:6px;background:rgba(255,255,255,.06);overflow:hidden}
+.j18-cover img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.j18-main{min-width:0}
+.j18-main .t{margin-top:0}
+.j18-rate{margin:6px 0 0;font-size:14px;line-height:1.6;color:var(--sub)}
+.j18-rate b{color:var(--text);white-space:nowrap}
+.j18-chip{display:inline-block;font-size:14px;line-height:1.4;font-weight:700;letter-spacing:.08em;color:var(--sub);border:1px solid var(--bd);border-radius:4px;padding:0 6px;margin-left:8px;vertical-align:middle}
+.book.j18 .buy{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin-top:14px;padding:8px 14px;border-radius:12px;background:linear-gradient(180deg,#c9223a,#a4172c);border:1px solid #d94459;color:#fff;font-size:15px;font-weight:700;text-decoration:none;width:100%;box-sizing:border-box;text-align:center;text-wrap:balance;word-break:auto-phrase}
+.book.j18 .buy:hover{filter:brightness(1.12)}
+.book.j18 .alt{display:flex;align-items:center;justify-content:center;min-height:48px;font-weight:700;margin-top:2px}
+.j18-why{margin-top:8px;font-size:15px;line-height:1.8}
+@media(min-width:700px){.j18-cover{width:120px;height:168px;margin-right:16px}}
+.j18w .j18-main{display:flow-root}
+.j18w p .j18-chip{margin:0 8px 0 0}
+.j18w .book.j18{border:0;background:none;padding:10px 0 0;margin:6px 0 0}
+@media(max-width:520px){.j18w .j18-rate{clear:both}}
+.j18w .book.j18 .buy{background:#26593f;border-color:#1f4a34}
+.j18w .book.j18 .alt{color:var(--accent-dk)}
+@media(prefers-color-scheme:dark){.j18w .book.j18 .alt{color:var(--accent)}}
+.j18-cover.sq{height:104px}
+.j18w .j18-rate{clear:both}
+.j18w .j18-main .j18-rate{clear:none}
+@media(min-width:700px){.j18-cover.sq{width:104px;height:104px;margin-right:12px}.j18w .j18-rate{clear:none}}
+</style>
 </head>
 <body>
 <header class="site">
@@ -172,7 +206,24 @@
     <p>ジェルの量は<a href="/read/marathon-gel-carbs-per-hour-table">ジェルの本数の表</a>、前日までの食事は<a href="/read/marathon-carb-loading-grams-rice-table">カーボローディングの量の表</a>、ペースは<a href="/read/marathon-pace-table-sub4">サブ4・サブ4.5・サブ5のペース表</a>で決められます。全体の流れは<a href="/read/marathon-race-prep-numbers-calendar">本番までの数字カレンダー</a>にまとめました。</p>
     <p>この記事は医療の助言ではありません。持病や心臓・腎臓の病気がある人、走って体調を崩したことがある人は、医師に相談してください。</p>
 
-    <h2 id="matome">まとめ</h2>
+    <div class="j18w">
+<p style="margin:0 0 6px"><span class="j18-chip">PR</span><b>走る前後の体重を、同じ体重計で量りたい人へ。</b></p>
+<p style="margin:0">この記事の発汗量は、走る前と後の体重の差から出します。体重の減りを見るので、同じ体重計・同じ服装で量るのが前提です。タニタの BC-771 は、商品ページに「100g単位・150kgまで」と載っている体組成計です。体脂肪率なども表示しますが、この記事で使うのは体重だけです。</p>
+<div class="book j18" data-aff="RAKUTEN_ML_SWEAT_A">
+  <div class="j18-row">
+    <a class="j18-cover sq" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143608?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoconial%2Fbc765%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener" aria-label="タニタ 体組成計 BC-771の商品画像（楽天市場で見る）"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/coconial/cabinet/commodity/b/bc771772_01.jpg?_ex=200x200" width="104" height="104" alt="タニタ 体組成計 BC-771" loading="lazy" decoding="async"></a>
+    <div class="j18-main">
+      <div class="t"><span style="white-space:nowrap">タニタ</span> <span style="white-space:nowrap">体組成計</span> <span style="white-space:nowrap">BC-771</span></div>
+      <div class="by"><span style="white-space:nowrap">100g単位・150kgまで</span></div><p class="j18-rate"><b>5点満点中4.55</b> <span style="white-space:nowrap">（105件・12/3時点）</span></p>
+    </div>
+  </div>
+  <p class="j18-why" style="clear:both;margin-top:4px">向く人：運動の前後の体重を、100g単位で記録したい人。向かない人：50g以下の単位で量りたい人、100kgを超える人（100kg以上は200g単位）。持病・通院中・服薬中の人や、水分の量を指示されている人は、飲む量を医師に相談してから。</p>
+  <a class="buy" href="https://hb.afl.rakuten.co.jp/ichiba/56850033.f41b8543.56850034.48ac58ba/_RTLink143608?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoconial%2Fbc765%2F&amp;link_type=hybrid_url" target="_blank" rel="nofollow sponsored noopener"><span><span style="white-space:nowrap">楽天市場で詳細を見る</span> <span style="white-space:nowrap">6,578円（12/3時点）</span></span></a>
+  <p style="margin:2px 0 0;font-size:14px;line-height:1.7;color:var(--sub)">価格とレビューは12月3日時点の楽天市場の表示で、変わることがあります。</p>
+</div>
+</div>
+
+<h2 id="matome">まとめ</h2>
     <p>水分補給は、数字を決める前に、自分の発汗量を一度測ることが先です。この記事の要点は次の4つです。</p>
     <ul>
       <li>発汗量＝（体重の減り＋飲んだ量）÷時間。ACSMは2%超の脱水を防ぐこと、個別の補給計画を勧める（PubMed 17277604）</li>
