@@ -1,0 +1,9 @@
+/* cta-tokens A-auto — 明暗対応（毎日ラボ ポータル）。仕様 §3-1＋§3-4。暗は html[data-theme=dark] または OS 設定 */
+:root{--cta-act:#C2410C;--cta-act-on:#ffffff;--cta-edge:#7C2D12;--cta-act-text:#7C2D12;--cta-r:8px;--cta-h:52px;
+  --cta-deal-bg:#FFF3E6;--cta-deal-fg:#7C2D12;--cta-deal-line:#C2410C;
+  --cta-g:#F2B50D;--cta-s:#D5D8DE;--cta-b:#E0A878;--cta-rank-fg:#1c1b29;--cta-star:#B07A00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --cta-act:#FF7A45;--cta-act-on:#1a0b04;--cta-edge:#B3380A;--cta-act-text:#FFB38A;
+  --cta-deal-bg:#2a1608;--cta-deal-fg:#FFB38A;--cta-deal-line:#FF7A45;--cta-rank-fg:#1c1b29}}
+:root[data-theme="dark"]{--cta-act:#FF7A45;--cta-act-on:#1a0b04;--cta-edge:#B3380A;--cta-act-text:#FFB38A;
+  --cta-deal-bg:#2a1608;--cta-deal-fg:#FFB38A;--cta-deal-line:#FF7A45;--cta-rank-fg:#1c1b29}
