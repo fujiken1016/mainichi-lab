@@ -262,3 +262,7 @@ svg.fig335 text[font-size="18"]{font-size:18px}
 header.site{border-top:3px solid var(--accent)}
 /* J1257：書影カードの「向く人：」の1行目だけが書影の横に残って字下げに見える（K95）。書影の下から始める（WP-1 の知見・共有 cta.css は md5 同一のためサイト側で） */
 .cta-card__why{clear:both}
+
+/* ===== WP-7（J1259・2026-12-04）共有CSS保留の解禁分。末尾追記のみ＝戻し方はこのブロックを削除 =====
+   J848：パンくず「ホーム」の標的幅 41→48px。（J1237 T3a の数値列は table-num.js が右揃えにする。J1160 の関連記事サムネは、縦に伸ばす案＝画像寸法ばらつきNG・題名2行クランプ案＝200%拡大/文字間隔で切れるNG のため見送り＝警告のみ） */
+.crumb a{min-width:48px}
