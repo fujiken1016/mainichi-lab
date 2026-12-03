@@ -236,3 +236,20 @@ svg.fig335 text{font-size:16px}
 table.c1w th:first-child,table.c1w td:first-child{min-width:9em}
 .tscroll table.w3 th[scope=col]{white-space:nowrap}
 svg.fig335 text[font-size="18"]{font-size:18px}
+
+/* 2026-12-04 J1194（K96・大手並べ比較：マイベスト5956/@cosme）
+   ①スマホの見出し h1：32px・5行（手本 マイベスト20px/2行）→ 24px（本文の1.5倍）。ページ内 inline の .prose h1{1.875rem} に勝つよう body を前置
+   ②目次：7項目以上は details で畳む（常時展開だと約500px・手本は畳む）。h1/h2 の構造は変えず summary の中に h2 を残す */
+@media(max-width:560px){
+  body .prose h1,body .legal h1{font-size:1.5rem;line-height:1.4;margin:16px 0 10px}
+  body .hero h1{font-size:1.6rem;line-height:1.4}
+}
+.prose nav[aria-label="目次"] details>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;cursor:pointer;list-style:none}
+.prose nav[aria-label="目次"] details>summary::-webkit-details-marker{display:none}
+.prose nav[aria-label="目次"] details>summary h2{margin:0;padding:0;font-size:1.375rem;line-height:1.4}
+.prose nav[aria-label="目次"] details>summary h2::before{display:none}
+.prose nav[aria-label="目次"] details>summary::after{content:"";flex:none;width:10px;height:10px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:rotate(45deg);margin:-4px 4px 0 0;transition:transform .2s}
+.prose nav[aria-label="目次"] details[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.prose nav[aria-label="目次"] details>summary .cnt{margin-left:auto;font-size:.875rem;color:var(--sub);font-weight:400}
+.prose nav[aria-label="目次"] details>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){.prose nav[aria-label="目次"] details>summary::after{transition:none}}
