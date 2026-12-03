@@ -1,0 +1,36 @@
+/* J1247 納品見本ページ共通（2026-12-04）。本文16px以上・標的48px以上・表は横スクロール＋手がかり・色は style.css のトークン */
+.smp h1{font-size:1.5rem;line-height:1.5;margin:14px 0 8px;word-break:auto-phrase;text-wrap:balance}
+.smp .crumb a{padding:15px 4px}
+.smp h2{font-size:1.25rem;line-height:1.5;margin:36px 0 10px}
+.smp p,.smp li{font-size:1rem;line-height:1.85}
+.smp .meta{font-size:.9375rem;color:var(--sub);margin:0 0 14px}
+.smp .lead{font-size:1.0625rem;margin:14px 0}
+.smp .small{font-size:.9375rem;color:var(--sub)}
+.smp .thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line);background:var(--accent-soft)}
+.smp .note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px;margin:16px 0}
+.smp .big{font-size:1.0625rem;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 16px}
+.smp .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 4px;border:1px solid var(--line);border-radius:12px;background:var(--card);
+  background-image:linear-gradient(to right,var(--card),var(--card)),linear-gradient(to right,rgba(0,0,0,.14),rgba(0,0,0,0));
+  background-position:0 0,100% 0;background-size:100% 100%,14px 100%;background-repeat:no-repeat;background-attachment:local,scroll}
+.smp .tbl-wrap:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
+.smp table{border-collapse:collapse;min-width:560px;width:100%;font-size:.9375rem;line-height:1.7}
+.smp th,.smp td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.smp thead th{background:var(--accent-soft);font-weight:700;white-space:nowrap}
+.smp tbody th{font-weight:700;min-width:8em}
+.smp tbody tr:last-child th,.smp tbody tr:last-child td{border-bottom:0}
+.smp .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:10px;background:var(--accent-dk);color:#fff;text-decoration:none;font-weight:700;font-size:1.0625rem;line-height:1.3}
+.smp .legal a.btn,.smp a.btn{color:#fff}
+.smp .btn:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
+.smp .cta-box{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:16px;margin:36px 0 8px}
+.smp .cta-box p{margin:0 0 10px}
+.smp .cta-box p:last-child{margin-bottom:0}
+.smp .cta-inline{margin:18px 0}
+.smp ol.check{list-style:none;padding:0;margin:12px 0}
+.smp ol.check li{counter-increment:c;position:relative;padding:10px 12px 10px 44px;border:1px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0}
+.smp ol.check{counter-reset:c}
+.smp ol.check li::before{content:"\2610";position:absolute;left:12px;top:8px;font-size:1.25rem;color:var(--accent)}
+.smp .others{list-style:none;padding:0;margin:8px 0}
+.smp .others li a{display:flex;align-items:center;min-height:48px;padding:6px 4px;color:var(--accent)}
+.smp .back{display:inline-flex;align-items:center;min-height:48px;font-size:1rem}
+.smp .updated{font-size:1rem}
+@media(prefers-reduced-motion:reduce){.smp *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

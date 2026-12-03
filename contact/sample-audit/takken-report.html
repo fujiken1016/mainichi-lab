@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>サイト健全性 単発監査 サンプルレポート｜宅建GYM（takken.mainichi-lab.com）</title>
+<meta name="description" content="自社サイト「宅建GYM」に4本の検査ツールを実際に掛けた監査レポートのサンプル。読めない文字・押しづらいボタン・記事の構造・計測タグ・似すぎたページを深刻度順に、直し方つきで示します。">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --gray-0:#ffffff;--gray-50:#f8f8fb;--gray-100:#f1f1f6;--gray-200:#e5e5ed;--gray-300:#c7c7d6;
+  --gray-400:#8b8b9f;--gray-600:#53536b;--gray-800:#292939;--gray-900:#171722;
+  --bg:var(--gray-50);--surface:var(--gray-0);--surface-muted:var(--gray-100);
+  --text:var(--gray-800);--ink:var(--gray-900);--muted:var(--gray-600);
+  --line:var(--gray-200);--line-strong:var(--gray-400);
+  --brand:#2f6f4f;--focus:#0b57d0;--ok:#177245;--warn:#8a5a00;--err:#b3261e;
+  --font-sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+  --font-num:ui-monospace,"SF Mono","Helvetica Neue",Arial,system-ui,sans-serif;
+  --fs-sm:0.9375rem;--fs-base:1.0625rem;--fs-lead:1.1875rem;--fs-h3:1.3125rem;--fs-h2:1.625rem;--fs-h1:2.125rem;--fs-num-lg:2.875rem;
+  --lh-body:1.85;--lh-tight:1.3;
+  --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-8:48px;
+  --r-sm:4px;--r-md:8px;--r-lg:12px;
+  --shadow-sm:0 1px 2px rgba(23,23,34,.06),0 1px 3px rgba(23,23,34,.10);
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-sans);font-size:var(--fs-base);line-height:var(--lh-body);-webkit-text-size-adjust:100%}
+main{max-width:680px;margin:0 auto;padding:var(--sp-5) var(--sp-4) var(--sp-8)}
+h1{font-size:var(--fs-h1);line-height:var(--lh-tight);color:var(--ink);font-weight:700;margin:var(--sp-3) 0 var(--sp-3)}
+h2{font-size:var(--fs-h2);line-height:var(--lh-tight);color:var(--ink);font-weight:700;margin:var(--sp-8) 0 var(--sp-3);padding-top:var(--sp-3);border-top:1px solid var(--line)}
+h3{font-size:var(--fs-h3);line-height:var(--lh-tight);color:var(--ink);font-weight:700;margin:var(--sp-6) 0 var(--sp-2)}
+p{margin:0 0 var(--sp-4)}
+ul,ol{margin:0 0 var(--sp-4);padding-left:1.4em}
+li{margin:0 0 var(--sp-2)}
+a{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+strong{font-weight:700}
+.kicker{color:var(--muted);font-size:var(--fs-sm);margin:0 0 var(--sp-1)}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:var(--sp-1) var(--sp-3);font-size:var(--fs-sm);color:var(--muted);margin:0 0 var(--sp-5)}
+.meta dt{font-weight:700;color:var(--text)}
+.meta dd{margin:0}
+.lead{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:var(--sp-4);box-shadow:var(--shadow-sm);margin:0 0 var(--sp-5)}
+.lead p{margin:0 0 var(--sp-2)}
+.lead p:last-child{margin:0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-2);margin:0 0 var(--sp-4)}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:var(--sp-3);text-align:center}
+.tile .n{display:block;font-family:var(--font-num);font-variant-numeric:tabular-nums;font-size:var(--fs-num-lg);line-height:1.15;font-weight:700;color:var(--ink)}
+.tile .l{display:block;font-size:var(--fs-sm);color:var(--muted);margin-top:var(--sp-1)}
+.sev{display:inline-block;font-size:var(--fs-sm);line-height:1.3;font-weight:700;padding:var(--sp-1) var(--sp-2);border-radius:var(--r-sm);margin-right:var(--sp-2);vertical-align:middle}
+.sev-err{background:var(--err);color:#ffffff}
+.sev-warn{background:var(--warn);color:#ffffff}
+.sev-ok{background:var(--ok);color:#ffffff}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:var(--sp-4);margin:0 0 var(--sp-3);box-shadow:var(--shadow-sm)}
+.item h3{margin:0 0 var(--sp-2)}
+.item .fact{margin:0 0 var(--sp-2)}
+.item .why,.item .fix{margin:0 0 var(--sp-1);padding-left:5.5em;text-indent:-5.5em}
+.item .why b,.item .fix b{display:inline-block;width:5.5em;text-indent:0;font-weight:700;color:var(--muted)}
+.item .fix{margin-bottom:0}
+table{width:100%;border-collapse:collapse;font-size:var(--fs-sm);margin:0 0 var(--sp-4);background:var(--surface)}
+th,td{border:1px solid var(--line);padding:var(--sp-2) var(--sp-3);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:var(--ink);font-weight:700}
+td.num,th.num{text-align:right;font-family:var(--font-num);font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 var(--sp-4)}
+.tablewrap table{margin:0;min-width:420px}
+figure.fig{margin:var(--sp-5) 0}
+figure.fig .figbox{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--sp-4)}
+figure.fig .figbox svg{display:block;width:296px;height:auto}
+figure.fig figcaption{font-size:var(--fs-sm);line-height:var(--lh-body);color:var(--muted);margin-top:var(--sp-2)}
+svg .s-t{font-size:14px;fill:var(--ink);font-weight:700}
+svg .s-m{font-size:14px;fill:var(--muted)}
+svg .s-v{font-size:14px;fill:var(--ink);font-weight:700;font-family:var(--font-num)}
+.note{font-size:var(--fs-sm);color:var(--muted)}
+.cta{display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:var(--r-md);background:var(--brand);color:#ffffff;font-weight:700;text-decoration:none;line-height:1.3;margin:var(--sp-4) 0}
+.cta:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+footer{margin-top:var(--sp-8);padding-top:var(--sp-4);border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--muted)}
+footer p{margin:0 0 var(--sp-2)}
+@media (max-width:420px){
+  .tiles{grid-template-columns:1fr 1fr 1fr;gap:var(--sp-1)}
+  .tile{padding:var(--sp-2)}
+  .tile .n{font-size:2rem}
+  .item .why,.item .fix{padding-left:0;text-indent:0}
+  .item .why b,.item .fix b{display:block;width:auto}
+}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">サイト健全性 単発監査 ― サンプルレポート</p>
+<h1>宅建GYM の監査結果</h1>
+<dl class="meta">
+  <dt>対象</dt><dd>takken.mainichi-lab.com（当方の自社サイト。実在のサイトに実際に検査を掛けた結果です）</dd>
+  <dt>実施日</dt><dd>2026年9月6日</dd>
+  <dt>見た範囲</dt><dd>公開中の全49ページ＋「ページが見つかりません」画面（計50面）。記事の構造は記事系34ページ。スマホ幅（375px）の実描画は代表6ページ</dd>
+  <dt>作成</dt><dd>フジケン（個人事業主）</dd>
+</dl>
+
+<section class="lead" aria-label="この監査で分かること">
+  <p><strong>1. スマホで「読めない・押せない」場所がどこに何件あるか</strong>（文字の小ささ、色の薄さ、ボタンの小ささを、ページごとに数えます）</p>
+  <p><strong>2. 記事が「読まれる形」になっているか</strong>（図・表・目次・まとめの有無、太字の使いすぎ、数字の出典）</p>
+  <p><strong>3. 気づかないうちに損をしていないか</strong>（計測タグの漏れ、似すぎたページ＝広告審査で否認される型、個人情報の露出）</p>
+</section>
+
+<h2>結果の要約</h2>
+<div class="tiles" role="list">
+  <div class="tile" role="listitem"><span class="n">3</span><span class="l">今すぐ直す</span></div>
+  <div class="tile" role="listitem"><span class="n">5</span><span class="l">改善余地あり</span></div>
+  <div class="tile" role="listitem"><span class="n">4</span><span class="l">合格</span></div>
+</div>
+<p>一言でいうと、<strong>「トップ・一問一答・講座ページは合格、記事ページと賃管士ガイドが足を引っ張っている」</strong>状態です。記事の面では、スマホで見たときに文字の4割近くが小さすぎるページ（賃管士 申込チェックリスト：176か所中66か所）と、ボタンの7割が指で押しづらいページ（同：42個中29個）がありました。計測タグと似すぎたページの検査は問題なしでした。</p>
+
+<h2>今すぐ直す（読めない・押せない）</h2>
+
+<div class="item">
+  <h3><span class="sev sev-err">深刻</span>文字と背景の色の差が足りない箇所：4か所</h3>
+  <p class="fact">読みやすさの国際基準（WCAG AA＝色の差 4.5:1 以上）を下回る組み合わせが4か所。トップの「続きから」ボタン（2.39:1）、復習マークの星（2.54:1、2か所）、当日チェックの選択済み表示（3.38:1）。</p>
+  <p class="why"><b>なぜ問題か</b>屋外や明るい場所では文字が背景に溶けて、ボタンがあること自体に気づいてもらえません。</p>
+  <p class="fix"><b>直し方</b>文字色をひと段階濃くするか、背景をひと段階薄くして 4.5:1 以上にする（4か所とも色を1つ変えるだけで済みます）。</p>
+</div>
+
+<div class="item">
+  <h3><span class="sev sev-err">深刻</span>小さすぎる文字：49ページ中9ページ・指定166件中67件</h3>
+  <p class="fact">スマホで読める下限（14px）を下回る文字サイズの指定が、9ページに合計67件（最小 10.5px）。実際にスマホ幅で描画すると、「賃管士 申込チェックリスト」では画面の文字176か所のうち66か所（38%）が14px未満でした。トップ・講座・一問一答は0か所です。</p>
+  <p class="why"><b>なぜ問題か</b>読者は拡大操作をせず、読めない部分をそのまま飛ばします。飛ばされた部分に大事な情報があっても届きません。</p>
+  <p class="fix"><b>直し方</b>注記を含めてすべて14px以上にそろえる（記事ページ共通のスタイルを1か所直すと、9ページの大半にまとめて効きます）。</p>
+</div>
+
+<div class="item">
+  <h3><span class="sev sev-err">深刻</span>指で押しづらいボタン・リンク：記事ページで最大69%</h3>
+  <p class="fact">スマホの指で確実に押せる高さ（48px）を下回るボタン・リンクが、「賃管士 申込チェックリスト」で42個中29個（69%）、「勉強時間の記事」で29個中16個（55%）、「力試し」で31個中9個（29%）。最小は24pxでした。トップ・講座・一問一答は0個です。</p>
+  <p class="why"><b>なぜ問題か</b>押したいところの隣を押してしまい、読者は「このサイト、動かない」と感じて離れます。</p>
+  <p class="fix"><b>直し方</b>ボタンとリンクの高さを48px以上にし、隣り合うボタンの間を8px以上あける。</p>
+</div>
+
+<figure class="fig">
+  <div class="figbox">
+    <svg viewBox="0 0 296 244" role="img" aria-labelledby="f1t f1d" xmlns="http://www.w3.org/2000/svg">
+      <title id="f1t">スマホ幅で描画したときの、小さすぎる文字（14px未満）の割合</title>
+      <desc id="f1d">6ページを実際に375px幅で描画し、画面の文字のうち14px未満だった割合。トップ0%、講座0%、一問一答0%、力試し11%、勉強時間の記事6%、賃管士の申込38%。</desc>
+      <text x="0" y="14" class="s-m">小さすぎる文字の割合（375px）</text>
+      <g>
+        <text x="0" y="48" class="s-t">トップ</text>
+        <rect x="104" y="36" width="2" height="16" fill="var(--brand)"/>
+        <text x="110" y="48" class="s-v">0%</text>
+      </g>
+      <g>
+        <text x="0" y="82" class="s-t">講座の選び方</text>
+        <rect x="104" y="70" width="2" height="16" fill="var(--brand)"/>
+        <text x="110" y="82" class="s-v">0%</text>
+      </g>
+      <g>
+        <text x="0" y="116" class="s-t">一問一答</text>
+        <rect x="104" y="104" width="2" height="16" fill="var(--brand)"/>
+        <text x="110" y="116" class="s-v">0%</text>
+      </g>
+      <g>
+        <text x="0" y="150" class="s-t">力試し</text>
+        <rect x="104" y="138" width="17" height="16" fill="var(--brand)"/>
+        <text x="125" y="150" class="s-v">11%</text>
+      </g>
+      <g>
+        <text x="0" y="184" class="s-t">勉強時間の記事</text>
+        <rect x="104" y="172" width="9" height="16" fill="var(--brand)"/>
+        <text x="117" y="184" class="s-v">6%</text>
+      </g>
+      <g>
+        <text x="0" y="218" class="s-t">賃管士 申込</text>
+        <rect x="104" y="206" width="58" height="16" fill="var(--err)"/>
+        <text x="166" y="218" class="s-v">38%</text>
+      </g>
+      <line x1="104" y1="30" x2="104" y2="226" stroke="var(--line)" stroke-width="1"/>
+      <text x="0" y="242" class="s-m">棒の長さ＝画面の文字のうち14px未満の割合</text>
+    </svg>
+  </div>
+  <figcaption>図1：同じサイトでも、ツール系のページは0%、記事系のページに小さい文字が集中している（2026-09-06 実測）。</figcaption>
+</figure>
+
+<figure class="fig">
+  <div class="figbox">
+    <svg viewBox="0 0 296 244" role="img" aria-labelledby="f2t f2d" xmlns="http://www.w3.org/2000/svg">
+      <title id="f2t">スマホ幅で描画したときの、押しづらいボタン（高さ48px未満）の割合</title>
+      <desc id="f2d">6ページを実際に375px幅で描画し、ボタンとリンクのうち高さ48px未満だった割合。トップ0%、講座0%、一問一答0%、力試し29%、勉強時間の記事55%、賃管士の申込69%。</desc>
+      <text x="0" y="14" class="s-m">押しづらいボタンの割合（375px）</text>
+      <g>
+        <text x="0" y="48" class="s-t">トップ</text>
+        <rect x="104" y="36" width="2" height="16" fill="var(--brand)"/>
+        <text x="110" y="48" class="s-v">0%</text>
+      </g>
+      <g>
+        <text x="0" y="82" class="s-t">講座の選び方</text>
+        <rect x="104" y="70" width="2" height="16" fill="var(--brand)"/>
+        <text x="110" y="82" class="s-v">0%</text>
+      </g>
+      <g>
+        <text x="0" y="116" class="s-t">一問一答</text>
+        <rect x="104" y="104" width="2" height="16" fill="var(--brand)"/>
+        <text x="110" y="116" class="s-v">0%</text>
+      </g>
+      <g>
+        <text x="0" y="150" class="s-t">力試し</text>
+        <rect x="104" y="138" width="44" height="16" fill="var(--warn)"/>
+        <text x="152" y="150" class="s-v">29%</text>
+      </g>
+      <g>
+        <text x="0" y="184" class="s-t">勉強時間の記事</text>
+        <rect x="104" y="172" width="84" height="16" fill="var(--err)"/>
+        <text x="192" y="184" class="s-v">55%</text>
+      </g>
+      <g>
+        <text x="0" y="218" class="s-t">賃管士 申込</text>
+        <rect x="104" y="206" width="105" height="16" fill="var(--err)"/>
+        <text x="213" y="218" class="s-v">69%</text>
+      </g>
+      <line x1="104" y1="30" x2="104" y2="226" stroke="var(--line)" stroke-width="1"/>
+      <text x="0" y="242" class="s-m">棒の長さ＝ボタンのうち高さ48px未満の割合</text>
+    </svg>
+  </div>
+  <figcaption>図2：押しづらいボタンも記事系ページに集中。共通の記事テンプレートを直せば一度に改善できる（2026-09-06 実測）。</figcaption>
+</figure>
+
+<h2>改善余地あり（読まれ方・伝わり方）</h2>
+
+<div class="item">
+  <h3><span class="sev sev-warn">改善</span>記事の構造：34記事中21記事に指摘（合計152件）</h3>
+  <p class="fact">いちばん多いのは「図・表・目次がない」46件。次いで「まとめ・次の行動がない」23件、「見出しの区切りが粗い（1つの見出しの下に1,400字超）」22件、「数字に出典・時点がない」16件、「太字が多すぎる（本文の9%超。最大22%）」11件、「本文が3,000字に満たない」5件。</p>
+  <p class="why"><b>なぜ問題か</b>スマホの読者は流し読みが基本です。図と目次がないと全体像がつかめず、太字だらけだと逆にどこが大事か分からなくなります。</p>
+  <p class="fix"><b>直し方</b>各記事に「目次・図1枚以上・末尾のまとめ」の3点を足し、太字は本文の9%以内に減らす。優先は指摘が集中している賃管士ガイド8本。</p>
+</div>
+
+<figure class="fig">
+  <div class="figbox">
+    <svg viewBox="0 0 296 278" role="img" aria-labelledby="f3t f3d" xmlns="http://www.w3.org/2000/svg">
+      <title id="f3t">記事34本への指摘152件の内訳</title>
+      <desc id="f3d">図・表・目次なし46件、まとめ・次の行動なし23件、見出しの区切りが粗い22件、社内リンクの計測漏れ20件、数字の出典なし16件、太字が多すぎ11件、本文が薄い5件、その他9件。</desc>
+      <text x="0" y="14" class="s-m">記事への指摘 152件の内訳</text>
+      <g>
+        <text x="0" y="48" class="s-t">図・表・目次なし</text>
+        <rect x="124" y="36" width="128" height="16" fill="var(--warn)"/>
+        <text x="256" y="48" class="s-v">46</text>
+      </g>
+      <g>
+        <text x="0" y="82" class="s-t">まとめなし</text>
+        <rect x="124" y="70" width="64" height="16" fill="var(--warn)"/>
+        <text x="192" y="82" class="s-v">23</text>
+      </g>
+      <g>
+        <text x="0" y="116" class="s-t">見出しが粗い</text>
+        <rect x="124" y="104" width="61" height="16" fill="var(--warn)"/>
+        <text x="189" y="116" class="s-v">22</text>
+      </g>
+      <g>
+        <text x="0" y="150" class="s-t">導線の計測漏れ</text>
+        <rect x="124" y="138" width="56" height="16" fill="var(--warn)"/>
+        <text x="184" y="150" class="s-v">20</text>
+      </g>
+      <g>
+        <text x="0" y="184" class="s-t">数字の出典なし</text>
+        <rect x="124" y="172" width="45" height="16" fill="var(--warn)"/>
+        <text x="173" y="184" class="s-v">16</text>
+      </g>
+      <g>
+        <text x="0" y="218" class="s-t">太字が多すぎ</text>
+        <rect x="124" y="206" width="31" height="16" fill="var(--warn)"/>
+        <text x="159" y="218" class="s-v">11</text>
+      </g>
+      <g>
+        <text x="0" y="252" class="s-t">本文が薄い</text>
+        <rect x="124" y="240" width="14" height="16" fill="var(--warn)"/>
+        <text x="142" y="252" class="s-v">5</text>
+      </g>
+      <line x1="124" y1="30" x2="124" y2="260" stroke="var(--line)" stroke-width="1"/>
+      <text x="0" y="276" class="s-m">その他9件（一文が長い・説明文の長さ 等）</text>
+    </svg>
+  </div>
+  <figcaption>図3：指摘の3割が「図・表・目次がない」。書き直しではなく「足す」だけで減らせる種類が多い（2026-09-06 実測）。</figcaption>
+</figure>
+
+<div class="item">
+  <h3><span class="sev sev-warn">改善</span>見出しが本文と同じ大きさ：記事ページ</h3>
+  <p class="fact">記事ページの大見出しは本文の1.44倍（23px／16px）、中見出しは1.06倍（17px／16px）。目安は大見出し2倍・中見出し1.5倍です。トップと一問一答は2倍・1.5倍を満たしています。</p>
+  <p class="why"><b>なぜ問題か</b>見出しと本文の差がないと、流し読みで「どこに何が書いてあるか」を拾えません。</p>
+  <p class="fix"><b>直し方</b>記事ページの大見出しを34px、中見出しを26pxにそろえる（トップと同じ値）。</p>
+</div>
+
+<div class="item">
+  <h3><span class="sev sev-warn">改善</span>文字の太さ・行間・角丸のばらつき：9ページ</h3>
+  <p class="fact">極太（800〜900）の文字指定が9ページに83件、行間が狭い指定（1.4〜1.75）が7ページ、基準外の角丸（5・6・10・11・14・99px の6種類）が9ページ。</p>
+  <p class="why"><b>なぜ問題か</b>1つ1つは小さくても、積み重なると「手作り感」として伝わり、信用と売上に響きます。</p>
+  <p class="fix"><b>直し方</b>太さは最大700、本文の行間は1.8以上、角丸は4・8・12・16pxの4種類に統一する（共通スタイルの数行）。</p>
+</div>
+
+<div class="item">
+  <h3><span class="sev sev-warn">改善</span>似すぎたページ：1組（一問一答「法令上の制限」×「税」42.0%）</h3>
+  <p class="fact">同じ区画の記事どうしで本文がどれだけ重なるかを全組み合わせで測定。ブログ14本（91組）は最大31.9%、賃管士ガイド7本（21組）は最大27.1%で問題なし。一問一答13本（78組）で1組だけ40%を超えました（42.0%）。</p>
+  <p class="why"><b>なぜ問題か</b>本文の半分近くが同じページが複数あると、広告審査（Google AdSense）で「価値の低いコンテンツ」として否認される原因になります（当方が実際に経験した型です）。</p>
+  <p class="fix"><b>直し方</b>2ページで共通している説明文（出題形式・使い方の案内）をどちらか1ページに寄せ、もう一方はリンクで参照する。</p>
+</div>
+
+<figure class="fig">
+  <div class="figbox">
+    <svg viewBox="0 0 296 176" role="img" aria-labelledby="f4t f4d" xmlns="http://www.w3.org/2000/svg">
+      <title id="f4t">区画ごとの、いちばん似ているページ2つの本文一致率</title>
+      <desc id="f4d">ブログ31.9%、一問一答42.0%、賃管士ガイド27.1%。注意ラインは40%。一問一答だけが超えている。</desc>
+      <text x="0" y="14" class="s-m">最も似ている2ページの一致率</text>
+      <g>
+        <text x="0" y="48" class="s-t">ブログ</text>
+        <rect x="104" y="36" width="49" height="16" fill="var(--brand)"/>
+        <text x="157" y="48" class="s-v">31.9%</text>
+      </g>
+      <g>
+        <text x="0" y="82" class="s-t">一問一答</text>
+        <rect x="104" y="70" width="64" height="16" fill="var(--warn)"/>
+        <text x="172" y="82" class="s-v">42.0%</text>
+      </g>
+      <g>
+        <text x="0" y="116" class="s-t">賃管士ガイド</text>
+        <rect x="104" y="104" width="41" height="16" fill="var(--brand)"/>
+        <text x="149" y="116" class="s-v">27.1%</text>
+      </g>
+      <line x1="104" y1="30" x2="104" y2="124" stroke="var(--line)" stroke-width="1"/>
+      <line x1="165" y1="30" x2="165" y2="124" stroke="var(--err)" stroke-width="2" stroke-dasharray="4 3"/>
+      <text x="0" y="146" class="s-m">点線＝注意ライン 40%（棒152px＝100%）</text>
+      <text x="0" y="170" class="s-m">40%超が1組でもあれば見直し対象</text>
+    </svg>
+  </div>
+  <figcaption>図4：区画ごとの最大一致率。一問一答の1組だけが注意ライン（40%）を超えている（2026-09-06 実測）。</figcaption>
+</figure>
+
+<h2>合格（問題なし）</h2>
+
+<div class="item">
+  <h3><span class="sev sev-ok">合格</span>計測タグ：50面すべてに入っている</h3>
+  <p class="fact">アクセス解析（GA4）のタグ欠落 0面、クリック計測の欠落 0面。収益につながるリンク66本はすべて計測対象に入っていました。「ページが見つかりません」画面（見落とされやすい場所）も確認済み。</p>
+  <p class="why"><b>なぜ大事か</b>タグが1ページでも抜けていると、そのページの成果だけが「0」として記録され、判断を誤ります。</p>
+  <p class="fix"><b>今後</b>ページを追加するたびに同じ検査を掛ければ維持できます。</p>
+</div>
+
+<div class="item">
+  <h3><span class="sev sev-ok">合格</span>横スクロール：6ページとも 0</h3>
+  <p class="fact">スマホ幅（375px）で横にはみ出す要素はありませんでした。</p>
+  <p class="why"><b>なぜ大事か</b>横にはみ出すと、読者は左右にずらしながら読むことになり、ほぼ確実に離脱します。</p>
+  <p class="fix"><b>今後</b>表や図を足すときは、はみ出す部分だけを横スクロールにする作りを続ける。</p>
+</div>
+
+<div class="item">
+  <h3><span class="sev sev-ok">合格</span>個人情報の露出：本名・住所・電話番号 なし</h3>
+  <p class="fact">検査は「賃管士 申込チェックリスト」の郵便番号1件に反応しましたが、目視したところ試験団体（協議会 試験センター）の公開住所で、運営者の個人情報ではありませんでした。</p>
+  <p class="why"><b>なぜ大事か</b>個人の住所・電話が載っていると、削除しても検索結果や保存されたコピーに残り続けます。</p>
+  <p class="fix"><b>今後</b>機械の検査は「反応した箇所を人が確認する」までがセットです。本レポートもそうしています。</p>
+</div>
+
+<div class="item">
+  <h3><span class="sev sev-ok">合格</span>トップ・講座の選び方・一問一答：3ページとも指摘 0</h3>
+  <p class="fact">小さい文字 0か所、押しづらいボタン 0個、大見出し34px／中見出し26px（本文の2倍・1.5倍）。</p>
+  <p class="why"><b>なぜ大事か</b>この3ページが「正しい状態のお手本」になります。同じ作りを記事ページにも当てれば、深刻な指摘の大半が消えます。</p>
+  <p class="fix"><b>今後</b>記事ページのテンプレートを、この3ページと同じ共通スタイルに寄せる。</p>
+</div>
+
+<h2>直す順番（おすすめ）</h2>
+<ol>
+  <li><strong>記事ページの共通スタイルを1か所直す</strong>（文字14px以上・ボタン48px以上・見出し34/26px・太さ700まで・行間1.8）。これだけで「深刻」3項目のうち2項目と「改善」2項目が同時に減ります。</li>
+  <li><strong>色の差が足りない4か所の色を変える</strong>（トップの「続きから」ボタン・星マーク・当日チェック）。</li>
+  <li><strong>一問一答の似すぎた1組を整理する</strong>（法令上の制限×税）。</li>
+  <li><strong>賃管士ガイド8本に目次・図・まとめを足す</strong>。記事の指摘の多くがこの8本に集中しています。</li>
+</ol>
+<p class="note">直したあとに同じ検査を掛け直せば、数字で「減った」ことを確認できます（再検査は別途）。</p>
+
+<h2>監査の範囲外（この監査では見ていないもの）</h2>
+<ul>
+  <li><strong>検索順位・検索での表示回数・被リンク</strong>（Google Search Console 等のデータは扱いません）</li>
+  <li><strong>表示速度</strong>（Core Web Vitals、画像の重さ、サーバーの応答時間）</li>
+  <li><strong>キーワード選定・記事の内容の正しさ</strong>（法令や数値が正しいかの検証はしていません）</li>
+  <li><strong>アクセス解析の中身</strong>（タグが「入っているか」は見ますが、集まった数値の分析はしません）</li>
+  <li><strong>セキュリティ・サーバー設定</strong>（SSL の設定、脆弱性の有無）</li>
+  <li><strong>OS・ブラウザ別の見え方</strong>（実描画は 375px 幅の Chrome のみ。iPhone／Android の実機は見ていません）</li>
+  <li><strong>アクセシビリティの全項目</strong>（見たのは「文字の大きさ・色の差・押しやすさ」の3点。画像の代替テキスト、読み上げ対応、キーボード操作は対象外）</li>
+  <li><strong>法律面の適否</strong>（特定商取引法の表記、広告表現の適法性などは判断しません）</li>
+  <li><strong>白い文字が写真・グラデーションの上に載っている箇所の色の差</strong>（機械では背景色を読めないため、目視で確認しました。本サイトのヘッダーは紫の面に白文字で、目視では問題ありません）</li>
+</ul>
+<p>この監査は<strong>「問題を見つけて、直し方を示す」までが範囲</strong>です。順位やアクセスが上がることは約束できません。</p>
+
+<h2>監査の方法</h2>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>見たもの</th><th>やり方</th><th class="num">対象</th></tr></thead>
+  <tbody>
+    <tr><td>文字の大きさ・色の差・ボタンの大きさ・行間・角丸</td><td>公開中のページの HTML/CSS を取得し、基準値と照合。加えて代表ページをスマホ幅（375px）で実際に描画して測定</td><td class="num">49ページ＋実描画6ページ</td></tr>
+    <tr><td>記事の構造</td><td>本文を抽出し、一文の長さ・段落・見出し・図表・太字率・出典・まとめの有無を機械で判定</td><td class="num">34記事</td></tr>
+    <tr><td>計測タグ</td><td>全ページを取得し、GA4 タグ・クリック計測・収益リンクの有無を全数検査。「ページが見つかりません」画面も含む</td><td class="num">50面</td></tr>
+    <tr><td>似すぎたページ</td><td>同じ区画の記事どうしで本文の一致率を全組み合わせで算出</td><td class="num">190組</td></tr>
+    <tr><td>個人情報</td><td>本名・住所・電話番号の型を機械で検出し、反応した箇所を目視で確認</td><td class="num">49ページ</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">数値はすべて 2026年9月6日 の実測値です。サイトの更新により変わります。</p>
+
+<a class="cta" href="https://mainichi-lab.com/contact/">この監査を自分のサイトに申し込む（お問い合わせ）</a>
+
+<footer>
+  <p>運営者：フジケン（個人事業主）</p>
+  <p>連絡先：<a href="https://mainichi-lab.com/contact/">お問い合わせフォーム</a></p>
+  <p>このレポートは当方の自社サイトを対象にしたサンプルです。他社サイトへの検査は、ご依頼をいただいてから実施します。</p>
+</footer>
+</main>
+</body>
+</html>

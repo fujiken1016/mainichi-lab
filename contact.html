@@ -24,7 +24,7 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"お問い合わせ","item":"https://mainichi-lab.com/contact"}]}
 </script>
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"お問い合わせ | 毎日ラボ","url":"https://mainichi-lab.com/contact","inLanguage":"ja","datePublished":"2026-08-02","dateModified":"2026-11-30"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"お問い合わせ | 毎日ラボ","url":"https://mainichi-lab.com/contact","inLanguage":"ja","datePublished":"2026-08-02","dateModified":"2026-12-04"}</script>
 <style>
 /* お仕事のご依頼セクション（2026-09-06 追加）— design_guidelines.md のトークンに準拠 */
 .work{--w-accent:#2f6f4f;--w-line:#e5e5ed;--w-muted:#53536b;
@@ -44,6 +44,8 @@
   text-decoration:none;font-size:1.0625rem;font-weight:600;line-height:1.3}
 .work a.work-cta:hover{background:#265a40}
 .work a.work-cta:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
+.work .work-menu a.sample-link{display:inline-flex;align-items:center;min-height:48px;padding:6px 4px;margin-top:2px;color:var(--w-accent);font-size:1rem;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.work .work-menu a.sample-link:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
 .work .small{font-size:0.9375rem;color:var(--w-muted)}
 /* メニューごとの相談ボタン（副ボタン＝design_guidelines §5-2）。slot で GA4 上どのメニューが押されたか分かる */
 .work .work-menu a.work-cta-sub{display:inline-flex;align-items:center;justify-content:center;min-height:48px;
@@ -116,29 +118,35 @@
 <li><b>Webサービス・学習ツールの制作</b>
   <span class="price">¥55,000〜（スポット／規模により見積り）</span>
   <span class="note">クイズ・診断・計算機・検定など。このサイトの<a href="/">公開中の5ツール</a>と同じ作り方です。</span>
-  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=%E3%83%84%E3%83%BC%E3%83%AB%E5%88%B6%E4%BD%9C%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_tool">作りたいものを相談する</a></li>
+  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=%E3%83%84%E3%83%BC%E3%83%AB%E5%88%B6%E4%BD%9C%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_tool">作りたいものを相談する</a>
+<a class="sample-link" href="/contact/sample-tool/" data-slot="sample_link_tool">納品見本を見る</a></li>
 <li><b>メディアの立ち上げと運用の伴走</b>
   <span class="price">月額 ¥110,000〜（継続）</span>
   <span class="note">記事設計・実装・計測（GA4／Search Console）・改善までを毎月まわします。継続中の実績があります。</span>
-  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E9%81%8B%E7%94%A8%E3%81%AE%E4%BC%B4%E8%B5%B0%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_media">まず今の状態を相談する</a></li>
+  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E9%81%8B%E7%94%A8%E3%81%AE%E4%BC%B4%E8%B5%B0%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_media">まず今の状態を相談する</a>
+<a class="sample-link" href="/contact/sample-media/" data-slot="sample_link_media">納品見本を見る</a></li>
 <li><b>AI業務自動化の90分スポット相談</b>
   <span class="price">¥22,000／90分（1回きり・オンライン）</span>
   <span class="note">「Claude Code を入れてみたが回らない」「何を自動化すればいいか分からない」状態を、90分で手順に落とします。自分の事業を Claude Code で回している実装をそのまま見せながら進めます。</span>
-  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=AI%E6%A5%AD%E5%8B%99%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%AE90%E5%88%86%E7%9B%B8%E8%AB%87" data-slot="menu_ai_spot">90分スポットを申し込む</a></li>
+  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=AI%E6%A5%AD%E5%8B%99%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%AE90%E5%88%86%E7%9B%B8%E8%AB%87" data-slot="menu_ai_spot">90分スポットを申し込む</a>
+<a class="sample-link" href="/contact/sample-ai-spot/" data-slot="sample_link_ai_spot">納品見本を見る</a></li>
 <li><b>AI導入の研修</b>
   <span class="price">¥88,000／半日</span>
   <span class="note">チームで Claude Code 等を使い始めるための半日研修。上の90分相談を受けたあとの2歩目として。</span>
-  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=AI%E5%B0%8E%E5%85%A5%E7%A0%94%E4%BF%AE%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_ai_training">研修の日程を相談する</a></li>
+  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=AI%E5%B0%8E%E5%85%A5%E7%A0%94%E4%BF%AE%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_ai_training">研修の日程を相談する</a>
+<a class="sample-link" href="/contact/sample-training/" data-slot="sample_link_ai_training">納品見本を見る</a></li>
 <li><b>note／Kindleで「書く人」の伴走</b>
   <span class="price">月額 ¥27,500（継続）</span>
   <span class="note">発信したいのに続かない方向け。構成→執筆→公開前の機械検査（誤字・可読性・リンク切れ）までを毎月いっしょに回します。自分でnote有料記事3本とKindle2冊を出した手順をそのまま使います。</span>
-  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=note%E3%83%BBKindle%E5%9F%B7%E7%AD%86%E4%BC%B4%E8%B5%B0%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_writer">まず今の状態を相談する</a></li>
+  <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=note%E3%83%BBKindle%E5%9F%B7%E7%AD%86%E4%BC%B4%E8%B5%B0%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_writer">まず今の状態を相談する</a>
+<a class="sample-link" href="/contact/sample-writer/" data-slot="sample_link_writer">納品見本を見る</a></li>
 <li><b>サイトの単発監査（サイト健全性チェック）</b>
   <span class="price">¥55,000／1サイト（50面まで・5営業日）</span>
   <span class="note">表示速度ではなく、スマホでの読みやすさ・押しやすさ・記事の構造・計測もれ・似すぎたページ・個人情報の露出を実測し、「今すぐ直す／改善余地あり／合格」に分けて、直す順番まで並べたレポートをお渡しします。必要なのは公開URLだけで、ログイン情報はお預かりしません。自社サイト49ページに実際に掛けたサンプルレポートがありますので、ご相談時にお送りします。<b>順位やアクセスが上がることは約束しません。問題を見つけて直し方を示すまでが範囲です。</b></span>
   <span class="note"><b>オプション（AI検索の実測）：</b>お客さまが聞かれそうな質問を実際にAIへ各3回ずつ聞き、自社の言及の有無と引用されたURLを、回答日つきで表にします。表示や順位の保証はしません。</span>
   <span class="note"><b>オプション（運営者情報の有無）：</b>運営者・監修者・著者・更新日・出典の記載が、ページごとに載っているかを○×で数えます。記載の有無だけを見て、内容の正誤や「評価の高低」は判断しません。</span>
   <a class="work-cta-sub" href="mailto:contact@mainichi-lab.com?subject=%E3%82%B5%E3%82%A4%E3%83%88%E7%9B%A3%E6%9F%BB%E3%81%AE%E7%9B%B8%E8%AB%87" data-slot="menu_audit">公開URLだけで相談する</a>
+<a class="sample-link" href="/contact/sample-audit/" data-slot="sample_link_audit">納品見本を見る</a>
   <span class="note"><b>同じ「書面で返す」型で、AIを業務で動かしている方向けの診断もお受けしています。</b>いずれも、お客さまが書き出した資料か公開されている情報だけで進めます。APIキー・管理画面のログイン情報はお預かりしません。結果の良し悪しや「精度○％」はお約束せず、見つけたことと直し方を書面でお渡しします。</span>
   <ul class="work-menu">
   <li><b>Claude Code・AIエージェントの運用ルール監査</b>
@@ -253,12 +261,12 @@
 <h2>個人情報の取り扱い</h2>
 <p>お問い合わせでいただいたメールアドレスおよび内容は、返信と当該案件の対応のみに使用し、それ以外の目的には利用しません。詳細は<a href="/privacy">プライバシーポリシー</a>をご確認ください。</p>
 
-<p class="updated">最終更新：2026年11月30日</p>
+<p class="updated">最終更新：2026年12月4日</p>
 <a class="back" href="/">← トップへ戻る</a>
 </div>
 </main>
 
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-08-02">2026年8月2日</time>　最終更新：<time datetime="2026-11-30">2026年11月30日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-08-02">2026年8月2日</time>　最終更新：<time datetime="2026-12-04">2026年12月4日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
@@ -291,6 +299,13 @@ document.addEventListener('click',function(e){
     from_page:location.pathname,
     slot:a.dataset.slot||(a.hasAttribute('data-work-cta')?'work_cta':'contact_mail')
   });
+},{passive:true});
+
+/* 納品見本リンクの計測（J1247・2026-12-04）。slot は sample_link_* ＝既存の slot 語彙と衝突しない */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a.sample-link');
+  if(!a||typeof gtag!=='function')return;
+  gtag('event','sample_click',{link_url:a.href,from_page:location.pathname,slot:a.dataset.slot});
 },{passive:true});
 
 /* 到達の計測（2026-09-17 追加・recommendation_ledger 2026-09-14 行）
