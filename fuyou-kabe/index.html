@@ -121,7 +121,7 @@
 <script>(function(){var i=document.getElementById("inc"),o=document.getElementById("out");function r(){var v=parseFloat(i.value);if(isNaN(v)||v<0){o.innerHTML="<li>給与収入を入れてください。</li>";return}if(v>219){o.innerHTML="<li>219万円を超えると給与所得の計算が変わるため、この計算では扱いません。</li>";return}var inc=Math.max(0,v-74),L=[];L.push("合計所得の目安は"+(Math.round(inc*10)/10)+"万円です（収入から74万円を引いた額）。");L.push(inc<=62?"配偶者・扶養親族の所得要件（62万円以下）の範囲内です。":"配偶者・扶養親族の所得要件（62万円以下）を超えています。配偶者は133万円以下なら配偶者特別控除の対象です。");if(inc<=62)L.push("19歳以上23歳未満なら扶養控除（63万円）の対象です。");else if(inc<=123){var t=[[85,63],[90,61],[95,51],[100,41],[105,31],[110,21],[115,11],[120,6],[123,3]],k=0;for(var j=0;j<t.length;j++){if(inc<=t[j][0]){k=t[j][1];break}}L.push("19歳以上23歳未満なら特定親族特別控除は"+k+"万円です。")}else L.push("19歳以上23歳未満でも特定親族特別控除はありません（合計所得123万円超）。");L.push(inc<=104?"本人の所得税は、ほかの控除を考えなければかかりません（合計所得104万円以下）。":"本人の所得税がかかります（合計所得104万円超）。");o.innerHTML="<li>"+L.join("</li><li>")+"</li>"}i.addEventListener("input",r);r();/* J822: 欄を離れた時に、空・マイナス・219超を揺らして知らせる（入力途中は黙る） */i.addEventListener("change",function(){var v=parseFloat(i.value),m=null;if(isNaN(v))m="給与収入を万円で入れてください";else if(v<0)m="0以上の数字で入れてください";else if(v>219)m="219万円以下で入れてください（これを超えるとこの計算では扱いません）";if(m){fx.shake(i);fx.toast(m,{err:true})}})})();</script>
   </div>
 </main>
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-27">2026年11月27日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-28">2026年11月28日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
