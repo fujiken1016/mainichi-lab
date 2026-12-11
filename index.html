@@ -33,16 +33,49 @@
 /* K86(J839) スマホ起点：一覧は「小さな絵＋題名」の横並び（説明文は畳む）にして1画面に5〜6本見えるようにする（従来は1本が約600pxで91本=58画面）。560px以上は従来どおり */
 @media(max-width:559px){
   .hero .hero-img,.hero-img{aspect-ratio:21/9;height:auto;max-height:200px;object-fit:cover}
-  .svc{display:flex;flex-direction:column}
-  .svc>*{order:3}
-  .svc>.svc-img{order:0;aspect-ratio:21/9;height:auto;max-height:200px;object-fit:cover}
-  .svc>.svc-head{order:1}
-  .svc>a.btn{order:2;align-self:stretch;justify-content:center;text-align:center;min-height:52px;margin:4px 0 14px}
-
   .post-list li a:has(.pimg){padding:14px 0 14px 128px;min-height:92px}
   .post-list .pimg{position:absolute;left:0;top:14px;width:112px;height:63px;margin:0;border-radius:8px;box-shadow:none}
   .post-list .d{display:none}
 }
+
+/* J1395（2026-12-12・K96/K86）：ツール5枚が1枚1,400px（5枚で7,000px）→ 画像＋題名＋1行説明＋ボタンの約230pxに。長い説明は details に畳む（本文はHTMLに残す）。手本＝ラッコツールズ（一覧の1項目が約100px・題名＋1行説明）／note（題名14px太字・カード間に余白）／Notion（主ボタンを全幅44px） */
+.svc{display:grid;grid-template-columns:112px 1fr;column-gap:14px;row-gap:0;align-items:center;padding:16px}
+.svc>.svc-img{grid-column:1;grid-row:1;width:112px;aspect-ratio:16/9;height:auto;max-height:none;margin:0;border-radius:8px}
+.svc>.svc-head{grid-column:2;grid-row:1;align-self:center}
+.svc>.svc-lead{grid-column:1/-1;margin:12px 0 0;font-size:.9375rem;line-height:1.7}
+.svc>.facts{grid-column:1/-1;margin:12px 0 0}
+.svc>.who{grid-column:1/-1;margin:10px 0 0;font-size:.875rem;line-height:1.7}
+.svc>a.btn{grid-column:1/-1;margin:12px 0 0;min-height:48px;padding:10px 20px;width:100%}
+.svc>.svc-more{grid-column:1/-1;margin-top:4px}
+.svc-more>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;cursor:pointer;list-style:none;color:var(--accent);font-size:.9375rem;font-weight:700}
+.svc-more>summary::-webkit-details-marker{display:none}
+.svc-more>summary::after{content:"";flex:none;width:10px;height:10px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);margin:-4px 4px 0 0}
+.svc-more[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.svc-more>summary:focus-visible,.more-posts>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.svc-more>:not(summary):first-of-type{margin-top:4px}
+.svc-head h3{font-size:1.0625rem;line-height:1.4}
+.svc-head .kicker{font-size:.875rem;line-height:1.4}
+@media(min-width:560px){.svc{grid-template-columns:208px 1fr;column-gap:20px;padding:20px}.svc>.svc-img{width:208px}.svc>a.btn{width:auto;justify-self:start;min-width:240px}}
+.section-note a{text-wrap:balance;word-break:auto-phrase}
+.hero-cta{display:flex;gap:10px;margin:0 0 16px}
+.hero-cta .btn{margin:0;flex:1;min-height:48px;padding:10px 12px}
+.hero-cta .btn:first-child{flex:1.4}
+html{scroll-behavior:smooth;scroll-padding-top:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 小さな実用ツール：題名＋1行説明のリスト（1項目 約72px・全面タップ） */
+.mini-list{list-style:none;padding:0;margin:12px 0 0;border-top:1px solid var(--line)}
+.mini-list li{border-bottom:1px solid var(--line)}
+.mini-list a{display:block;padding:12px 28px 12px 0;min-height:64px;text-decoration:none;color:var(--ink);position:relative}
+.mini-list a::after{content:"";position:absolute;right:6px;top:50%;width:8px;height:8px;margin-top:-5px;border-right:2px solid var(--sub);border-top:2px solid var(--sub);transform:rotate(45deg)}
+.mini-list .t{display:block;font-size:1rem;font-weight:700;line-height:1.5;word-break:auto-phrase;text-wrap:balance}
+.mini-list .d{display:block;font-size:.875rem;line-height:1.5;color:var(--sub);margin-top:2px;word-break:auto-phrase;text-wrap:balance}
+.mini-list a:active{background:var(--accent-soft)}
+/* 読みもの：先頭8本だけ出し、残りは畳む（note は6本＋「もっとみる」） */
+.more-posts>summary{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:16px;cursor:pointer;list-style:none;border:1px solid var(--accent);border-radius:16px;color:var(--accent);font-weight:700;font-size:.9375rem}
+.more-posts>summary::-webkit-details-marker{display:none}
+.more-posts[open]>summary{margin-bottom:0}
+.more-posts .post-list{margin-top:0}
+.more-posts .post-list li:first-child{border-top:0}
 </style>
 </head>
 <body>
@@ -73,12 +106,13 @@
     <section class="hero">
       <img class="hero-img" src="/img/home/hero_aigen_640.webp" srcset="/img/home/hero_aigen_640.webp 640w, /img/home/hero_aigen.webp 1024w" sizes="(min-width:720px) 680px, calc(100vw - 32px)" width="1024" height="576" alt="机の上のスマホと付箋とノートのイラスト" fetchpriority="high">
       <h1>「続かない」を、道具の側でなんとかしたかった。</h1>
+      <div class="hero-cta"><a class="btn" href="#tools">ツールを見る</a><a class="btn ghost" href="/read/">読みもの</a></div>
       <p>毎日ラボは、本業のかたわら個人でWebツールを作っているフジケンが運営しているサイトです。宅建の勉強、麻雀のルール、食事の記録、友達とのポーカー。どれも「やりたいのに続かない」ものばかりで、続かない理由はだいたい自分の意志ではなく、道具の側の面倒くささにありました。</p>
       <p>だったら道具を作ってしまおう、という単純な動機で作ったものを、ここに全部置いています。<strong>アカウント登録なし・インストール不要・すべて無料</strong>。スマホのブラウザで開けばその場で使えます。</p>
-      <p class="muted">運営の考え方は<a href="/story">毎日ラボとは</a>、作る過程で分かったことは<a href="/read/">読みもの</a>にまとめています。トレカ好きの方には<a href="/stock/">TCG BOX 定価在庫チェッカー</a>もあります。副業をしている会社員の方には<a href="/fukugyo-20man/">副業20万円以下の申告判定</a>、<a href="/nencho-shorui/">年末調整で出す書類の判定</a>もあります。作業の合間には<a href="/bgm-timer/">環境音つきのポモドーロタイマー</a>、紙の本を出す方には<a href="/kdp-cover-calc/">KDPペーパーバックの背幅・表紙サイズ計算機</a>、AIの読み上げを使う方には<a href="/gemini-tts-cost/">Gemini TTSの費用計算機</a>を置いています。</p>
+      <p class="muted">運営の考え方は<a href="/story">毎日ラボとは</a>、作る過程で分かったことは<a href="/read/">読みもの</a>にまとめています。小さな実用ツールは<a href="#mini">このページの下</a>にまとめました。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="tools">
       <h2>公開中のツール（5つ）</h2>
       <p class="lead">それぞれ何ができて、誰向けで、どう使うものかを書いています。各ツールの画像はイメージ（AI生成のイラスト）で、実際の画面ではありません。</p>
 
@@ -90,9 +124,7 @@
             <h3>宅建GYM</h3>
           </div>
         </div>
-        <p>宅建士試験（宅地建物取引士）のための一問一答トレーニングアプリです。本試験と同じ4択問題に加えて、○×形式のスピード問題を用意していて、電車で立っている数分でも片手で回せるようにしてあります。名前を「GYM」にしたのは、参考書を読む勉強ではなく、筋トレのように<strong>毎日少しずつ回数をこなす</strong>ための道具にしたかったからです。</p>
-        <p>解いた問題は端末内に記録され、間違えた問題ほど早く出題される間隔反復で並び替わります。分野別の到達度、連続学習日数、実績バッジ、直近4週間のトレーニング記録が見えるので、「今日どこをやればいいか」を自分で決めなくて済みます。本試験と同じ50問構成（権利14・業法20・法令上の制限8・税その他8）の模試もあり、タイマーと合格ライン判定つきで通しの練習ができます。</p>
-        <p>学習アプリ本体のほかに、独学の進め方・必要な勉強時間・直前期の2か月の使い方・統計問題・試験当日ガイド・年度ごとの法改正まとめといった解説記事も同じサイト内に置いています。出題内容は最新の施行法令に追従して更新していて、拘禁刑への変更、相続登記の義務化、書面の電子交付、改正区分所有法などを反映済みです。</p>
+        <p class="svc-lead">宅建士試験の4択・○×問題を、毎日少しずつ回す一問一答アプリ。間違えた問題ほど早く出ます。</p>
         <ul class="facts">
           <li>4択問題と○×問題の両方を収録（収録数はサイト内に明記）</li>
           <li>間隔反復・弱点特訓・復習ノート・本試験と同じ50問模試</li>
@@ -100,6 +132,12 @@
         </ul>
         <p class="who"><strong>こんな人向け：</strong>独学で宅建を受ける人、通勤時間を勉強に使いたい人、問題集を開くのが面倒で続かなかった人。</p>
         <a class="btn" href="https://takken.mainichi-lab.com">宅建GYMを開く</a>
+        <details class="svc-more">
+          <summary>くわしく見る</summary>
+        <p>宅建士試験（宅地建物取引士）のための一問一答トレーニングアプリです。本試験と同じ4択問題に加えて、○×形式のスピード問題を用意していて、電車で立っている数分でも片手で回せるようにしてあります。名前を「GYM」にしたのは、参考書を読む勉強ではなく、筋トレのように<strong>毎日少しずつ回数をこなす</strong>ための道具にしたかったからです。</p>
+        <p>解いた問題は端末内に記録され、間違えた問題ほど早く出題される間隔反復で並び替わります。分野別の到達度、連続学習日数、実績バッジ、直近4週間のトレーニング記録が見えるので、「今日どこをやればいいか」を自分で決めなくて済みます。本試験と同じ50問構成（権利14・業法20・法令上の制限8・税その他8）の模試もあり、タイマーと合格ライン判定つきで通しの練習ができます。</p>
+        <p>学習アプリ本体のほかに、独学の進め方・必要な勉強時間・直前期の2か月の使い方・統計問題・試験当日ガイド・年度ごとの法改正まとめといった解説記事も同じサイト内に置いています。出題内容は最新の施行法令に追従して更新していて、拘禁刑への変更、相続登記の義務化、書面の電子交付、改正区分所有法などを反映済みです。</p>
+        </details>
       </article>
 
       <article class="svc">
@@ -110,9 +148,7 @@
             <h3>方言ラボ</h3>
           </div>
         </div>
-        <p>日本各地の方言で遊びながら学べるサイトです。入口は14問・約2分の「方言キャラタイプ診断」で、ふだん使う言い回しを選んでいくと、あなたの言葉づかいに近い方言タイプとご当地キャラが出ます。友達との相性診断、標準語⇄方言の翻訳、全国の方言を出題するクイズ検定も用意しました。</p>
-        <p>作っていて一番おもしろかったのは辞典の部分です。「なまらうまい」「こじゃんとえいちや」「わっぜよかど」のような表現を地域ごとに集めていくと、同じ意味の言葉が県境をまたいで少しずつ変形していくのが見えてきます。収録した方言・キャラクター・クイズ・語彙の件数はサイトのトップに実数で出しているので、そちらを見てください（盛らずに実データの件数を表示しています）。</p>
-        <p>診断や辞典のほかに、方言そのものをテーマにした読みもの記事も置いています。方言が消えつつある地域の話、テレビとネットで方言の使われ方がどう変わったか、といった内容です。すべてログイン不要で使えます。</p>
+        <p class="svc-lead">14問・約2分の方言キャラタイプ診断のほか、友達との相性診断・方言翻訳・クイズ検定があります。</p>
         <ul class="facts">
           <li>方言タイプ診断（14問・約2分・登録不要）と友達との相性診断</li>
           <li>方言翻訳・クイズ検定・地域別の方言辞典</li>
@@ -120,6 +156,12 @@
         </ul>
         <p class="who"><strong>こんな人向け：</strong>地元の言葉が好きな人、上京して方言が抜けた／抜けない人、家族や友達と盛り上がるネタを探している人。</p>
         <a class="btn" href="https://hogen.mainichi-lab.com">方言ラボを開く</a>
+        <details class="svc-more">
+          <summary>くわしく見る</summary>
+        <p>日本各地の方言で遊びながら学べるサイトです。入口は14問・約2分の「方言キャラタイプ診断」で、ふだん使う言い回しを選んでいくと、あなたの言葉づかいに近い方言タイプとご当地キャラが出ます。友達との相性診断、標準語⇄方言の翻訳、全国の方言を出題するクイズ検定も用意しました。</p>
+        <p>作っていて一番おもしろかったのは辞典の部分です。「なまらうまい」「こじゃんとえいちや」「わっぜよかど」のような表現を地域ごとに集めていくと、同じ意味の言葉が県境をまたいで少しずつ変形していくのが見えてきます。収録した方言・キャラクター・クイズ・語彙の件数はサイトのトップに実数で出しているので、そちらを見てください（盛らずに実データの件数を表示しています）。</p>
+        <p>診断や辞典のほかに、方言そのものをテーマにした読みもの記事も置いています。方言が消えつつある地域の話、テレビとネットで方言の使われ方がどう変わったか、といった内容です。すべてログイン不要で使えます。</p>
+        </details>
       </article>
 
       <article class="svc">
@@ -130,9 +172,7 @@
             <h3>トレ飯相棒</h3>
           </div>
         </div>
-        <p>体重・身長・年齢・目標から1日のたんぱく質・脂質・炭水化物（PFC）とカロリーの目標を計算し、食べたものを記録して、その日の不足を確かめる食事管理ツールです。既存の記録アプリで、食品名を検索してグラム数を入れる手順の多さに挫折していたので、記録の手間を減らすことを優先して作りました。</p>
-        <p>最初に体重・身長・年齢・目標（増量／減量／維持）・トレーニング頻度を入れると、1日の目標PFCとカロリーを自動で計算します。あとは食べたものを記録していくと、その日の残りが分かります。体重の推移グラフと、たんぱく質目標を達成した連続日数も記録されます。</p>
-        <p>食事の写真からの推定と、記録に短くコメントを返す「相棒」AIとの会話も用意していますが、2026年9月3日から停止しています（外部から無制限に利用できる状態だったため）。内蔵の食品リストの数値は一般的な1食分の概算で、医学的な助言ではありません（<a href="/disclaimer">免責事項</a>）。サイト内には筋トレ用品を紹介するアフィリエイト枠がありますが、PR表記を明示しています。</p>
+        <p class="svc-lead">体格と目標から1日のPFC目標を計算し、食べたものを記録してその日の不足を確かめます（写真解析は停止中）。</p>
         <ul class="facts">
           <li>食べたものを記録して、その日の不足を確認（写真解析は停止中）</li>
           <li>体格と目標から1日の目標PFCを自動計算</li>
@@ -140,6 +180,12 @@
         </ul>
         <p class="who"><strong>こんな人向け：</strong>増量・減量中の人、レコーディングダイエットが続かなかった人、細かい入力が面倒な人。</p>
         <a class="btn" href="https://meshi.mainichi-lab.com">トレ飯相棒を開く</a>
+        <details class="svc-more">
+          <summary>くわしく見る</summary>
+        <p>体重・身長・年齢・目標から1日のたんぱく質・脂質・炭水化物（PFC）とカロリーの目標を計算し、食べたものを記録して、その日の不足を確かめる食事管理ツールです。既存の記録アプリで、食品名を検索してグラム数を入れる手順の多さに挫折していたので、記録の手間を減らすことを優先して作りました。</p>
+        <p>最初に体重・身長・年齢・目標（増量／減量／維持）・トレーニング頻度を入れると、1日の目標PFCとカロリーを自動で計算します。あとは食べたものを記録していくと、その日の残りが分かります。体重の推移グラフと、たんぱく質目標を達成した連続日数も記録されます。</p>
+        <p>食事の写真からの推定と、記録に短くコメントを返す「相棒」AIとの会話も用意していますが、2026年9月3日から停止しています（外部から無制限に利用できる状態だったため）。内蔵の食品リストの数値は一般的な1食分の概算で、医学的な助言ではありません（<a href="/disclaimer">免責事項</a>）。サイト内には筋トレ用品を紹介するアフィリエイト枠がありますが、PR表記を明示しています。</p>
+        </details>
       </article>
 
       <article class="svc">
@@ -150,9 +196,7 @@
             <h3>雀トレ（麻雀トレーナー）</h3>
           </div>
         </div>
-        <p>麻雀をまったく知らない人が、対人でデビューできるところまで持っていくための練習ツールです。ルール・役・点数計算をレッスン形式で学ぶ「基礎から学ぶ」パート、覚えたことを反復するドリル、そしてAI3人と実際に打つ実戦モードの3段構えになっています。</p>
-        <p>実戦モードでは、一打ごとに<strong>受け入れ枚数・打点期待・放銃リスク</strong>を統計ベースで計算してフィードバックします。麻雀が難しいのは、その一打が良かったのか悪かったのかが局の結果からは分からない点だと思っていて、そこを毎回言語化するのがこのツールの中心です。1巡戻せる「待った」もつけたので、間違えたところで止まって考え直せます。</p>
-        <p>ルール設定はかなり細かく選べます。一局戦／東風戦／東南戦、鳴き・カンの有無、喰い断、赤ドラ、一発・裏ドラ、ウマ・オカ、切り上げ満貫、ダブロンか頭ハネか、ノーテン罰符、九種九牌の途中流局など。友達と打つ前に「そのルールで」練習しておけるようにしたかったためです。カンは暗槓・明槓・加槓と、嶺上開花・槍槓・カンドラ・カン裏まで対応しています。</p>
+        <p class="svc-lead">ルール・役・点数計算のレッスン、反復ドリル、AI3人との実戦で、麻雀未経験から対人デビューまで。</p>
         <ul class="facts">
           <li>ルールゼロからのレッスン → ドリル → AI対局の3ステップ</li>
           <li>一打ごとに受け入れ・打点期待・放銃リスクをEVで解説</li>
@@ -160,6 +204,12 @@
         </ul>
         <p class="who"><strong>こんな人向け：</strong>麻雀のルールを一度も習ったことがない人、点数計算だけ苦手な人、雀荘や友人卓でデビューする前に練習したい人。</p>
         <a class="btn" href="https://mahjong.mainichi-lab.com">雀トレを開く</a>
+        <details class="svc-more">
+          <summary>くわしく見る</summary>
+        <p>麻雀をまったく知らない人が、対人でデビューできるところまで持っていくための練習ツールです。ルール・役・点数計算をレッスン形式で学ぶ「基礎から学ぶ」パート、覚えたことを反復するドリル、そしてAI3人と実際に打つ実戦モードの3段構えになっています。</p>
+        <p>実戦モードでは、一打ごとに<strong>受け入れ枚数・打点期待・放銃リスク</strong>を統計ベースで計算してフィードバックします。麻雀が難しいのは、その一打が良かったのか悪かったのかが局の結果からは分からない点だと思っていて、そこを毎回言語化するのがこのツールの中心です。1巡戻せる「待った」もつけたので、間違えたところで止まって考え直せます。</p>
+        <p>ルール設定はかなり細かく選べます。一局戦／東風戦／東南戦、鳴き・カンの有無、喰い断、赤ドラ、一発・裏ドラ、ウマ・オカ、切り上げ満貫、ダブロンか頭ハネか、ノーテン罰符、九種九牌の途中流局など。友達と打つ前に「そのルールで」練習しておけるようにしたかったためです。カンは暗槓・明槓・加槓と、嶺上開花・槍槓・カンドラ・カン裏まで対応しています。</p>
+        </details>
       </article>
 
       <article class="svc">
@@ -170,9 +220,7 @@
             <h3>ポケチップ</h3>
           </div>
         </div>
-        <p>友人同士でテキサスホールデムを遊ぶときの、チップとポットの管理をスマホに肩代わりさせるツールです。チップセットを持っている人は限られていて、持っていても数え間違いと「今いくら入ってる？」の確認で毎回止まります。それを全部アプリ側に持たせました。<strong>現金は一切扱いません。</strong>点数の管理ツールです。</p>
-        <p>ひとりがルームを作ると招待リンクが出るので、参加者はそれを開いてニックネームを入れるだけで卓に入れます。モードは2つ。「フルモード」はカードの配布と役の判定までアプリがやるので、トランプが手元になくても遊べます。「チップモード」はリアルのトランプを使いながら、チップとポットの計算だけをアプリに任せる使い方です。</p>
-        <p>ブラインドの自動アップ、アンティ、アクション時間、オールイン時のラン回数、降りた後に残りのボードを見られるラビット、ハンド履歴、全員に公開される収支表なども入れました。観戦者としての参加もでき、その場合は全ハンドとエクイティが見えるので、初心者が横で見て学ぶのにも使えます。</p>
+        <p class="svc-lead">友人とのテキサスホールデムで、チップとポットの管理をスマホに任せる点数管理ツール（現金は扱いません）。</p>
         <ul class="facts">
           <li>招待リンクを開くだけで参加、アプリのインストール不要</li>
           <li>フルモード（カード配布・役判定つき）とチップモード（実物のカード併用）</li>
@@ -180,10 +228,30 @@
         </ul>
         <p class="who"><strong>こんな人向け：</strong>家や飲み会でポーカーをやる人、チップセットを持っていない人、点数管理でゲームが止まるのが嫌な人。</p>
         <a class="btn" href="https://chip.mainichi-lab.com">ポケチップを開く</a>
+        <details class="svc-more">
+          <summary>くわしく見る</summary>
+        <p>友人同士でテキサスホールデムを遊ぶときの、チップとポットの管理をスマホに肩代わりさせるツールです。チップセットを持っている人は限られていて、持っていても数え間違いと「今いくら入ってる？」の確認で毎回止まります。それを全部アプリ側に持たせました。<strong>現金は一切扱いません。</strong>点数の管理ツールです。</p>
+        <p>ひとりがルームを作ると招待リンクが出るので、参加者はそれを開いてニックネームを入れるだけで卓に入れます。モードは2つ。「フルモード」はカードの配布と役の判定までアプリがやるので、トランプが手元になくても遊べます。「チップモード」はリアルのトランプを使いながら、チップとポットの計算だけをアプリに任せる使い方です。</p>
+        <p>ブラインドの自動アップ、アンティ、アクション時間、オールイン時のラン回数、降りた後に残りのボードを見られるラビット、ハンド履歴、全員に公開される収支表なども入れました。観戦者としての参加もでき、その場合は全ハンドとエクイティが見えるので、初心者が横で見て学ぶのにも使えます。</p>
+        </details>
       </article>
 
       <p class="section-note">すべて無料・登録不要です。新しいツールも随時追加していきます。</p>
     </section>
+
+      <section class="sec mini" id="mini" aria-labelledby="mini-h">
+        <h2 id="mini-h">小さな実用ツール（6つ）</h2>
+        <p class="lead">登録なしで、開いてすぐ使えるツールです。</p>
+        <ul class="mini-list">
+          <li><a href="/stock/"><span class="t">TCG BOX 定価在庫チェッカー</span><span class="d">BOXを定価で買える店と在庫を確認</span></a></li>
+          <li><a href="/fukugyo-20man/"><span class="t">副業20万円以下の申告判定</span><span class="d">会社員の副業で申告が要るかを判定</span></a></li>
+          <li><a href="/nencho-shorui/"><span class="t">年末調整で出す書類の判定</span><span class="d">自分に必要な書類をチェック</span></a></li>
+          <li><a href="/bgm-timer/"><span class="t">環境音つきのポモドーロタイマー</span><span class="d">作業の合間に使える集中タイマー</span></a></li>
+          <li><a href="/kdp-cover-calc/"><span class="t">KDPペーパーバックの背幅・表紙サイズ計算機</span><span class="d">紙の本の表紙寸法を計算</span></a></li>
+          <li><a href="/gemini-tts-cost/"><span class="t">Gemini TTSの費用計算機</span><span class="d">AIの読み上げにかかる費用を見積もり</span></a></li>
+        </ul>
+      </section>
+
 
     <section class="sec">
       <h2>読みもの</h2>
@@ -253,11 +321,14 @@
             <span class="m">2026年11月12日</span>
           </a>
         </li>
+      </ul>
+      <details class="more-posts">
+        <summary>ほかの読みもの（29本）を見る</summary>
+      <ul class="post-list">
         <li>
           <a href="/read/half-marathon-pace-table">
             <img class="pimg" src="/read/img/half-marathon-pace-table/thumb_own.webp" srcset="/read/img/half-marathon-pace-table/thumb_own.webp 320w, /read/img/half-marathon-pace-table/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">ハーフマラソンのペース表：目標タイム別の5kmごとの通過と、最後の1.0975km</span>
-            <span class="d">ハーフマラソンの目標タイム別に、1kmのペースと5kmごとの通過タイムを一覧にしました。20km地点から先に残る1.0975kmの時間と、21kmで割るとゴールが25〜42秒遅れることも計算で確かめています。</span>
             <span class="m">2026年11月11日</span>
           </a>
         </li>
@@ -265,7 +336,6 @@
           <a href="/read/cf-pages-hide-internal-files">
             <img class="pimg" src="/read/img/cf-pages-hide-internal-files/thumb_aigen.webp" srcset="/read/img/cf-pages-hide-internal-files/thumb_aigen.webp 320w, /read/img/cf-pages-hide-internal-files/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">Cloudflare Pagesで内部ファイルを404にする方法、6通り試して効いたのは1つ（実測）</span>
-            <span class="d">個人で運営する9サイトを点検したら、READMEや運用メモが20ファイル、URLを打てば読める状態でした。Cloudflare Pagesで_redirects・ドット付きフォルダ・無視リストなど6通りを本番で試し、404にできたのはPages Functionsのミドルウェアだけだった記録を、観測日つきで書きます。</span>
             <span class="m">2026年11月10日</span>
           </a>
         </li>
@@ -273,7 +343,6 @@
           <a href="/read/tracking-audit-235-urls">
             <img class="pimg" src="/read/img/tracking-audit-235-urls/thumb_aigen.webp" srcset="/read/img/tracking-audit-235-urls/thumb_aigen.webp 320w, /read/img/tracking-audit-235-urls/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">235ページのGA4計測を全数検査したら、タグ欠落0でも「出口」を測れない面が72あった（実測）</span>
-            <span class="d">個人で運営する10サイト・235ページを、GA4タグと計測用JSの有無で全数検査しました（2026年9月）。タグの欠落は0件。ところが、読者がページから出ていくリンクを測れるかで数え直すと、50ページ中11ページと、別のサイトの61ページ全部が測れていませんでした。検査ツール自身の誤判定も含めて記録します。</span>
             <span class="m">2026年11月9日</span>
           </a>
         </li>
@@ -281,7 +350,6 @@
           <a href="/read/kdp-paperback-specs-measured">
             <img class="pimg" src="/read/img/kdp-paperback-specs-measured/thumb_aigen.webp" srcset="/read/img/kdp-paperback-specs-measured/thumb_aigen.webp 320w, /read/img/kdp-paperback-specs-measured/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">KDPのペーパーバックを自作の組版で入稿した実測：余白・背幅・表紙の数字（A5・62ページ）</span>
-            <span class="d">AmazonのKDPで紙の本（A5・62ページ）を自作の組版で出して、販売中になるまでの実測を書きます。余白、背幅3.55mm、表紙305.9×216.35mm、背文字が入れられないページ数の下限を、KDP公式ヘルプの数字と並べ、食い違った点も記録しました。</span>
             <span class="m">2026年11月8日</span>
           </a>
         </li>
@@ -289,7 +357,6 @@
           <a href="/read/affiliate-niche-count-measured">
             <img class="pimg" src="/read/img/affiliate-niche-count-measured/thumb_aigen.webp" srcset="/read/img/affiliate-niche-count-measured/thumb_aigen.webp 320w, /read/img/affiliate-niche-count-measured/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">アフィリエイトの「穴場ジャンル」を案件数で探した記録：16カテゴリを6週あけて数え直した（実測）</span>
-            <span class="d">ASP横断検索のカテゴリ件数を、2026年9月から11月にかけて16カテゴリ数えました。件数はほとんど動かなかったこと、「案件が少ない」には穴場と市場不在の2種類があったこと、数える前の思い込みが3件ひっくり返ったことを、観測日つきで書きます。</span>
             <span class="m">2026年11月7日</span>
           </a>
         </li>
@@ -297,7 +364,6 @@
           <a href="/read/free-ai-image-tools-same-prompt">
             <img class="pimg" src="/read/img/free-ai-image-tools-same-prompt/thumb_aigen.webp" srcset="/read/img/free-ai-image-tools-same-prompt/thumb_aigen.webp 320w, /read/img/free-ai-image-tools-same-prompt/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">ブログの挿絵を無料で作れるAI画像生成、10手段を同じお題で試した（実測）</span>
-            <span class="d">記事の挿絵を無料で作るために、AI画像生成の10手段を同じお題で同じ日に試しました。出たのは5手段、手元のPCで動かす方法は約32秒で1枚・回数の上限なし。その後の記事用29枚の採用率と、没になった理由も観測日つきで書きます。</span>
             <span class="m">2026年11月6日</span>
           </a>
         </li>
@@ -305,7 +371,6 @@
           <a href="/read/scheduled-tasks-model-inherit">
             <img class="pimg" src="/read/img/scheduled-tasks-model-inherit/thumb_aigen.webp" srcset="/read/img/scheduled-tasks-model-inherit/thumb_aigen.webp 320w, /read/img/scheduled-tasks-model-inherit/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">AIの予約タスクを約100本回して、週の利用上限を使い切った記録（実測）</span>
-            <span class="d">Claudeの予約タスクを約100本動かしていたら、週の利用上限に当たって24.5時間すべて止まりました。原因は、予約タスクが対話で最後に選んだモデルを引き継ぐ仕組みでした。日ごとのモデル内訳と、上限の消費の推移を観測日つきで書きます。</span>
             <span class="m">2026年11月4日</span>
           </a>
         </li>
@@ -313,7 +378,6 @@
           <a href="/read/unindexed-80-to-zero">
             <img class="pimg" src="/read/img/unindexed-80-to-zero/thumb_aigen.webp" srcset="/read/img/unindexed-80-to-zero/thumb_aigen.webp 320w, /read/img/unindexed-80-to-zero/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">「検出 - インデックス未登録」80件が0件になるまでの記録（実測）</span>
-            <span class="d">Search Consoleで「検出 - インデックス未登録」が80件たまっていた個人サイトで、原因を全件調べ、内部リンクと登録リクエストで手当てした記録です。1日に69件の登録リクエストが通ったこと、80件が0件になっても「参照元ページ」の表示は変わらなかったことを、観測日つきで書きます。</span>
             <span class="m">2026年11月3日</span>
           </a>
         </li>
@@ -321,7 +385,6 @@
           <a href="/read/nine-sites-search-traffic-share">
             <img class="pimg" src="/read/img/nine-sites-search-traffic-share/thumb_aigen.webp" srcset="/read/img/nine-sites-search-traffic-share/thumb_aigen.webp 320w, /read/img/nine-sites-search-traffic-share/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">個人で9サイトを運営して、検索クリックの84%は1サイトだった（28日間の実測）</span>
-            <span class="d">個人で運営している9つの小さなサイトの検索流入を、Search Consoleで1枚の表に並べました。28日間のクリック130回のうち109回が1サイトに集中し、残り7サイトは合わせて4回でした。数え方の注意と、計測漏れを全数で確かめた記録を観測日つきで書きます。</span>
             <span class="m">2026年11月2日</span>
           </a>
         </li>
@@ -329,7 +392,6 @@
           <a href="/read/ga4-self-traffic-measured">
             <img class="pimg" src="/read/img/ga4-self-traffic-measured/thumb_aigen.webp" srcset="/read/img/ga4-self-traffic-measured/thumb_aigen.webp 320w, /read/img/ga4-self-traffic-measured/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">個人サイトのGA4、表示回数の17〜42%は本番以外のホストだった（実測）</span>
-            <span class="d">自分で運営する2つのサイトのGA4をホスト名ごとに数えたら、開発中の自分のアクセス(localhost)とCloudflareの既定ドメイン(pages.dev)が表示回数の17〜42%を占めていました。除外フィルタを作るときに分かったGA4の仕様も観測日つきで書きます。</span>
             <span class="m">2026年11月1日</span>
           </a>
         </li>
@@ -337,7 +399,6 @@
           <a href="/read/marathon-pace-table-sub4">
             <img class="pimg" src="/read/img/marathon-pace-table-sub4/thumb_own.webp" srcset="/read/img/marathon-pace-table-sub4/thumb_own.webp 320w, /read/img/marathon-pace-table-sub4/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">サブ4・サブ4.5・サブ5のペース表：5kmごとの通過タイムと時速</span>
-            <span class="d">フルマラソンのサブ4・サブ4.5・サブ5の1kmペースと時速、5kmごとの通過タイムを一覧に。四捨五入すると目標を超える落とし穴と、前半を速く入ったときに後半へ許されるペースも計算しました。</span>
             <span class="m">2026年10月31日</span>
           </a>
         </li>
@@ -345,7 +406,6 @@
           <a href="/read/renmei-kekkon-iwai">
             <img class="pimg" src="/read/img/renmei-kekkon-iwai/thumb_own.webp" srcset="/read/img/renmei-kekkon-iwai/thumb_own.webp 320w, /read/img/renmei-kekkon-iwai/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">同僚への結婚祝い、連名なら1人いくら？人数別の合計と端数の割り方</span>
-            <span class="d">同僚の結婚祝いを連名で贈るときの1人あたりの金額を、調査の数字と人数別の合計表でまとめました。名前の書き方（3人まで・4人以上）と、18,700円を7人で割ったときの端数の扱いも計算しています。</span>
             <span class="m">2026年10月30日</span>
           </a>
         </li>
@@ -353,7 +413,6 @@
           <a href="/read/nomanai-hito-warikan">
             <img class="pimg" src="/read/img/nomanai-hito-warikan/thumb_own.webp" srcset="/read/img/nomanai-hito-warikan/thumb_own.webp 320w, /read/img/nomanai-hito-warikan/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">飲み会で飲まない人はいくら安くしていい？倍率0.7の根拠を計算</span>
-            <span class="d">飲み会の割り勘で、飲まない人をいくら安くするかを4通りで計算。10人・会計45,200円の例で、全員同額・千円引き・0.7倍・各自精算を比べ、0.7倍が飲む人の何杯分に当たるかも出しました。</span>
             <span class="m">2026年10月29日</span>
           </a>
         </li>
@@ -361,7 +420,6 @@
           <a href="/read/drive-warikan-untenshu">
             <img class="pimg" src="/read/img/drive-warikan-untenshu/thumb_own.webp" srcset="/read/img/drive-warikan-untenshu/thumb_own.webp 320w, /read/img/drive-warikan-untenshu/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">ドライブの割り勘、運転手の負担を4人・往復300kmで3通り計算した</span>
-            <span class="d">ドライブのガソリン代・高速代の割り勘を、運転手も同額・半額・無料の3通りで、4人・往復300km・合計11,250円の例で計算。人数が変わったときの同乗者の上乗せ額と、国土交通省のガイドラインが挙げる「実費」の範囲まで。</span>
             <span class="m">2026年10月28日</span>
           </a>
         </li>
@@ -369,7 +427,6 @@
           <a href="/read/dosei-seikatsuhi-warikata">
             <img class="pimg" src="/read/img/dosei-seikatsuhi-warikata/thumb_own.webp" srcset="/read/img/dosei-seikatsuhi-warikata/thumb_own.webp 320w, /read/img/dosei-seikatsuhi-warikata/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">同棲の生活費、折半と収入比を手取り30万・20万で計算して比べた</span>
-            <span class="d">同棲の生活費を「完全折半」「手取りの比」「残りを同額」の3通りで、手取り30万円と20万円・共通費18万円の例で計算。共通費が12万・24万円に変わったときや、手取りが変わったときの負担率の動きまで比べました。</span>
             <span class="m">2026年10月27日</span>
           </a>
         </li>
@@ -377,7 +434,6 @@
           <a href="/read/search-503-recovery-measured">
             <img class="pimg" src="/read/img/search-503-recovery-measured/thumb_own.webp" srcset="/read/img/search-503-recovery-measured/thumb_own.webp 320w, /read/img/search-503-recovery-measured/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">503を出したあとの実測：登録済みが41から111ページに増えた</span>
-            <span class="d">自分のサイトでサーバーエラー(503)を出していた時期の前後を、Search Consoleの数字で記録しました。5xxの件数、クロール数、インデックス登録、表示回数の変化と、原因を切り分けられなかった理由まで、観測日つきで書きます。</span>
             <span class="m">2026年10月26日</span>
           </a>
         </li>
@@ -385,7 +441,6 @@
           <a href="/read/keisha-warikan-kimekata">
             <img class="pimg" src="/read/img/keisha-warikan-kimekata/thumb_own.webp" srcset="/read/img/keisha-warikan-kimekata/thumb_own.webp 320w, /read/img/keisha-warikan-kimekata/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">傾斜割り勘の決め方3通りを、同じ5万円の会計で計算してみた</span>
-            <span class="d">飲み会の傾斜割り勘を「倍率」「固定額の足し引き」「新人だけ固定」の3通りで、10人・会計5万円の例で計算し比べました。会計が3万円・8万円に変わったときの差の出方と、端数の500円を誰が持つかまで。</span>
             <span class="m">2026年10月25日</span>
           </a>
         </li>
@@ -393,7 +448,6 @@
           <a href="/read/gsc-anonymous-queries-exam-day">
             <img class="pimg" src="/read/img/gsc-anonymous-queries-exam-day/thumb_aigen.webp" srcset="/read/img/gsc-anonymous-queries-exam-day/thumb_aigen.webp 320w, /read/img/gsc-anonymous-queries-exam-day/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">Search Consoleのクエリ表が9割見えなかった日：資格試験当日24時間の実測</span>
-            <span class="d">資格試験の本試験当日、Search Consoleの24時間ビューでクリック32件のうちクエリが見えたのは3件だけでした。見えない割合の測り方と、表の数字だけで判断すると外れる理由を、観測日つきの実測でまとめます。</span>
             <span class="m">2026年10月23日</span>
           </a>
         </li>
@@ -401,7 +455,6 @@
           <a href="/read/akiya-kaitai-baikyaku">
             <img class="pimg" src="/read/img/akiya-kaitai-baikyaku/thumb_aigen.webp" srcset="/read/img/akiya-kaitai-baikyaku/thumb_aigen.webp 320w, /read/img/akiya-kaitai-baikyaku/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">相続した実家が空き家になったとき、解体と売却のどちらが先か。決める前に確かめる3つの日付</span>
-            <span class="d">相続した実家を解体するか売るかの順番は、税金の特例・固定資産税・登記の「日付」でほぼ決まります。国税庁・自治体・法務局の資料で、確かめる3つの日付と、仮の試算をまとめました。</span>
             <span class="m">2026年10月22日</span>
           </a>
         </li>
@@ -409,7 +462,6 @@
           <a href="/read/qiita-19-articles-measured">
             <img class="pimg" src="/read/img/qiita-19-articles-measured/thumb_aigen.webp" srcset="/read/img/qiita-19-articles-measured/thumb_aigen.webp 320w, /read/img/qiita-19-articles-measured/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">Qiita記事を19本書いて分かった、「伸びる型」が自分には効かなかった話</span>
-            <span class="d">他の人のQiita分析（4万〜7.7万件）で「伸びる」とされる型に合わせて19本書き、自分の数字で確かめました。PVは出たのにLGTMはほぼ0。観測日つきの実測値と、食い違った理由をまとめています。</span>
             <span class="m">2026年10月21日</span>
           </a>
         </li>
@@ -417,7 +469,6 @@
           <a href="/read/ihin-seiri-jibun-de">
             <img class="pimg" src="/read/img/ihin-seiri-jibun-de/thumb_aigen.webp" srcset="/read/img/ihin-seiri-jibun-de/thumb_aigen.webp 320w, /read/img/ihin-seiri-jibun-de/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">親が亡くなった後、遺品整理を業者に頼む前に自分でやる3つのこと</span>
-            <span class="d">遺品整理の見積もりを取る前に、先に済ませておきたいことを3つに絞って整理しました。残す書類の確認、相続放棄の期限と処分の関係、見積もりと契約の見方を、公的な根拠つきでまとめています。</span>
             <span class="m">2026年10月20日</span>
           </a>
         </li>
@@ -425,7 +476,6 @@
           <a href="/read/asp-fee-comparison">
             <img class="pimg" src="/read/img/asp-fee-comparison/thumb_own.webp" srcset="/read/img/asp-fee-comparison/thumb_own.webp 320w, /read/img/asp-fee-comparison/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">同じ広告主でもASPで掲載単価は違う：比べる前に「成果の条件」をそろえる（実例つき）</span>
-            <span class="d">同じ広告主・同じ商材でも、ASPによって掲載単価は違いました。ただし成果の条件（申込か、発注完了か）も違っていました。条件をそろえて比べる手順をまとめています。</span>
             <span class="m">2026年10月19日</span>
           </a>
         </li>
@@ -433,7 +483,6 @@
           <a href="/read/pos-regi-kojinten">
             <img class="pimg" src="/read/img/pos-regi-kojinten/thumb_own.webp" srcset="/read/img/pos-regi-kojinten/thumb_own.webp 320w, /read/img/pos-regi-kojinten/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">個人店がPOSレジを選ぶ前に決めておく3つのこと</span>
-            <span class="d">持ち帰り専門だったお弁当店が、2席だけ店内飲食を始めてPOSレジを検討した相談に乗りました。軽減税率の区分、適格請求書の保存要件、レジ締めの手順まで。</span>
             <span class="m">2026年10月18日</span>
           </a>
         </li>
@@ -441,7 +490,6 @@
           <a href="/read/kintai-excel-to-app">
             <img class="pimg" src="/read/img/kintai-excel-to-app/thumb_aigen.webp" srcset="/read/img/kintai-excel-to-app/thumb_aigen.webp 320w, /read/img/kintai-excel-to-app/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">居酒屋10席のシフト表を、Excelから勤怠アプリに移した記録</span>
-            <span class="d">知人が営む10席の居酒屋のシフト表を、Excelから勤怠アプリに移す相談に乗りました。法定三帳簿の保存義務、自己申告だけでは危ない理由、実際の移行手順まで。</span>
             <span class="m">2026年10月17日</span>
           </a>
         </li>
@@ -449,7 +497,6 @@
           <a href="/read/keep-going-system">
             <img class="pimg" src="/read/img/keep-going-system/thumb_aigen.webp" srcset="/read/img/keep-going-system/thumb_aigen.webp 320w, /read/img/keep-going-system/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">独学が続かないのは意志のせいじゃない — 続く仕組みの作り方</span>
-            <span class="d">「毎日やる」と決めても続かなかった自分が、学習ツールを5つ作る過程でたどり着いた、継続を仕組みの側で支える4つの設計。</span>
             <span class="m">2026年8月13日</span>
           </a>
         </li>
@@ -457,7 +504,6 @@
           <a href="/read/lessons-building-apps">
             <img class="pimg" src="/read/img/lessons-building-apps/thumb_aigen.webp" srcset="/read/img/lessons-building-apps/thumb_aigen.webp 320w, /read/img/lessons-building-apps/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">学習アプリを個人で5つ作って分かった、UIの失敗5つ</span>
-            <span class="d">正しい手が「不正解」になるバグ、0.8秒で消える大事な表示、指で押せないボタン。実際に出したUIの失敗と、そこから決めたルール。</span>
             <span class="m">2026年8月13日</span>
           </a>
         </li>
@@ -465,7 +511,6 @@
           <a href="/read/no-login-design">
             <img class="pimg" src="/read/img/no-login-design/thumb_own.webp" srcset="/read/img/no-login-design/thumb_own.webp 320w, /read/img/no-login-design/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">ログイン不要・端末内保存にした理由と、その代償</span>
-            <span class="d">アカウント登録をなくすと使ってもらいやすい。でもデータは機種変更で消える。その判断をどう決めたかという話。</span>
             <span class="m">2026年8月13日</span>
           </a>
         </li>
@@ -473,7 +518,6 @@
           <a href="/read/making-questions">
             <img class="pimg" src="/read/img/making-questions/thumb_aigen.webp" srcset="/read/img/making-questions/thumb_aigen.webp 320w, /read/img/making-questions/hero_aigen.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">学習アプリの問題を自分で作って分かった、いい問題と悪い問題の差</span>
-            <span class="d">正解を用意するのは簡単で、間違いを用意するのが難しい。誤答の作り方、解説の書き方、法改正で問題が腐る話。</span>
             <span class="m">2026年8月13日</span>
           </a>
         </li>
@@ -481,11 +525,11 @@
           <a href="/read/one-hand-mobile">
             <img class="pimg" src="/read/img/one-hand-mobile/thumb_own.webp" srcset="/read/img/one-hand-mobile/thumb_own.webp 320w, /read/img/one-hand-mobile/hero_own.webp 1280w" sizes="(min-width:560px) 208px, calc(100vw - 32px)" width="320" height="180" alt="" loading="lazy" decoding="async">
             <span class="t">「片手・立ったまま・1分」を前提に作るということ</span>
-            <span class="d">スマホ対応を後からやるのではなく、幅375pxから作る。親指の届く範囲、キーボードを出さない工夫、中断される前提の設計。</span>
             <span class="m">2026年8月13日</span>
           </a>
         </li>
       </ul>
+      </details>
       <p class="section-note"><a href="/read/">読みもの一覧を見る →</a></p>
     </section>
 
