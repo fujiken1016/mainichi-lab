@@ -55,7 +55,7 @@
     <p class="crumb"><a href="/">ホーム</a><span>›</span>Gemini TTSの費用計算機</p>
     <h1>Gemini TTSの費用計算機</h1>
     <p class="meta">入力は端末内だけで計算・送信なし・2027年1月の値上げ前後を並べます</p>
-    <p>日本語の文章を Gemini の音声合成（TTS）で読み上げると、音声は何分になり、いくらかかるかを字数から出します。出力の音声は<strong>1秒あたり25トークン</strong>で数えられます（公式の料金ページ）。</p>
+    <p>日本語の文章を Gemini の音声合成（TTS）で読み上げると、音声は何分になり、いくらかかるかを字数から出します。</p>
     <div class="calc">
       <label for="ch">読み上げる文章の字数</label>
       <input id="ch" type="number" inputmode="numeric" min="0" step="1000" placeholder="例 56000">
@@ -71,6 +71,7 @@
     </div>
     <div class="res" id="res" aria-live="polite">字数を入れると結果が出ます。</div>
     <h2>計算のしくみ</h2>
+    <p>出力の音声は<strong>1秒あたり25トークン</strong>で数えられます（公式の料金ページ）。</p>
     <table class="cal kv"><tbody>
       <tr><th scope="row">音声の長さ</th><td>字数 ÷ 1分あたりの字数 × 60秒</td></tr>
       <tr><th scope="row">出力の料金</th><td>音声の秒数 × 25トークン ÷ 100万 × 単価（2026年中は Flash が$9、Flash-Lite が$6。2027年1月1日からは倍の$18と$12）</td></tr>
@@ -95,7 +96,7 @@
     <h2>料金が変わったとき・結果の誤りに気づいたとき</h2>
     <p>単価は、2026年11月25日に Google の料金ページを読んで入れた値です。単価が公式ページで変わったときや、この計算機の結果が公式の料金表から出した値と合わないときは、<a href="/contact">お問い合わせ</a>から、どの条件（字数・速さ・モデル）で、どの数字が違うかを添えてご連絡ください。確認して誤りが確かめられた場合は、計算式と本文を直し、ページ下の「最終更新」の日付も更新します。</p>
     <h2>関連するツール</h2>
-    <p><a href="/zeikin-calendar/">税カレンダー（12月〜3月）を.icsで入れる</a></p>
+    <p class="lk"><a href="/zeikin-calendar/">税カレンダー（12月〜3月）を.icsで入れる</a></p>
     <h2 id="src">出典</h2>
     <ul class="srcs" style="list-style:none;padding-left:0">
       <li><a href="https://ai.google.dev/gemini-api/docs/pricing">Gemini API の料金（Google AI for Developers）</a></li>
@@ -138,7 +139,8 @@
 (function(){
   var P={flash:{o:[9,18],i:[0.5,1]},lite:{o:[6,12],i:[0.5,1]}};
   var el=function(i){return document.getElementById(i)};
-  var yen=function(d){return '約'+Math.round(d*150).toLocaleString('ja-JP')+'円（$'+d.toFixed(2)+'）'};
+  var yen=function(d){return '約'+Math.round(d*150).toLocaleString('ja-JP')+'円'};
+  var usd=function(d){return '$'+d.toFixed(2)};
   function run(){
     var ch=Math.max(0,+el('ch').value||0), sp=Math.min(900,Math.max(100,+el('sp').value||470)), m=P[el('model').value];
     var out=el('res');
@@ -146,7 +148,8 @@
     var sec=ch/sp*60, tok=sec*25;
     var c=function(k){return tok/1e6*m.o[k]+ch/1e6*m.i[k]};
     var mm=Math.floor(sec/60), ss=Math.round(sec%60);
-    out.innerHTML='音声の長さ：<strong>'+mm+'分'+ss+'秒</strong>（出力 '+Math.round(tok).toLocaleString('ja-JP')+'トークン）<br>2026年中の料金：<strong>'+yen(c(0))+'</strong><br>2027年1月1日から：<strong>'+yen(c(1))+'</strong>（約2倍）';
+    function rr(k,v,sub,cls){return '<div class="rr'+(cls?' '+cls:'')+'"><span class="k">'+k+'</span><span class="v">'+v+(sub?'<small>'+sub+'</small>':'')+'</span></div>'}
+    out.innerHTML=rr('音声の長さ',mm+'分'+ss+'秒','出力 '+Math.round(tok).toLocaleString('ja-JP')+'トークン','main')+rr('2026年中の料金',yen(c(0)),usd(c(0)))+rr('2027年1月1日から',yen(c(1)),usd(c(1))+'・約2倍');
   }
   ['ch','sp','model'].forEach(function(i){el(i).addEventListener('input',run)});
   /* J822: 速さが範囲外・空欄のとき、黙って既定値に直していたのを知らせる */

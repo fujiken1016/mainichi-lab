@@ -55,23 +55,23 @@
     <p class="crumb"><a href="/">ホーム</a><span>›</span>KDPの背幅・表紙サイズ計算機</p>
     <h1>KDPペーパーバックの背幅・表紙サイズ計算機</h1>
     <p class="meta">amazon.co.jpの判型12種に対応・作った表紙が合っているかの照合つき・入力もファイルも端末の外に送りません</p>
-    <p><strong>背幅は「ページ数 × 1ページの厚み」</strong>で決まります。白黒で白い用紙なら1ページあたり0.0572mm（0.002252インチ）、クリーム色の用紙なら0.0635mm（0.0025インチ）です。表紙全体の幅は「裁ち落とし＋裏表紙＋背＋表表紙＋裁ち落とし」、高さは「裁ち落とし＋判型の高さ＋裁ち落とし」で、裁ち落としは各辺0.125インチ（約3.2mm）です。下に判型・用紙・ページ数を入れると、この式で計算します。</p>
+    <p><strong>背幅は「ページ数 × 1ページの厚み」</strong>で決まります。下に判型・用紙・ページ数を入れると、表紙全体の大きさまで計算します。</p>
 
     <div class="calc">
       <label for="trim">判型</label>
       <select id="trim">
-        <option value="0">10.3×18.2cm（新書判）　4.06×7.17インチ</option>
-        <option value="1">10.5×17.3cm　4.13×6.81インチ</option>
-        <option value="2">11.2×17.4cm　4.41×6.85インチ</option>
-        <option value="3">12.7×18.8cm（四六判）　5.0×7.4インチ</option>
-        <option value="4">12.8×18.2cm（B6判）　5.04×7.17インチ</option>
-        <option value="5" selected>14.8×21.0cm（A5判）　5.83×8.27インチ</option>
-        <option value="6">15.2×21.8cm（菊判）　5.98×8.58インチ</option>
-        <option value="7">15.2×22.7cm　5.98×8.94インチ</option>
-        <option value="8">18.2×25.7cm（B5判）　7.17×10.12インチ</option>
-        <option value="9">18.2×20.6cm　7.17×8.11インチ</option>
-        <option value="10">21.0×25.7cm（AB判）　8.27×10.12インチ</option>
-        <option value="11">21.0×29.7cm（A4判）　8.27×11.69インチ</option>
+        <option value="0">10.3×18.2cm（新書判）</option>
+        <option value="1">10.5×17.3cm</option>
+        <option value="2">11.2×17.4cm</option>
+        <option value="3">12.7×18.8cm（四六判）</option>
+        <option value="4">12.8×18.2cm（B6判）</option>
+        <option value="5" selected>14.8×21.0cm（A5判）</option>
+        <option value="6">15.2×21.8cm（菊判）</option>
+        <option value="7">15.2×22.7cm</option>
+        <option value="8">18.2×25.7cm（B5判）</option>
+        <option value="9">18.2×20.6cm</option>
+        <option value="10">21.0×25.7cm（AB判）</option>
+        <option value="11">21.0×29.7cm（A4判）</option>
         <option value="custom">自分で入力する（mm）</option>
       </select>
       <div id="customBox" hidden>
@@ -131,6 +131,7 @@
     </div>
 
     <h2>計算のしくみと計算例</h2>
+    <p>白黒で白い用紙なら1ページあたり0.0572mm（0.002252インチ）、クリーム色の用紙なら0.0635mm（0.0025インチ）です。表紙全体の幅は「裁ち落とし＋裏表紙＋背＋表表紙＋裁ち落とし」、高さは「裁ち落とし＋判型の高さ＋裁ち落とし」で、裁ち落としは各辺0.125インチ（約3.2mm）です。</p>
     <table class="cal kv"><tbody>
       <tr><th scope="row">背幅</th><td>ページ数 × 1ページの厚み。白黒・白＝0.002252インチ、白黒・クリーム＝0.0025インチ、プレミアムカラー＝0.002347インチ</td></tr>
       <tr><th scope="row">表紙の幅</th><td>0.125 ＋ 判型の幅 ＋ 背幅 ＋ 判型の幅 ＋ 0.125（インチ）</td></tr>
@@ -235,11 +236,13 @@
     if(c.odd)warns.push('奇数のページ数だったので、偶数（'+c.pg+'ページ）に切り上げて計算しました。');
     var st=c.pg>=80?'背表紙に文字を入れられます（80ページ以上）':'背表紙には文字を入れられません（80ページ未満）。背は無地にします';
     out.className='res'+(warns.length?' warn':'');
-    out.innerHTML='背幅：<strong>'+f2(c.spine*IN)+'mm</strong>（'+c.pg+'ページ × '+(c.per*IN).toFixed(4)+'mm）<br>'+
-      '表紙全体：<strong>'+f2(c.fw*IN)+'mm × '+f2(c.fh*IN)+'mm</strong>（'+c.fw.toFixed(4)+' × '+c.fh.toFixed(4)+'インチ）<br>'+
-      '300dpiのピクセル：<strong>'+Math.round(c.fw*300)+' × '+Math.round(c.fh*300)+'</strong><br>'+
-      '背表紙の文字：'+st+
-      (warns.length?'<br>注意：'+warns.join(' '):'');
+    function rr(k,v,sub,cls){return '<div class="rr'+(cls?' '+cls:'')+'"><span class="k">'+k+'</span><span class="v">'+v+(sub?'<small>'+sub+'</small>':'')+'</span></div>'}
+    out.innerHTML=rr('背幅',f2(c.spine*IN)+'mm',c.pg+'ページ × '+(c.per*IN).toFixed(4)+'mm','main')+
+      rr('判型（KDPのインチ値）',(+c.t.w.toFixed(2))+' × '+(+c.t.h.toFixed(2))+'インチ')+
+      rr('表紙全体',f2(c.fw*IN)+'mm × '+f2(c.fh*IN)+'mm',c.fw.toFixed(4)+' × '+c.fh.toFixed(4)+'インチ')+
+      rr('300dpiのピクセル',Math.round(c.fw*300)+' × '+Math.round(c.fh*300))+
+      rr('背表紙の文字',st,'','plain')+
+      (warns.length?'<p class="rrw">注意：'+warns.join(' ')+'</p>':'');
     var b=BLEED*IN, W=c.t.w*IN, S=c.spine*IN, x=0, rows=[];
     var parts=el('bind').value==='L'?[['裁ち落とし（0.125インチ）',b],['裏表紙',W],['背',S],['表表紙',W],['裁ち落とし（0.125インチ）',b]]:[['裁ち落とし（0.125インチ）',b],['表表紙',W],['背',S],['裏表紙',W],['裁ち落とし（0.125インチ）',b]];
     parts.forEach(function(p){rows.push('<tr><th scope="row">'+p[0]+'</th><td>'+f2(x)+' 〜 '+f2(x+p[1])+'mm（幅 '+f2(p[1])+'mm）</td></tr>');x+=p[1];});

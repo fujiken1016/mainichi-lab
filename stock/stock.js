@@ -18,7 +18,7 @@
     skelStop();box.textContent='';
     d.products.forEach(function(p){
       var s=el('section','stk');
-      s.appendChild(el('h2',null,p.name));
+      s.appendChild(el('h3',null,p.name));
       s.appendChild(el('span','cat',p.cat+'・定価 '+yen(p.msrp)+'（税込）'));
       if(!p.stock.length){s.appendChild(el('p','none','現在、定価の在庫はありません'))}
       else{

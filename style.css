@@ -266,3 +266,26 @@ header.site{border-top:3px solid var(--accent)}
 /* ===== WP-7（J1259・2026-12-04）共有CSS保留の解禁分。末尾追記のみ＝戻し方はこのブロックを削除 =====
    J848：パンくず「ホーム」の標的幅 41→48px。（J1237 T3a の数値列は table-num.js が右揃えにする。J1160 の関連記事サムネは、縦に伸ばす案＝画像寸法ばらつきNG・題名2行クランプ案＝200%拡大/文字間隔で切れるNG のため見送り＝警告のみ） */
 .crumb a{min-width:48px}
+
+/* 2026-12-12 J1430（K96・大手並べ比較：ラッコツールズ個別ページ／freee・マネーフォワードの記事内計算／東洋経済・Yahoo!ニュース記事／マイベスト）
+   ①ツールの結果欄：本文の流し書き（<br>区切り）→ 「ラベル左・値右」の行（主役の値は24px太字）。手本＝マネーフォワード/ラッコツールズの結果カード（ラベル小・値大）
+   ②ヘッダーのタグライン：375pxで2行に割れていた（必要336px/使える335px）→字間を-0.02emに（14pxのまま。13px台にすると『文字が小さい』検査に掛かる）
+   ③（試して戻した：本文中の単独リンクに padding を足すと design_sweep の『小さい標的が隣接』が各記事で5〜11件増えた）
+   ④ファイル選択欄：ブラウザ標準の灰色ボタン→他の入力欄と同じ48px・角8の形 */
+.res .rr{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding:10px 0;border-top:1px solid var(--line);line-height:1.5}
+.res .rr:first-child{border-top:0;padding-top:0}
+.res .rr:last-child{padding-bottom:0}
+.res .rr .k{flex:none;color:var(--sub);font-size:.9375rem}
+.res .rr .v{margin-left:auto;text-align:right;font-weight:700;font-size:1.125rem;font-variant-numeric:tabular-nums}
+.res .rr .v small{display:block;font-weight:400;font-size:.875rem;color:var(--sub);line-height:1.5}
+.res .rr.main .v{font-size:1.5rem;line-height:1.3;color:var(--accent-dk)}
+.res .rr.plain{display:block}
+.res .rr.plain .k{display:block;margin-bottom:2px}
+.res .rr.plain .v{display:block;margin:0;font-weight:400;font-size:1rem;text-align:left}
+.res .rrw{margin:10px 0 0;padding:10px 12px;border-radius:8px;background:rgba(179,38,30,.08);font-size:.9375rem;line-height:1.7}
+@media(max-width:560px){.tagline{letter-spacing:-.02em}}
+.calc input[type=file]{min-height:48px;height:auto;padding:6px 8px;max-width:none;font-size:1rem;color:var(--sub)}
+.calc input[type=file]::file-selector-button{min-height:36px;margin-right:12px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;background:transparent;color:var(--accent-dk);font:inherit;font-weight:700;cursor:pointer}
+@media(prefers-color-scheme:dark){.calc input[type=file]::file-selector-button{color:var(--accent)}.res .rr.main .v{color:var(--accent)}}
+.prose p.lk>a{display:inline-block;min-height:48px;box-sizing:border-box;padding-block:9px}
+.srcs a{display:inline-block;min-height:48px;box-sizing:border-box;padding-block:9px}

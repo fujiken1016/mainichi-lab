@@ -14,7 +14,7 @@ const PRODUCTS = [
   ["eb05", "EB-05 Heroines vol.2", "ワンピカ エクストラブースター", 5760, "ワンピースカード EB-05 Heroines Edition BOX", ["Heroines"]],
   ["fb11", "FB-11 BRIGHTNESS OF HOPE", "ドラゴンボール フュージョンワールド", 5760, "フュージョンワールド BRIGHTNESS OF HOPE FB-11 BOX", ["BRIGHTNESS"]],
 ];
-const BAD = ["カードセット", "デッキセット", "FUTURISTIC", "プレミアム", "ハイクラス", "ミニ", "スターター", "ばら売り", "バラ売り", "パック販売", "シングル", "ケース", "スリーブ", "ローダー", "ホルダー", "収納", "中古", "開封済", "傷", "凹み", "難あり", "カートン", "抽選", "応募", "くじ", "オリパ", "福袋", "未開封パック", "1パック", "6パック", "12パック", "18パック", "プレ値", "転売", "並行", "海外"];
+const BAD = ["グミ", "キャンディー", "食玩", "ウエハース", "カードセット", "デッキセット", "FUTURISTIC", "プレミアム", "ハイクラス", "ミニ", "スターター", "ばら売り", "バラ売り", "パック販売", "シングル", "ケース", "スリーブ", "ローダー", "ホルダー", "収納", "中古", "開封済", "傷", "凹み", "難あり", "カートン", "抽選", "応募", "くじ", "オリパ", "福袋", "未開封パック", "1パック", "6パック", "12パック", "18パック", "プレ値", "転売", "並行", "海外"];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const json = (obj, status, cc) => new Response(JSON.stringify(obj), {
   status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": cc, "x-robots-tag": "noindex" },

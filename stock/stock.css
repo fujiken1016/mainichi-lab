@@ -11,8 +11,11 @@
 .stk .sub{display:block;font-size:.875rem;color:var(--sub)}
 .note.small,.prose .note.small{font-size:.875rem}
 .prose h1{font-size:2rem;line-height:1.4}
-.prose h2,.stk h2{font-size:1.5rem;line-height:1.4}
-.stk h2{margin:0 0 4px}
+.prose h2{font-size:1.375rem;line-height:1.4}
+/* J1430(K96) 商品カードの題名（h2）が24pxで、ページの節見出し(22px)より大きく階層が逆転していた→18px。手本 マイベスト商品行・価格.com は題14〜16px太字＋定価の行 */
+.stk h3{font-size:1.125rem;line-height:1.5;margin:0 0 4px;padding:0}
+.stk h2{font-size:1.125rem;line-height:1.5;margin:0 0 4px}
+.stk .cat{display:block}
 .nb{display:inline-block}
 @media(max-width:359px){.prose h1{font-size:1.75rem}}
 /* J822 */
