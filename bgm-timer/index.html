@@ -18,22 +18,27 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <style>
-.timer{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 16px;margin:18px 0;text-align:center}
+.timer{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 20px;margin:14px 0 18px;text-align:center;transition:border-color .2s ease,box-shadow .2s ease}
+.timer.run{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.flow{margin:0 0 18px}
 .modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .modes button{min-height:48px;font:inherit;font-size:.95rem;font-weight:700;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:12px;cursor:pointer}
 .modes button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-dk)}
 .modes button:disabled{opacity:1;cursor:not-allowed;color:var(--sub)}
 .modes button[aria-pressed="true"]:disabled{color:var(--accent-dk)}
 @media(prefers-color-scheme:dark){.modes button[aria-pressed="true"]{color:var(--accent)}.modes button[aria-pressed="true"]:disabled{color:var(--accent)}}
-#time{font-size:clamp(3.4rem,17vw,5.2rem);font-weight:700;line-height:1.15;margin:20px 0 4px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+#time{font-size:clamp(4.25rem,24vw,6.5rem);font-weight:700;line-height:1.1;margin:14px 0 2px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
 .round{color:var(--sub);font-size:.95rem}
 .bar{height:8px;background:var(--line);border-radius:999px;margin:14px auto 0;max-width:420px;overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:var(--accent)}
-.ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
-.ctl button{min-height:52px;font:inherit;font-size:1rem;font-weight:700;border-radius:14px;padding:0 22px;cursor:pointer}
-#go{background:var(--accent);color:#fff;border:0;min-width:140px;box-shadow:0 4px 0 var(--accent-dk)}
+.ctl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.ctl button{min-height:52px;font:inherit;font-size:1rem;font-weight:700;border-radius:14px;padding:0 12px;cursor:pointer}
+#go{grid-column:1/-1;min-height:60px;font-size:1.25rem;background:var(--accent);color:#fff;border:0;box-shadow:0 4px 0 var(--accent-dk)}
 #go:active{transform:translateY(3px);box-shadow:0 1px 0 var(--accent-dk)}
 @media(prefers-color-scheme:dark){#go{color:#10281c}}
+.timer.run #go{background:transparent;color:var(--accent-dk);border:2px solid var(--accent);box-shadow:none}
+@media(prefers-color-scheme:dark){.timer.run #go{color:var(--accent)}}
+@media (prefers-reduced-motion:reduce){.timer{transition:none}}
 .ctl .sub{background:transparent;color:var(--accent-dk);border:1px solid var(--accent)}
 @media(prefers-color-scheme:dark){.ctl .sub{color:var(--accent)}}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -105,7 +110,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
     <p class="crumb"><a href="/">ホーム</a><span>›</span>ポモドーロタイマー（環境音つき）</p>
     <h1>ポモドーロタイマー（環境音つき）</h1>
     <p class="meta">登録不要・無料・ブラウザだけで動きます。入力も設定も端末の外には送りません</p>
-    <p>25分集中して5分休む、を4回くり返して長めに休む。これが「ポモドーロ・テクニック」の基本の流れです。下のタイマーは、この流れをそのまま回せます。区切りが終わると合図が鳴りますが、<strong>次の区切りは自動では始まりません</strong>。切りのいいところまで作業してから、自分でボタンを押して進めます。</p>
 
     <section class="timer" aria-label="タイマー">
       <div class="modes" role="group" aria-label="区切りの種類">
@@ -124,6 +128,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <p id="note" role="status" aria-live="polite"></p>
       <p class="today" id="today">今日の集中：0回（0分）</p>
     </section>
+
+    <p class="flow">25分集中して5分休む、を4回くり返して長めに休む。これが「ポモドーロ・テクニック」の基本の流れです。上のタイマーは、この流れをそのまま回せます。区切りが終わると合図が鳴りますが、<strong>次の区切りは自動では始まりません</strong>。切りのいいところまで作業してから、自分でボタンを押して進めます。</p>
 
     <div class="panel">
       <h2>区切りの長さ</h2>
@@ -285,7 +291,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
     ['focus','short','long'].forEach(function(k){
       var b=el('m-'+k);b.setAttribute('aria-pressed',k===mode?'true':'false');b.disabled=running;
     });
-    el('go').textContent=running?'一時停止':(remain<total?'再開':'開始');
+    el('go').textContent=running?'一時停止':(remain<total?'再開':'開始');el('go').closest('.timer').classList.toggle('run',running);
     el('preset').disabled=running;['cf','cs','cl'].forEach(function(i){el(i).disabled=running});
   }
   function setMode(m){mode=m;total=remain=dur[m]*60000;render(remain);labels();applyMute()}

@@ -1,10 +1,10 @@
 /* J1247 納品見本ページ共通（2026-12-04）。本文16px以上・標的48px以上・表は横スクロール＋手がかり・色は style.css のトークン */
-.smp h1{font-size:1.5rem;line-height:1.5;margin:14px 0 8px;word-break:auto-phrase;text-wrap:balance}
+.smp h1{font-size:1.75rem;line-height:1.5;margin:14px 0 8px;word-break:auto-phrase;text-wrap:balance}
 .smp .crumb a{padding:15px 4px}
-.smp h2{font-size:1.25rem;line-height:1.5;margin:36px 0 10px}
+.smp h2{font-size:1.375rem;line-height:1.45;margin:40px 0 12px}
 .smp p,.smp li{font-size:1rem;line-height:1.85}
 .smp .meta{font-size:.9375rem;color:var(--sub);margin:0 0 14px}
-.smp .lead{font-size:1.0625rem;margin:14px 0}
+.smp .lead{font-size:1rem;margin:14px 0}
 .smp .small{font-size:.9375rem;color:var(--sub)}
 .smp .thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line);background:var(--accent-soft)}
 .smp .note{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px;margin:16px 0}
@@ -16,7 +16,7 @@
 .smp table{border-collapse:collapse;min-width:560px;width:100%;font-size:.9375rem;line-height:1.7}
 .smp th,.smp td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .smp thead th{background:var(--accent-soft);font-weight:700;white-space:nowrap}
-.smp tbody th{font-weight:700;min-width:8em}
+.smp tbody th{font-weight:700;min-width:12em}
 .smp tbody tr:last-child th,.smp tbody tr:last-child td{border-bottom:0}
 .smp .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:10px;background:var(--accent-dk);color:#fff;text-decoration:none;font-weight:700;font-size:1.0625rem;line-height:1.3}
 .smp .legal a.btn,.smp a.btn{color:#fff}
@@ -34,3 +34,20 @@
 .smp .back{display:inline-flex;align-items:center;min-height:48px;font-size:1rem}
 .smp .updated{font-size:1rem}
 @media(prefers-reduced-motion:reduce){.smp *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* J1400(K96): 見本ページの先頭に「メニュー・料金・相談ボタン」を1画面で（手本＝ココナラのサービス詳細：料金と相談ボタンが先頭）。汎用画像は外した */
+.smp .spec{margin:14px 0 0;padding:4px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.smp .spec>div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:0 12px;padding:10px 0;border-top:1px solid var(--line)}
+.smp .spec>div:first-child{border-top:0}
+.smp .spec dt{font-size:.9375rem;color:var(--sub);line-height:1.7}
+.smp .spec dd{margin:0;font-size:1rem;line-height:1.7}
+.smp .spec dd.price{font-weight:700;font-size:1.0625rem}
+.smp .spec-cta{margin:14px 0 6px}
+.smp .spec-cta .btn{display:flex;width:100%}
+.smp p+p{margin-top:1.15em}
+.smp .lead{margin-top:20px}
+@media(min-width:560px){.smp .spec-cta .btn{display:inline-flex;width:auto}}
+.smp .spec dd .sub{display:block;font-size:.9375rem;font-weight:400;color:var(--sub)}
+body .smp.legal h1{font-size:1.75rem;line-height:1.45}
+.smp td,.smp th{text-wrap:balance}
+.smp td{min-width:10.5em}
