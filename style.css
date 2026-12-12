@@ -283,7 +283,6 @@ header.site{border-top:3px solid var(--accent)}
 .res .rr.plain .k{display:block;margin-bottom:2px}
 .res .rr.plain .v{display:block;margin:0;font-weight:400;font-size:1rem;text-align:left}
 .res .rrw{margin:10px 0 0;padding:10px 12px;border-radius:8px;background:rgba(179,38,30,.08);font-size:.9375rem;line-height:1.7}
-@media(max-width:560px){.tagline{letter-spacing:-.02em}}
 .calc input[type=file]{min-height:48px;height:auto;padding:6px 8px;max-width:none;font-size:1rem;color:var(--sub)}
 .calc input[type=file]::file-selector-button{min-height:36px;margin-right:12px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;background:transparent;color:var(--accent-dk);font:inherit;font-weight:700;cursor:pointer}
 @media(prefers-color-scheme:dark){.calc input[type=file]::file-selector-button{color:var(--accent)}.res .rr.main .v{color:var(--accent)}}
