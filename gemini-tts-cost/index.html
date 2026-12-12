@@ -35,7 +35,7 @@
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)mainichi-lab\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
 
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Gemini TTSの費用計算機｜字数から音声の長さと料金を出す | 毎日ラボ","url":"https://mainichi-lab.com/gemini-tts-cost/","inLanguage":"ja","datePublished":"2026-11-25","dateModified":"2026-11-30"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Gemini TTSの費用計算機｜字数から音声の長さと料金を出す | 毎日ラボ","url":"https://mainichi-lab.com/gemini-tts-cost/","inLanguage":"ja","datePublished":"2026-11-25","dateModified":"2026-12-13"}</script>
 </head>
 <body>
 <header class="site">
@@ -61,8 +61,8 @@
       <input id="ch" type="number" inputmode="numeric" min="0" step="1000" placeholder="例 56000">
       <small>文字数カウントで出た数字をそのまま入れてください。</small>
       <label for="sp">読み上げの速さ（1分あたりの字数）</label>
-      <input id="sp" type="number" inputmode="numeric" min="100" max="900" step="10" value="470">
-      <small>自分で測った日本語の朗読は1分あたり約470字でした（間を入れた場合）。速く読ませるほど音声は短くなり、料金も下がります。</small>
+      <input id="sp" type="number" inputmode="numeric" min="100" max="900" step="10" value="240">
+      <small>自分で測った日本語の朗読は1分あたり約237字でした（Gemini 3.8 Flash TTS・声 Kore・台本497字・間を足さない場合。無音を足して約160字/分まで落とした音声もあります）。速く読ませるほど音声は短くなり、料金も下がります。</small>
       <label for="model">モデル</label>
       <select id="model" style="min-height:48px;font-size:18px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;max-width:100%">
         <option value="flash">Gemini 3.8 Flash TTS</option>
@@ -80,19 +80,20 @@
     </tbody></table>
     <p>為替は1ドル150円で換算した目安です。実際の請求額は為替・トークン数の端数で変わります。</p>
     <h2>使い方と計算例</h2>
-    <p>読み上げたい文章の字数（文字数カウントの結果）を入れ、読み上げの速さとモデルを選ぶと、音声の長さと、2026年中と2027年1月以降の料金が並んで出ます。速さは100〜900字/分の範囲で計算し、範囲外の値はその端の値に丸め、空欄は470字/分（初期値）にして計算します。</p>
-    <p>たとえば、Flash TTS で1,000字を1分470字の速さで読ませると、音声は約2分8秒（3,191トークン）になり、料金は2026年中が約4円、2027年1月1日からが約9円です。1万字なら約21分17秒（31,915トークン）で、2026年中が約44円、2027年1月1日からが約88円です。これは、この計算機に同じ値を入れたときの表示と同じです。</p>
+    <p>読み上げたい文章の字数（文字数カウントの結果）を入れ、読み上げの速さとモデルを選ぶと、音声の長さと、2026年中と2027年1月以降の料金が並んで出ます。速さは100〜900字/分の範囲で計算し、範囲外の値はその端の値に丸め、空欄は240字/分（初期値）にして計算します。</p>
+    <p>たとえば、Flash TTS で1,000字を1分240字の速さで読ませると、音声は約4分10秒（6,250トークン）になり、料金は2026年中が約9円、2027年1月1日からが約17円です。1万字なら約41分40秒（62,500トークン）で、2026年中が約85円、2027年1月1日からが約170円です。これは、この計算機に同じ値を入れたときの表示と同じです。</p>
     <figure class="flow">
       <ol>
-        <li><strong>文字数から音声の長さを出す</strong>1,000字 ÷ 1分470字 × 60秒 ＝ 約128秒（約2分8秒）</li>
-        <li><strong>音声の長さから出力トークンを出す</strong>約128秒 × 25トークン ＝ <span style="white-space:nowrap">約3,191トークン</span></li>
-        <li><strong>単価をかけて料金にする</strong>出力と入力（約1,000トークン）の料金を足して、2026年中は約4円、2027年1月1日からは約9円</li>
+        <li><strong>文字数から音声の長さを出す</strong>1,000字 ÷ 1分240字 × 60秒 ＝ 250秒（約4分10秒）</li>
+        <li><strong>音声の長さから出力トークンを出す</strong>250秒 × 25トークン ＝ <span style="white-space:nowrap">6,250トークン</span></li>
+        <li><strong>単価をかけて料金にする</strong>出力と入力（約1,000トークン）の料金を足して、2026年中は約9円、2027年1月1日からは約17円</li>
       </ol>
-      <figcaption>図1：Flash TTS で1,000字を1分470字の速さで読ませたときの計算の流れ（1ドル150円の目安）。</figcaption>
+      <figcaption>図1：Flash TTS で1,000字を1分240字の速さで読ませたときの計算の流れ（1ドル150円の目安）。</figcaption>
     </figure>
     <h2>結果の読み方と、含まれないもの</h2>
     <p>出るのは、文章を音声にするときの料金の目安だけです。無料枠で収まる範囲の分、Gemini の他の機能の料金、請求アカウント側の税や手数料、通信や保存の費用は含みません。入力側は、日本語1字を約1トークンとして数えた目安で、実際のトークン数は文章によって前後します。</p>
-    <p>読み上げの速さは、実際に作られる音声の長さと料金に直接効きます。初期値の1分約470字は、自分で測った日本語の朗読（間を入れた場合）の値です。この計算機は速さを1つの数字で置いているので、実際に作られる音声の長さとは差が出ることがあります。</p>
+    <p>読み上げの速さは、実際に作られる音声の長さと料金に直接効きます。初期値の1分240字は、自分で測った約237字/分（間を足さない場合）を丸めた値です。この計算機は速さを1つの数字で置いているので、実際に作られる音声の長さとは差が出ることがあります。</p>
+    <p>2026年12月13日に、初期値を1分470字から240字に直しました。以前の470字は、台本の字数をバイト数で数え間違えた値を元にしていたためで、数え直した実測は約237字/分（間を足すと約160字/分）です。</p>
     <h2>料金が変わったとき・結果の誤りに気づいたとき</h2>
     <p>単価は、2026年11月25日に Google の料金ページを読んで入れた値です。単価が公式ページで変わったときや、この計算機の結果が公式の料金表から出した値と合わないときは、<a href="/contact">お問い合わせ</a>から、どの条件（字数・速さ・モデル）で、どの数字が違うかを添えてご連絡ください。確認して誤りが確かめられた場合は、計算式と本文を直し、ページ下の「最終更新」の日付も更新します。</p>
     <h2>関連するツール</h2>
@@ -142,7 +143,7 @@
   var yen=function(d){return '約'+Math.round(d*150).toLocaleString('ja-JP')+'円'};
   var usd=function(d){return '$'+d.toFixed(2)};
   function run(){
-    var ch=Math.max(0,+el('ch').value||0), sp=Math.min(900,Math.max(100,+el('sp').value||470)), m=P[el('model').value];
+    var ch=Math.max(0,+el('ch').value||0), sp=Math.min(900,Math.max(100,+el('sp').value||240)), m=P[el('model').value];
     var out=el('res');
     if(!ch){out.textContent='字数を入れると結果が出ます。';return;}
     var sec=ch/sp*60, tok=sec*25;
@@ -155,7 +156,7 @@
   /* J822: 速さが範囲外・空欄のとき、黙って既定値に直していたのを知らせる */
   el('sp').addEventListener('change',function(){
     var v=+this.value;
-    if(this.value===''||isNaN(v)){this.value=470;run();fx.shake(this);fx.toast('速さが空だったので470字/分にしました',{err:true});}
+    if(this.value===''||isNaN(v)){this.value=240;run();fx.shake(this);fx.toast('速さが空だったので240字/分にしました',{err:true});}
     else if(v<100||v>900){var f=v<100?100:900;this.value=f;run();fx.shake(this);fx.toast('速さは100〜900字/分の範囲です（'+f+'字/分にしました）',{err:true});}
   });
   el('ch').addEventListener('change',function(){
@@ -164,7 +165,7 @@
   });
 })();
 </script>
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-25">2026年11月25日</time>　最終更新：<time datetime="2026-11-30">2026年11月30日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-25">2026年11月25日</time>　最終更新：<time datetime="2026-12-13">2026年12月13日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
