@@ -61,6 +61,19 @@
 .fx-skel{display:block;height:1em;margin:.7em 0;border-radius:8px;background:linear-gradient(90deg,rgba(127,127,127,.18) 25%,rgba(127,127,127,.34) 37%,rgba(127,127,127,.18) 63%);background-size:400% 100%;animation:fx-shimmer 1.4s ease infinite}
 @keyframes fx-shimmer{0%{background-position:100% 50%}100%{background-position:0 50%}}
 @media (prefers-reduced-motion:reduce){.fx-skel{animation:none!important}}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+@media(min-width:560px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:559px){.stats>.stat:last-child:nth-child(odd){grid-column:1/-1}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.stat b{display:block;font-size:1.5rem;line-height:1.3;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.stat b.s{font-size:1.125rem}
+.stat span{display:block;font-size:.9375rem;line-height:1.6;color:var(--sub);margin-top:2px;word-break:auto-phrase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tb1501{width:100%;border-collapse:collapse}
+.tb1501 th,.tb1501 td{padding:10px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.7;font-size:.9375rem;word-break:auto-phrase}
+.tb1501 thead th{background:var(--accent-soft);color:var(--ink);font-weight:700;white-space:nowrap}
+.tb1501 tbody th{font-weight:700;color:var(--ink)}
+.tb1501 td.n{font-variant-numeric:tabular-nums}
 </style>
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)mainichi-lab\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"年末調整で出す書類はどれ？2026年の改正対応チェック","url":"https://mainichi-lab.com/nencho-shorui/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"datePublished":"2026-11-12","dateModified":"2026-11-29"}</script>
@@ -143,6 +156,22 @@
     <div id="result" tabindex="-1" aria-live="polite"></div>
 
     <h2>このツールの前提</h2>
+    <div class="stats">
+      <div class="stat"><b>62万円</b><span>扶養に入れられる所得の上限（改正前は58万円）</span></div>
+      <div class="stat"><b>74万円</b><span>給与所得控除の最低額（改正前は65万円）</span></div>
+      <div class="stat"><b class="s">123万円超〜136万円以下</b><span>給与だけの家族で、今年から新しく扶養に入れられる目安</span></div>
+    </div>
+    <div style="overflow-x:auto;margin:18px 0"><table class="tb1501">
+      <caption class="sr">年末調整で出す書類と、出す人</caption>
+      <thead><tr><th scope="col">書類</th><th scope="col">出す人</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">令和8年分 扶養控除等（異動）申告書</th><td>年初から家族の状況が変わった人、改正で新しく扶養に入れられる家族がいる人（変わっていなければ出し直し不要）</td></tr>
+        <tr><th scope="row">令和9年分 扶養控除等（異動）申告書</th><td>来年もこの勤め先で働く人</td></tr>
+        <tr><th scope="row">基礎控除申告書 兼 配偶者控除等申告書 兼 特定親族特別控除申告書 兼 所得金額調整控除申告書</th><td>基本的に全員</td></tr>
+        <tr><th scope="row">保険料控除申告書</th><td>保険料などを自分で払っている人</td></tr>
+        <tr><th scope="row">住宅借入金等特別控除申告書</th><td>住宅ローン控除の2年目以降の人（1年目は自分で確定申告）</td></tr>
+      </tbody>
+    </table></div>
     <ul>
       <li>11月中に書類を集める会社もありますが、改正を反映した書類を12月1日より前に出すことは認められています。</li>
       <li>国税庁の「令和8年度税制改正（基礎控除の引上げ等関係）Q&amp;A」（令和8年5月）と、年末調整の各種申告書の案内をもとにした一般論です。</li>

@@ -50,6 +50,13 @@
 .prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
 .prose .tscroll.fit::before{display:none}
 .prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+@media(min-width:560px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:559px){.stats>.stat:last-child:nth-child(odd){grid-column:1/-1}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.stat b{display:block;font-size:1.5rem;line-height:1.3;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.stat b.s{font-size:1.25rem}
+.stat span{display:block;font-size:.9375rem;line-height:1.6;color:var(--sub);margin-top:2px;word-break:auto-phrase}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
@@ -119,6 +126,11 @@
     <p>どれも「順位が上がるとクリック率が上がる」という全体の平均や心得が中心で、小さなサイト1つの全ページを並べて「同じ順位でも差が出る」ことを数字で示したものは、見つけた範囲ではありませんでした。この記事の型は、Riojaの「順位とクリックは別の指標」という切り口と、ランクエストの順位帯の表を借りて、そこに自分の34ページの生の数字を足したものです。</p>
 
     <h2 id="hakari">3. どうやって測ったか</h2>
+    <div class="stats">
+      <div class="stat"><b>34ページ</b><span>対象（/translate/ 配下）</span></div>
+      <div class="stat"><b>681</b><span>クリック（サイト全体は836）</span></div>
+      <div class="stat"><b>19,279</b><span>表示回数（サイト全体は23,100）</span></div>
+    </div>
     <ul>
       <li>対象：hogen.mainichi-lab.com の <code>/translate/</code> 配下34ページ（各地の方言に変換するページ）</li>
       <li>期間：2026年9月1日〜9月28日の28日間。検索タイプはウェブ</li>

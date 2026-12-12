@@ -61,6 +61,12 @@
 .fx-skel{display:block;height:1em;margin:.7em 0;border-radius:8px;background:linear-gradient(90deg,rgba(127,127,127,.18) 25%,rgba(127,127,127,.34) 37%,rgba(127,127,127,.18) 63%);background-size:400% 100%;animation:fx-shimmer 1.4s ease infinite}
 @keyframes fx-shimmer{0%{background-position:100% 50%}100%{background-position:0 50%}}
 @media (prefers-reduced-motion:reduce){.fx-skel{animation:none!important}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tb1501{width:100%;border-collapse:collapse}
+.tb1501 th,.tb1501 td{padding:10px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.7;font-size:.9375rem;word-break:auto-phrase}
+.tb1501 thead th{background:var(--accent-soft);color:var(--ink);font-weight:700;white-space:nowrap}
+.tb1501 tbody th{font-weight:700;color:var(--ink)}
+.tb1501 td.n{font-variant-numeric:tabular-nums}
 </style>
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)mainichi-lab\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"副業20万円以下でも申告は要る？確定申告と住民税の判定","url":"https://mainichi-lab.com/fukugyo-20man/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about","sameAs":["https://note.com/fujiken818","https://qiita.com/fujiken818","https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"datePublished":"2026-11-09","dateModified":"2026-11-30"}</script>
@@ -152,6 +158,15 @@
     </ol>
       <figcaption>図1：確定申告が要るかの判定の順番。上から順に当てはめ、最初に当てはまった行で結果が決まります。</figcaption>
     </figure>
+    <div style="overflow-x:auto;margin:18px 0"><table class="tb1501">
+      <caption class="sr">所得税の確定申告をするかどうかと、住民税の申告</caption>
+      <thead><tr><th scope="col">所得税の確定申告</th><th scope="col">住民税の申告</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">する（義務の場合と、5問目で控除のために申告する場合）</th><td>別に申告する必要なし</td></tr>
+        <tr><th scope="row">しない・給与以外の所得がある</th><td>必要</td></tr>
+        <tr><th scope="row">しない・給与以外の所得がない</th><td>追加の申告なし</td></tr>
+      </tbody>
+    </table></div>
     <p>住民税の申告は別に出します。所得税の確定申告をする（義務の場合と、5問目で控除のために申告する場合）なら「別に申告する必要なし」、しない場合は、給与以外の所得があれば「必要」、ないと答えた人は「追加の申告なし」です。勤め先が2か所以上の人は、給与以外の所得の有無をこの質問では分けないため、「副業の所得があるなら必要」と条件つきで表示します。</p>
     <h2>結果が違うと思ったとき</h2>
     <p>国税庁や市区町村の案内と結果が食い違うときは、<a href="/contact">お問い合わせ</a>から、どの質問にどう答えたか（選んだ選択肢）と、違うと考える根拠のページを添えてご連絡ください。確認して誤りが確かめられた場合は、判定とこのページの説明を直し、下の「最終更新」の日付も更新します。この判定は一般論で、個別の事情（事業所得の区分、年の途中の退職、海外の所得など）は扱いません。</p>
