@@ -50,6 +50,12 @@
   /* J1430(K96) 題名は3行まで（旧2行）：サムネを 124x70→148x83 にして、3行の題名＋日付とサムネの高さをそろえる（全文はHTMLに残る）。全文表示も試したが題名が6〜7行になりサムネの下に約90pxの空きができた（K95）。手本 note・東洋経済は題名2〜3行で省略、マイベスト一覧は80x60サムネ */
   .post-list .t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;font-size:.9375rem;line-height:1.5}
 }
+/* J1463(K86・WCAG 1.4.4)：文字を200%に拡大すると画面は約187px幅になる→横並び（サムネ148px＋題名）は成り立たず、題名が3行で切れていた。300px以下はサムネを上に置いて題名を全文出す */
+@media(max-width:300px){
+  .post-list li a:has(.pimg){padding:16px 0;min-height:0}
+  .post-list .pimg{position:static;width:100%;height:auto;aspect-ratio:16/9;margin:0 0 12px}
+  .post-list .t{display:block;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible}
+}
 
 /* J1150(K96) 入口面：統計帯・線画アイコンのタイル・外側アコーディオン・新着カード2列（このページ内だけ。共有CSS不変）。手本＝マイベスト カテゴリ入口(2列・4:3・題14/700)・@cosme トップ(タイル 88x70・1px枠・影) の構造と寸法のみ */
 .rd-stats{display:flex;margin:20px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow-sm)}

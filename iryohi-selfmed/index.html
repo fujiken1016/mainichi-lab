@@ -58,16 +58,16 @@
     <p>この2つは<strong>どちらか一方しか選べません</strong>（国税庁 No.1129）。1年の医療費と、対象の市販薬の購入額を入れると、それぞれの控除額を並べます。</p>
     <div class="calc">
       <label for="med">1年間に払った医療費（円・保険で戻る分は引いた額）</label>
-      <input id="med" type="number" inputmode="numeric" min="0" step="1000" placeholder="例 150000">
+      <div class="fld" data-u="円"><input id="med" type="number" inputmode="numeric" min="0" step="1000" placeholder="例 150000"></div>
       <small>診察・薬代・通院の交通費など。出産育児一時金や高額療養費などで補てんされた分は引きます（No.1120）。</small>
       <label for="otc">うち、対象の市販薬（スイッチOTC）の購入額（円）</label>
-      <input id="otc" type="number" inputmode="numeric" min="0" step="1000" placeholder="例 30000">
+      <div class="fld" data-u="円"><input id="otc" type="number" inputmode="numeric" min="0" step="1000" placeholder="例 30000"></div>
       <small>パッケージの識別マークがある薬が対象です。この額は上の医療費にも含めて入れてください。</small>
       <label for="inc">合計所得金額（円・給与なら給与所得控除後の額）</label>
-      <input id="inc" type="number" inputmode="numeric" min="0" step="10000" placeholder="例 4000000">
+      <div class="fld" data-u="円"><input id="inc" type="number" inputmode="numeric" min="0" step="10000" placeholder="例 4000000"></div>
       <small>200万円未満だと医療費控除の引く額が「10万円」でなく「所得の5%」になります。</small>
     </div>
-    <div class="res" id="res" aria-live="polite">金額を入れると結果が出ます。</div>
+    <div class="res empty" id="res" aria-live="polite"><span>金額を入れると、2つの控除額が並んで出ます。例：医療費15万円・市販薬3万円・所得400万円。</span><button type="button" class="ex" id="ex">例の数字で試す</button></div>
     <h2>計算のしくみ</h2>
     <table class="cal kv"><tbody>
       <tr><th scope="row">医療費控除</th><td>（払った医療費 − 保険等の補てん）− 10万円（所得200万円未満は所得の5%）。上限200万円。</td></tr>
@@ -77,9 +77,9 @@
     </tbody></table>
     <p>ここで出るのは<strong>所得から引ける額</strong>です。戻るお金は、この額に自分の税率（所得税5〜45%＋住民税10%）をかけた目安になります。ふるさと納税のワンストップ特例を使っている人は、確定申告をすると特例が効かなくなる点にも注意してください。</p>
     <h2>関連するツール</h2>
-    <p><a href="/iryohi-shuukei/">領収書を医療費集計フォームに貼れる形にまとめる</a></p>
-    <p><a href="/zeikin-calendar/">税カレンダー（12月〜3月）を.icsで入れる</a></p>
-    <p><a href="/nencho-shorui/">年末調整で出す書類はどれ？</a></p>
+    <p class="lk"><a href="/iryohi-shuukei/">領収書を医療費集計フォームに貼れる形にまとめる</a></p>
+    <p class="lk"><a href="/zeikin-calendar/">税カレンダー（12月〜3月）を.icsで入れる</a></p>
+    <p class="lk"><a href="/nencho-shorui/">年末調整で出す書類はどれ？</a></p>
     <p>読みもの：<a href="/read/iryohi-koujo-shihanyaku-selfmedication-hikaku">市販薬は医療費控除とセルフメディケーション税制のどちらで申告？金額別の表</a>⁠／<a href="/read/iryohi-koujo-modoru-kingaku-hayami">医療費控除でいくら戻る？早見表</a></p>
     <h2 id="src">出典</h2>
     <ul class="srcs" style="list-style:none;padding-left:0">
@@ -125,22 +125,26 @@
 (function(){
   var f=function(n){return n.toLocaleString('ja-JP')+'円'};
   var el=function(i){return document.getElementById(i)};
+  function rr(k,v,sub,c){return '<div class="rr'+(c?' '+c:'')+'"><span class="k">'+k+'</span><span class="v">'+v+(sub?'<small>'+sub+'</small>':'')+'</span></div>'}
+  /* J1463(K96/K83)：空は点線の箱＋『例で試す』、結果は『ラベル＋値』の行（Wise は初期値入りで空状態を作らない・手本はマネーフォワード） */
+  function empty(){var out=el('res');out.className='res empty';out.innerHTML='<span>金額を入れると、2つの控除額が並んで出ます。例：医療費15万円・市販薬3万円・所得400万円。</span><button type="button" class="ex" id="ex">例の数字で試す</button>';el('ex').onclick=function(){el('med').value='150000';el('otc').value='30000';el('inc').value='4000000';run();el('med').focus()}}
   function run(){
     var med=Math.max(0,+el('med').value||0), otc=Math.max(0,+el('otc').value||0), inc=Math.max(0,+el('inc').value||0);
     var out=el('res');
-    if(!med&&!otc){out.textContent='金額を入れると結果が出ます。';return;}
+    if(!med&&!otc){empty();return;}
     if(otc>med){med=otc;}
     var th=inc>0&&inc<2000000?inc*0.05:100000;
     var a=Math.min(2000000,Math.max(0,med-th));
     var b=Math.min(88000,Math.max(0,otc-12000));
     var win=a>b?'医療費控除':(b>a?'セルフメディケーション税制':'同じ');
-    var h='医療費控除：<strong>'+f(Math.floor(a))+'</strong>（引く額 '+f(Math.floor(th))+'）<br>セルフメディケーション：<strong>'+f(b)+'</strong>（引く額 1万2千円）<br>';
-    if(a===0&&b===0){h+='どちらも控除額は0円です。';}
-    else if(win==='同じ'){h+='控除額は同じです。取組要件が要らない医療費控除のほうが手間は少ない目安です。';}
-    else{h+='大きいのは<strong>'+win+'</strong>です。';if(win==='セルフメディケーション税制')h+='健康診断や予防接種などの取組をその年にしていることが前提です。';}
-    h+='<br>所得税10%の人なら、戻る額の目安は上の額の約2割（所得税10%＋住民税10%）です。';
-    out.innerHTML=h;
+    var h=rr('医療費控除',f(Math.floor(a)),'引く額 '+f(Math.floor(th)))+rr('セルフメディケーション',f(b),'引く額 1万2千円');
+    if(a===0&&b===0){h+=rr('どちらが大きいか','差なし','どちらも控除額は0円です。','main');}
+    else if(win==='同じ'){h+=rr('どちらが大きいか','同じ','取組要件が要らない医療費控除のほうが手間は少ない目安です。','main');}
+    else{h+=rr('大きいのは',win,win==='セルフメディケーション税制'?'健康診断や予防接種などの取組をその年にしていることが前提です。':'','main');}
+    h+='<p class="rrn">所得税10%の人なら、戻る額の目安は上の額の約2割（所得税10%＋住民税10%）です。</p>';
+    out.className='res';out.innerHTML=h;
   }
+  el('ex').onclick=function(){el('med').value='150000';el('otc').value='30000';el('inc').value='4000000';run();el('med').focus()};
   ['med','otc','inc'].forEach(function(i){el(i).addEventListener('input',run)});
   /* J822: 黙って直していた入力（マイナス・市販薬が医療費より多い）を、欄を離れた時に揺らして知らせる */
   ['med','otc','inc'].forEach(function(i){el(i).addEventListener('change',function(){

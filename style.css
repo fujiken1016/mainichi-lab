@@ -275,7 +275,7 @@ header.site{border-top:3px solid var(--accent)}
 .res .rr{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding:10px 0;border-top:1px solid var(--line);line-height:1.5}
 .res .rr:first-child{border-top:0;padding-top:0}
 .res .rr:last-child{padding-bottom:0}
-.res .rr .k{flex:none;color:var(--sub);font-size:.9375rem}
+.res .rr .k{flex:0 1 auto;min-width:0;overflow-wrap:anywhere;color:var(--sub);font-size:.9375rem}
 .res .rr .v{margin-left:auto;text-align:right;font-weight:700;font-size:1.125rem;font-variant-numeric:tabular-nums}
 .res .rr .v small{display:block;font-weight:400;font-size:.875rem;color:var(--sub);line-height:1.5}
 .res .rr.main .v{font-size:1.5rem;line-height:1.3;color:var(--accent-dk)}
@@ -289,3 +289,37 @@ header.site{border-top:3px solid var(--accent)}
 @media(prefers-color-scheme:dark){.calc input[type=file]::file-selector-button{color:var(--accent)}.res .rr.main .v{color:var(--accent)}}
 .prose p.lk>a{display:inline-block;min-height:48px;box-sizing:border-box;padding-block:9px}
 .srcs a{display:inline-block;min-height:48px;box-sizing:border-box;padding-block:9px}
+
+/* 2026-12-12 J1463（K96・K95・K83・大手並べ比較：Wise 通貨計算機／Yahoo!ニュース記事末／NHKニュース記事末）
+   ①計算ツールの状態：空（点線の箱＋『例で試す』）・結果（ラベル＋値の行）・入力エラー（赤の縁＋aria-invalid）。Wise は初期値入りで空状態を作らず、入力欄 72px・22px・単位は欄の右端
+   ②記事末：関連記事の見出しを本文より小さくしない／出典を注記の大きさに／公開日が2か所（本文末と最下部）→1か所／戻るリンクを48pxの行に
+   ③本文の図（横640の SVG）：縮めると文字が6〜7pxになる→縮めず横に流す（手がかり付き） */
+.calc .fld{position:relative;max-width:320px}
+.calc .fld::after{content:attr(data-u);position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--sub);font-size:1rem;pointer-events:none}
+html .calc .fld input{padding-right:3.4em}
+html .calc input[type=number]{min-height:56px;font-size:1.25rem;font-variant-numeric:tabular-nums}
+.calc input[aria-invalid="true"]{border-color:#b3261e;background:rgba(179,38,30,.05)}
+.res.empty{display:flex;flex-direction:column;align-items:flex-start;gap:12px;border-style:dashed;background:transparent;color:var(--sub);line-height:1.7}
+.res.bad{border-color:#b3261e;background:rgba(179,38,30,.06);color:var(--ink)}
+button.ex{min-height:48px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;background:transparent;color:var(--accent-dk);font:inherit;font-weight:700;cursor:pointer}
+button.ex:active{transform:translateY(1px)}
+.btn[aria-disabled="true"]{opacity:.55}
+@media(prefers-color-scheme:dark){button.ex{color:var(--accent)}}
+.fscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.fscroll::before{content:"図は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
+.fscroll>svg{min-width:640px}
+@media(min-width:700px){.fscroll::before{display:none}.fscroll>svg{min-width:0}}
+.prose p.updated{display:none}
+.back{display:flex;align-items:center;margin-top:8px;font-size:1rem}
+.related-posts h2{font-size:1.25rem;margin:24px 0 4px}
+.prose nav.related-posts li a.rl{min-height:70px;padding:12px 0 12px 116px}
+.prose nav.related-posts .rt{top:12px;width:104px;height:58px}
+.prose nav.related-posts .t{font-size:.9375rem;line-height:1.55;color:var(--ink)}
+.prose h2#shuten{font-size:1.125rem;margin-top:36px}
+.prose h2#shuten+ul,.prose h2#shuten+ul li{font-size:.875rem;line-height:1.7;color:var(--sub);overflow-wrap:anywhere}
+.prose h2#shuten+ul{padding-left:1.2em}
+.prose h2#shuten+ul li{margin-top:4px}
+.res .rrn{margin:8px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:.875rem;line-height:1.7;color:var(--sub)}
+main:has(a.back){padding-bottom:16px}
+/* J1463：見出しセルがリンクだけのとき（th>a。td は文中リンクと区別できず inline-block にすると行が間延びするので対象外）当たり43px→48px。縦の余白を足し、折り返せる長さは anywhere で逃がす（200%拡大で横にはみ出さない） */
+.prose th>a:only-child{display:inline-block;min-height:48px;box-sizing:border-box;padding-block:11px;overflow-wrap:anywhere}

@@ -61,11 +61,11 @@
       <textarea id="in" placeholder="田中太郎,山田内科,診療,3300,0&#10;田中太郎,山田内科,診療,2200,0&#10;田中太郎,さくら薬局,医薬品,1480,0&#10;田中花子,中央病院,診療,52000,30000"></textarea>
       <small>並び順は <strong>医療を受けた人, 病院・薬局の名称, 区分, 支払った金額, 補填される金額</strong>。区分は「診療」「医薬品」「介護」「その他」のどれか（複数なら「診療+医薬品」）。補填が無ければ0か空でかまいません。</small>
       <button class="btn" id="go" type="button">まとめる</button>
-      <button class="btn ghost" id="cp" type="button">結果をコピー</button>
+      <button class="btn ghost" id="cp" type="button" aria-disabled="true">結果をコピー</button>
     </div>
-    <div class="res" id="msg" aria-live="polite">一覧を貼って「まとめる」を押してください。</div>
+    <div class="res empty" id="msg" aria-live="polite"><span>一覧を貼って「まとめる」を押すと、枚数・行数・合計がここに出ます。</span><button type="button" class="ex" id="ex">サンプル4枚で試す</button></div>
     <label for="out" style="display:block;font-weight:700;margin:14px 0 4px">結果（フォームの B9 に貼る）</label>
-    <textarea id="out" readonly></textarea>
+    <textarea id="out" readonly placeholder="「まとめる」を押すと、フォームの B9 に貼る行（タブ区切り）がここに出ます。"></textarea>
     <h2>フォームへの貼り方</h2>
     <table class="cal"><tbody>
       <tr><th scope="row">貼る場所</th><td>フォームの <strong>B9</strong> のセルに貼ります。列は B 医療を受けた人／C 病院・薬局などの名称／D〜G 医療費の区分（診療・治療、医薬品購入、介護保険サービス、その他の医療費）／H 支払った医療費の金額／I 左のうち補填される金額、の順です。</td></tr>
@@ -76,8 +76,8 @@
     <p>貼ったあとは、フォームの合計と、手元の領収書の合計が合うかを必ず確かめてください。</p>
     <p>共働きなら、どちらが控除を受けるかで軽くなる額が変わります。どちらが得かは、税率と足切りで計算した<a href="/read/iryohi-koujo-fuufu-dochira-ga-tokuka">共働き夫婦の医療費控除の比較表</a>で確かめられます。</p>
     <h2>関連するツール</h2>
-    <p><a href="/iryohi-selfmed/">医療費控除とセルフメディケーション税制、どちらが得か</a></p>
-    <p><a href="/zeikin-calendar/">税カレンダー（12月〜3月）を.icsで入れる</a></p>
+    <p class="lk"><a href="/iryohi-selfmed/">医療費控除とセルフメディケーション税制、どちらが得か</a></p>
+    <p class="lk"><a href="/zeikin-calendar/">税カレンダー（12月〜3月）を.icsで入れる</a></p>
     <p>読みもの：<a href="/read/iryohi-koujo-taishou-taishougai-ichiran">医療費控除で対象になるもの・ならないものの一覧</a>⁠／<a href="/read/iryohi-koujo-tsuuin-kotsuhi-hantei">通院の交通費の判定表</a></p>
     <h2 id="src">出典</h2>
     <ul class="srcs" style="list-style:none;padding-left:0">
@@ -141,8 +141,11 @@
       return [m.a,m.b,g(m.c.d),g(m.c.m),g(m.c.k),g(m.c.o),m.h,m.t||''].join('\t');});
     if(rows.length>995)warn.push('行が995を超えています（フォームは9〜1003行目）');
     el('out').value=rows.join('\n');
+    el('msg').className='res'+(warn.length?' bad':'');el('cp').setAttribute('aria-disabled',rows.length?'false':'true');
     el('msg').innerHTML='領収書 <strong>'+lines.length+'</strong> 枚 → フォームの <strong>'+rows.length+'</strong> 行。支払った合計 <strong>'+total.toLocaleString('ja-JP')+'円</strong>、補填 '+hoten.toLocaleString('ja-JP')+'円。'+(warn.length?'<br>⚠️ '+warn.join('<br>⚠️ '):'');
   }
+  /* J1463: 空の状態の『サンプルで試す』（入力欄の例と同じ4枚） */
+  el('ex').addEventListener('click',function(){el('in').value=el('in').getAttribute('placeholder');run();el('go').focus()});
   /* J822: 空欄・結果・コピーの通知 */
   el('go').addEventListener('click',function(){
     if(!el('in').value.trim()){fx.shake(el('in'));fx.toast('領収書の一覧が空です。1行に1枚、カンマかタブ区切りで貼ってください',{err:true,long:true});}

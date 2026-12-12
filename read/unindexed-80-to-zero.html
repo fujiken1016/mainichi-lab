@@ -88,7 +88,7 @@
     <h2 id="list">2. 80件を全部書き出した内訳</h2>
     <p>Search Consoleの「ページのインデックス登録」で、「検出 - インデックス未登録」の一覧を100行表示にして全件を書き出しました。対象はドメイン全体（サブドメインを含む）です。80件とも「前回のクロール」は空欄でした。</p>
 
-    <table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+    <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表1：「検出 - インデックス未登録」80件の内訳（Search Console・2026年9月3日取得）</caption>
 <thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ページの種類</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">件数</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">メモ</th></tr></thead>
 <tbody>
@@ -100,7 +100,7 @@
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">資格の練習サイト</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">6</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">9/3実測</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">ポータル</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">お問い合わせ・紹介ページ（9/3実測）</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">合計</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">80</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">全件「前回のクロール」が空欄</td></tr>
-</tbody></table>
+</tbody></table></div>
     <p>80件のうち59件は、方言サイトの「地域別の変換ページ」と「地域別のクイズページ」でした。同じ作りのページが35地域ずつあり、その大半がまとめて見に来てもらえていなかったことになります。</p>
     <p>念のため、ほかの原因も先に潰しました。サイトマップの105件は、すべて本番で正常に表示されることを確認しています。robots.txtは、この80件を塞いでいませんでした。サーバーエラーによる除外も0件でした（いずれも9月3日に確認）。</p>
 
@@ -125,11 +125,11 @@
     <p>内部リンクを足した結果、インデックス済みページから受けるリンクは次のように増えました。</p>
 
     <figure class="pic">
-      <svg viewBox="0 0 640 250" width="100%" role="img" aria-labelledby="chart-title chart-desc" style="max-width:640px;display:block;margin:0 auto">
+      <div class="fscroll"><svg viewBox="0 0 640 250" width="100%" role="img" aria-labelledby="chart-title chart-desc" style="max-width:640px;display:block;margin:0 auto">
         <title id="chart-title">インデックス済みページから受けている内部リンクの平均本数（改修の前後）</title>
         <desc id="chart-desc">本番ページを取得して数えた実測の横棒グラフ。変換ページ30件は平均0.5本から3.5本に、クイズページ29件は平均1.9本から4.8本に増えた。2026年9月3日の改修前後。</desc>
         <style>
-          .lb{font-size:14px;fill:#2b2b3a}.sm{font-size:12px;fill:#53536b}.vd{font-size:13px;fill:#2b2b3a;font-weight:700}
+          .lb{font-size:14px;fill:#2b2b3a}.sm{font-size:14px;fill:#53536b}.vd{font-size:14px;fill:#2b2b3a;font-weight:700}
           @media (prefers-color-scheme: dark){.lb{fill:#ececf2}.sm{fill:#b8b8c8}.vd{fill:#ececf2}}
         </style>
         <text class="lb" x="0" y="22">変換ページ30件</text>
@@ -143,12 +143,12 @@
         <text class="sm" x="0" y="178">改修後</text>
         <rect x="150" y="164" width="360" height="20" fill="#2f6f4f"/><text class="vd" x="518" y="179">4.8本</text>
         <text class="sm" x="0" y="230">インデックス済みページから受けている内部リンクの平均。2026年9月3日の改修前後の実測</text>
-      </svg>
+      </svg></div>
       <figcaption>図1：内部リンクの本数（自作の図。数字は本番ページを取得して数えた実測値）</figcaption>
     </figure>
 
     <p>登録リクエストは、送る前に1件ずつURL検査をかけました。9月4日に処理した76件のうち、<strong>7件は前日から1日のうちに登録済みに変わっていた</strong>ので、送らずに飛ばしています。</p>
-    <table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+    <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表2：2026年9月4日の登録リクエストの記録</caption>
 <thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">件数</th></tr></thead>
 <tbody>
@@ -156,7 +156,7 @@
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">登録リクエストを送った</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">69（すべて「優先クロールキューに追加しました」を確認）</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">すでに登録済みで飛ばした</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">7（資格の練習サイト6・クイズ1）</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">一時的な送信エラー</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">4（4件とも再試行1回で成功）</td></tr>
-</tbody></table>
+</tbody></table></div>
     <p>69件送っても、上限に達したという表示は出ませんでした。途中で4件、「送信中に問題が発生しました」というエラーが出ました。これを上限と思い込んで止めていたら、残りは翌日以降に回していたはずです。4件とも、もう1回押すだけで通りました。上限の件数は時期やサイトで変わる可能性があるので、この数字は「このサイトで、この日はこうだった」という記録として読んでください。</p>
 
     <figure class="pic">
@@ -166,14 +166,14 @@
 
     <h2 id="result">5. 6日後の結果：80件が0件に</h2>
     <p>9月9日にSearch Consoleを開くと、数字は次のようになっていました（レポートの最終更新日は9月4日）。</p>
-    <table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+    <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表3：手当ての前と後（Search Console・ドメイン全体）</caption>
 <thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">指標</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">9月3日</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">9月9日</th></tr></thead>
 <tbody>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">検出 - インデックス未登録</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">80</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0（9/9実測）</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">インデックス登録済みのページ数</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">91</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">189（9/9実測）</td></tr>
 <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">「修正を検証」</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">開始</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">合格（9月5日付）</td></tr>
-</tbody></table>
+</tbody></table></div>
     <p>登録済みのページは91から189へ、98ページ増えました。未登録として残ったのは28件で、内訳はリダイレクト11件、noindex 9件、404が3件、正しいcanonicalがある代替ページ2件、robots.txtでのブロック1件、クロール済み・未登録2件でした（9月9日実測）。どれも意図して外しているか、別の理由のものです。</p>
     <p>404の3件は、9月16日に中身を調べました。2件は、本文の文字列をGoogleがURLと読み違えたもので、該当するリンクはサイトのどこにもありませんでした。残り1件は、配信サービスのメールアドレス保護の仕組みが使う、もともと404を返すアドレスでした。どれも直す必要はありませんでした。</p>
 
