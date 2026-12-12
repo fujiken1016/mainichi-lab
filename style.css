@@ -326,22 +326,7 @@ main:has(a.back){padding-bottom:16px}
 /* ---------- J1507（K96/K95/K86）固定ページ・共通部品 ----------
    手本＝freee プライバシー（h1 28/h2 18/h3 16・th 薄灰＋罫線）・note 404（h1 20/600・本文14px）・Linear/Tailwind ダーク（面は白の透過・色は3〜4段）。
    ①全リンク・ボタンにキーボードのフォーカスリング（これまで目次の summary と CTA だけ）②固定ページの h1 を26pxに（h2 22px との差を 2px→4px。h2 は検査器の下限1.35倍＝21.6pxがあるので下げない）
-   ③運営者情報の短い項目を『ラベル＋値』の表に・運営サービスを『名前／ドメイン／説明』の行に */
+   （運営者情報の表・サービス行・フッター2列・404の記事3本は、K103 構造ゲート：成功例3件を確認できず元に戻した） */
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .gnav a:focus-visible,footer.site a:focus-visible,.logo a:focus-visible{outline-offset:-3px;border-radius:6px}
 @media(max-width:560px){body .legal h1{font-size:1.625rem;margin-bottom:14px}}
-.legal dl.facts{margin:18px 0 0;border-top:1px solid var(--line)}
-.legal dl.facts>div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:0 14px;padding:14px 0;border-bottom:1px solid var(--line)}
-.legal dl.facts dt{font-size:.875rem;font-weight:700;color:var(--sub);line-height:1.8}
-.legal dl.facts dd{font-size:1rem;line-height:1.8;word-break:auto-phrase}
-.legal ul.svc-rows{list-style:none;padding:0;margin:14px 0 0;border-top:1px solid var(--line)}
-.legal ul.svc-rows li{display:grid;gap:2px;padding:4px 0 14px;border-bottom:1px solid var(--line)}
-.legal ul.svc-rows .nm{font-weight:700;font-size:1.0625rem;line-height:1.6;display:inline-flex;align-items:center;min-height:48px;width:fit-content}
-.legal ul.svc-rows .dom{font-size:.875rem;color:var(--sub);line-height:1.6;overflow-wrap:anywhere}
-.legal ul.svc-rows .ds{font-size:.9375rem;line-height:1.75;word-break:auto-phrase}
-/* J1507 フッター：スマホは2列グリッドに揃える（折り返しが4+3で不揃いだった。手本＝マネーフォワードのフッター＝1列・行42px以上／東洋経済＝グループ化）。奇数の最後は全幅。タップ標的48pxは維持 */
-@media(max-width:559px){
-  footer.site nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;max-width:340px;margin:0 auto 10px;text-align:left}
-  footer.site nav a{justify-content:flex-start;padding:0 4px;border-bottom:1px solid var(--line)}
-  footer.site nav a:last-child:nth-child(odd){grid-column:1/-1}
-}

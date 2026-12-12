@@ -22,17 +22,9 @@
   .nf-tiles{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:center}
   .nf-tiles a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:92px;padding:12px 8px;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow-sm);color:var(--ink);text-decoration:none;font-size:.875rem;font-weight:700;line-height:1.4}
   .nf-tiles a svg{color:var(--accent);flex:none}
-  /* J1507(K96/K95) 404：h1を24px(PC28px)へ・「人気の読みもの」3本を足す（手本＝東洋経済404の『記事から探す』・note404 h1 20px/600）。このページ内だけ */
+  /* J1507(K96/K95) 404：h1を24px(PC30px)へ（手本＝note404 h1 20px/600・検査器 h1 下限1.45倍/1.8倍）。構造は変えない（K103）。このページ内だけ */
   .nf h1{font-size:1.5rem;line-height:1.4;margin:12px 0 10px;text-wrap:balance;word-break:auto-phrase}
   @media(min-width:561px){.nf h1{font-size:1.875rem}}
-  .nf-or2{margin-top:32px}
-  .nf-posts{list-style:none;margin:10px 0 0;padding:0;text-align:left}
-  .nf-posts li{border-bottom:1px solid var(--line)}
-  .nf-posts li:first-child{border-top:1px solid var(--line)}
-  .nf-posts a{display:flex;align-items:center;gap:14px;min-height:72px;padding:9px 0;color:var(--ink);text-decoration:none;font-size:.9375rem;font-weight:700;line-height:1.55}
-  .nf-posts img{flex:none;width:96px;height:54px;border-radius:8px;object-fit:cover;background:var(--accent-soft);box-shadow:var(--shadow-sm)}
-  .nf-posts span{min-width:0;word-break:auto-phrase}
-  @media(prefers-color-scheme:dark){.nf-posts img{filter:brightness(.88)}}
 </style>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
@@ -57,8 +49,6 @@
   <a class="back" href="/">毎日ラボ トップへ</a>
   <p class="nf-or">または、こちらから探せます</p>
   <ul class="nf-tiles"><li><a href="/"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>ツール一覧</span></a></li><li><a href="/read/"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>読みもの</span></a></li><li><a href="/story"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>毎日ラボとは</span></a></li><li><a href="/contact"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>お問い合わせ</span></a></li></ul>
-  <p class="nf-or nf-or2">読みものの入口（数字まとめ）</p>
-  <ul class="nf-posts"><li><a href="/read/ideco-kakekin-setsuzei-gendogaku-ukedori-kazu-ichiran-guide"><img src="/read/img/ideco-kakekin-setsuzei-gendogaku-ukedori-kazu-ichiran-guide/thumb_own.webp" width="96" height="54" alt="" loading="lazy"><span>iDeCoの数字まとめ（日付つき）</span></a></li><li><a href="/read/fukugyo-kakutei-shinkoku-20man-juminzei-keihi-kazu-ichiran-guide"><img src="/read/img/fukugyo-kakutei-shinkoku-20man-juminzei-keihi-kazu-ichiran-guide/thumb_own.webp" width="96" height="54" alt="" loading="lazy"><span>副業の確定申告の数字まとめ（期限カレンダー）</span></a></li><li><a href="/read/furusato-nozei-jogengaku-tetsuzuki-kigen-kazu-ichiran-guide"><img src="/read/img/furusato-nozei-jogengaku-tetsuzuki-kigen-kazu-ichiran-guide/thumb_own.webp" width="96" height="54" alt="" loading="lazy"><span>ふるさと納税のまとめ（期限・上限・手続き）</span></a></li></ul>
 </div>
 <footer class="site">
   <div class="wrap">
