@@ -131,6 +131,9 @@ main{padding:8px 0 44px}
 /* J938 規約系ページ（.legal）の段落間隔を本文16pxの1em以上に。/read の .prose には触れない */
 .legal p{margin-top:16px}
 .prose .meta{color:var(--sub);font-size:.875rem;margin:0 0 8px}
+.prose .meta span{white-space:nowrap}
+/* J1712：ホームだけ出ていた tagline（約30px）はスマホでは畳む（手本 Cookpad・Yahoo!ニュース・マイベストの上部に説明文なし）。560px以上は従来どおり */
+@media(max-width:559px){.tagline{display:none}}
 .prose blockquote{border-left:3px solid var(--accent);background:var(--accent-soft);
   padding:12px 14px;border-radius:0 10px 10px 0;margin:18px 0}
 .prose blockquote p{margin-top:0;font-size:.89rem}
