@@ -35,6 +35,11 @@
 .work-menu{list-style:none;margin:16px 0;padding:0}
 .work-menu li{border-top:1px solid var(--w-line);padding:12px 0;margin:0}
 .work-menu li:first-child{border-top:0}
+/* J1766 並べ比較: 共有 .prose ul の左 padding(1.35em)が list-style:none のメニューにも効き、375pxで本文幅が301→279pxに痩せていた。入れ子の診断メニューは43px下がっていた。注内の <b> は block 17px で直前の文に密着していた→本文内の強調は inline */
+.work ul.work-menu{padding-left:0}
+.work .work-menu ul.work-menu{margin:12px 0 0}
+.work .work-menu .note b{display:inline;font-size:inherit;font-weight:700;color:#171722}
+.work .work-menu .note+.note{margin-top:10px}
 .work .work-menu b{display:block;font-size:1.0625rem;font-weight:600;color:#171722}
 .work .work-menu .price{display:block;font-size:1rem;font-weight:600;color:var(--w-accent);
   font-variant-numeric:tabular-nums;margin-top:4px}
