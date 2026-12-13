@@ -27,6 +27,19 @@
 </script>
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
 <style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
+<style id="j1622-cards">
+/* J1622: 幅480px超の表を375pxで横スクロールさせず、1行1カードにする（J1187と同じ型） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -126,10 +139,10 @@
 
     <h2 id="k4">4. 払い方を決める（買い切り・リース・月額）</h2>
     <p>最後が払い方です。費用の比較サイト（アイミツの防犯カメラ設置費用の記事）は、本体の導入方法を購入・リース・レンタルの3つに分けています。整理すると次のとおりです。</p>
-    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left"><caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表4：払い方の比較（比較サイトと国税庁の掲載内容を2026年11月13日時点で確認。金額は掲載値で、条件は未照合）</caption><thead><tr><th scope="col" style="min-width:120px;padding:8px;border-bottom:2px solid var(--line);vertical-align:top">払い方</th><th scope="col" style="padding:8px;border-bottom:2px solid var(--line);vertical-align:top">初めにかかるお金</th><th scope="col" style="padding:8px;border-bottom:2px solid var(--line);vertical-align:top">気をつけること</th></tr></thead><tbody>
-    <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">買い切り</th><td style="padding:8px;border-bottom:1px solid var(--line);vertical-align:top">大きい（比較サイトの相場で屋内1台10万〜20万円、屋外15万〜30万円）</td><td style="padding:8px;border-bottom:1px solid var(--line);vertical-align:top">故障時の修理・出張費は別（同サイトの例で修理1回3万円〜、出張1万〜2万円）</td></tr>
-    <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">リース</th><td style="padding:8px;border-bottom:1px solid var(--line);vertical-align:top">小さい</td><td style="padding:8px;border-bottom:1px solid var(--line);vertical-align:top">5〜7年の契約が要ると同サイトに記載。途中でやめにくい</td></tr>
-    <tr><th scope="row" style="padding:8px 8px 8px 0;vertical-align:top;font-weight:700">月額サービス（レンタル）</th><td style="padding:8px;vertical-align:top">小さい〜なし</td><td style="padding:8px;vertical-align:top">最低利用期間と解約金の有無を確認する</td></tr>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left"><caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表4：払い方の比較（比較サイトと国税庁の掲載内容を2026年11月13日時点で確認。金額は掲載値で、条件は未照合）</caption><thead><tr><th scope="col" style="min-width:120px;padding:8px;border-bottom:2px solid var(--line);vertical-align:top">払い方</th><th scope="col" style="padding:8px;border-bottom:2px solid var(--line);vertical-align:top">初めにかかるお金</th><th scope="col" style="padding:8px;border-bottom:2px solid var(--line);vertical-align:top">気をつけること</th></tr></thead><tbody>
+    <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">買い切り</th><td data-label="初めにかかるお金" style="padding:8px;border-bottom:1px solid var(--line);vertical-align:top">大きい（比較サイトの相場で屋内1台10万〜20万円、屋外15万〜30万円）</td><td data-label="気をつけること" style="padding:8px;border-bottom:1px solid var(--line);vertical-align:top">故障時の修理・出張費は別（同サイトの例で修理1回3万円〜、出張1万〜2万円）</td></tr>
+    <tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">リース</th><td data-label="初めにかかるお金" style="padding:8px;border-bottom:1px solid var(--line);vertical-align:top">小さい</td><td data-label="気をつけること" style="padding:8px;border-bottom:1px solid var(--line);vertical-align:top">5〜7年の契約が要ると同サイトに記載。途中でやめにくい</td></tr>
+    <tr><th scope="row" style="padding:8px 8px 8px 0;vertical-align:top;font-weight:700">月額サービス（レンタル）</th><td data-label="初めにかかるお金" style="padding:8px;vertical-align:top">小さい〜なし</td><td data-label="気をつけること" style="padding:8px;vertical-align:top">最低利用期間と解約金の有無を確認する</td></tr>
     </tbody></table></div>
     <p>表の金額は、一括見積もりサイトに載っていた相場の掲載値です。台数・画素数・工事の条件がそろっているかは照合できていないので、<strong>自分の見積もりと比べる目安としてだけ使ってください。</strong></p>
     <h2 id="tokurei">買い切るなら、少額資産の特例も見ておく（法人と個人事業主）</h2>

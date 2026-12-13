@@ -33,6 +33,19 @@
 .prose .tscroll.fit::before{display:none}
 .prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
 </style>
+<style id="j1622-cards">
+/* J1622: 幅480px超の表を375pxで横スクロールさせず、1行1カードにする（J1187と同じ型） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -83,7 +96,7 @@
 
     <h2 id="ketsuron">1. 先に結論：3通りと、向いている場面</h2>
     <p><strong>傾斜のつけ方は、金額の決め方で3通りに分かれます。</strong>どれが正しいわけではなく、会計の読みやすさと「誰の負担を軽くしたいか」で選ぶものだと、計算してみて分かりました。</p>
-    <div style="overflow-x:auto;margin:18px 0"><div class="tscroll rs" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left">
+    <div style="overflow-x:auto;margin:18px 0"><div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left">
       <caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：3方式の考え方と向いている場面（※筆者の整理）</caption>
       <thead><tr>
         <th scope="col" style="min-width:76px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">方式</th>
@@ -93,18 +106,18 @@
       <tbody>
         <tr>
           <th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">① 倍率</th>
-          <td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「ふつうの人を1.0」として役割ごとに倍率を決め、会計を倍率の合計で割る</td>
-          <td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">二次会など、会計が事前に読めない会</td>
+          <td data-label="決め方" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「ふつうの人を1.0」として役割ごとに倍率を決め、会計を倍率の合計で割る</td>
+          <td data-label="向いている場面" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">二次会など、会計が事前に読めない会</td>
         </tr>
         <tr>
           <th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">② 固定額</th>
-          <td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">一般の人を基準にして、部長は＋3,000円のように上乗せ・割引の額を決める</td>
-          <td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">予算が決まっていて、差を金額で説明したい会</td>
+          <td data-label="決め方" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">一般の人を基準にして、部長は＋3,000円のように上乗せ・割引の額を決める</td>
+          <td data-label="向いている場面" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">予算が決まっていて、差を金額で説明したい会</td>
         </tr>
         <tr>
           <th scope="row" style="padding:8px 8px 8px 0;vertical-align:top;font-weight:700">③ 新人固定</th>
-          <td style="padding:8px 8px 8px 0;vertical-align:top">新人（学生・途中参加など）だけ一律の金額にして、残りを均等に割る</td>
-          <td style="padding:8px 0 8px 8px;vertical-align:top">上下の差は付けず、若手だけ軽くしたい会</td>
+          <td data-label="決め方" style="padding:8px 8px 8px 0;vertical-align:top">新人（学生・途中参加など）だけ一律の金額にして、残りを均等に割る</td>
+          <td data-label="向いている場面" style="padding:8px 0 8px 8px;vertical-align:top">上下の差は付けず、若手だけ軽くしたい会</td>
         </tr>
       </tbody>
     </table></div></div>
