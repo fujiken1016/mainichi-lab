@@ -139,6 +139,15 @@
 - [iDeCoの一時金と年金の税金：退職所得控除の表と、退職金と受け取る順番（10年と19年）の比較](https://mainichi-lab.com/read/ideco-ukedori-ichijikin-nenkin-zeikin-taishokukin-tsusan-hyo)
 - [iDeCoの年末調整と確定申告：控除証明書の届く時期・書き方・間に合わなかったときの手順（2026年12月）](https://mainichi-lab.com/read/ideco-nenmatsu-chosei-kakutei-shinkoku-kojo-shomei-tetsuzuki-calendar)
 
+## 生命保険料控除（令和8年分の上限・計算式・節税額・対象の保険・23歳未満の特例・年末調整を国税庁・自治体の一次資料で整理）
+
+- [生命保険料控除の数字まとめ：令和8年分の上限・計算式・節税額と、年末調整の手続き（早見表）](https://mainichi-lab.com/read/seimei-hoken-ryo-koujo-gendogaku-keisan-nenmatsu-chosei-kazu-ichiran-guide)
+- [生命保険料控除はいくら？新契約・旧契約・併用の控除額を支払保険料別に並べた計算表（令和8年分）](https://mainichi-lab.com/read/seimei-hoken-ryo-koujo-shin-kyu-keisanshiki-hoken-ryo-betsu-hayami-hyo)
+- [生命保険料控除でいくら税金が減る？給与年収別・保険料別の所得税と住民税の表（令和8年分）](https://mainichi-lab.com/read/seimei-hoken-ryo-koujo-setsuzei-ikura-nenshu-betsu-hoken-ryo-betsu-hyo)
+- [生命保険料控除・地震保険料控除の対象になる保険・ならない保険の判定表（医療保険・個人年金・火災保険）](https://mainichi-lab.com/read/seimei-hoken-ryo-koujo-taisho-taishogai-jishin-hoken-koujo-hantei-hyo)
+- [生命保険料控除の23歳未満の特例：令和8・9年分は一般枠が最高6万円に。共働き・子の年齢と所得の判定表](https://mainichi-lab.com/read/seimei-hoken-ryo-koujo-23sai-miman-tokurei-r8-r9-tomobataraki-hantei-hyo)
+- [生命保険料控除の年末調整と確定申告：控除証明書の使い方と、出し忘れたときの手順（令和8年分）](https://mainichi-lab.com/read/seimei-hoken-ryo-koujo-nenmatsu-chosei-kakutei-shinkoku-wasureta-tetsuzuki-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
