@@ -57,6 +57,15 @@
 .stat b{display:block;font-size:1.5rem;line-height:1.3;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .stat b.s{font-size:1.25rem}
 .stat span{display:block;font-size:.9375rem;line-height:1.6;color:var(--sub);margin-top:2px;word-break:auto-phrase}
+/* J1615(K96): 数値表は列を詰めて375pxに収める（マイベスト・Wizard of Oddsは表を全幅に収めラベルは折り返す／J1187の fit と同じ考え） */
+@media(max-width:639px){
+.prose .tscroll.fit2::before{display:none}
+.prose .tscroll.fit2 table{min-width:0!important}
+.prose .tscroll.fit2 th,.prose .tscroll.fit2 td{white-space:normal!important;padding:8px 3px 8px 0!important;font-size:.875rem;line-height:1.5;min-width:0!important}
+.prose .tscroll.fit2 th[scope=row]{min-width:0!important}
+.prose .tscroll.fit2 thead th:not(:first-child){text-align:right;vertical-align:bottom}
+.prose .tscroll.fit2.rn th[scope=row]{white-space:nowrap!important}
+}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
@@ -146,7 +155,7 @@
       <img src="/read/img/hogen-ctr-by-position/bucket_own.webp" width="1280" height="720" alt="平均順位の帯ごとのクリック率の棒グラフ。6.5位未満が7.10%、6.5〜8位が3.92%、8〜9位が1.84%、9位以上が2.03%" loading="lazy">
       <figcaption>図2：平均順位の帯ごとのクリック率（34ページの合計・2026年9月1日〜28日）（※筆者の実測）</figcaption>
     </figure>
-    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table>
+    <div class="tscroll fit2" style="overflow-x:auto;margin:18px 0"><table>
       <thead><tr><th scope="col">平均順位の帯</th><th scope="col">ページ数</th><th scope="col">クリック</th><th scope="col">表示回数</th><th scope="col">クリック率</th></tr></thead>
       <tbody>
       <tr><th scope="row">6.5位より上</th><td>7</td><td>224</td><td>3,155</td><td>7.1%</td></tr>
@@ -159,7 +168,7 @@
 
     <h2 id="onaji">5. 同じ順位でも差が出たページ</h2>
     <p>2026年9月の28日で、表示が多いページと、特に目立つページを並べます。</p>
-    <div class="tscroll rs" style="overflow-x:auto;margin:18px 0"><table>
+    <div class="tscroll fit2 rs" style="overflow-x:auto;margin:18px 0"><table>
       <thead><tr><th scope="col">ページ</th><th scope="col">クリック</th><th scope="col">表示回数</th><th scope="col">クリック率</th><th scope="col">平均順位</th></tr></thead>
       <tbody><tr><th scope="row">岡山弁</th><td>109</td><td>969</td><td>11.2%</td><td>5.2</td></tr><tr><th scope="row">伊予弁</th><td>54</td><td>601</td><td>9.0%</td><td>6.2</td></tr><tr><th scope="row">土佐弁</th><td>48</td><td>1,834</td><td>2.6%</td><td>6.8</td></tr><tr><th scope="row">鹿児島弁（薩摩）</th><td>38</td><td>2,055</td><td>1.8%</td><td>8.2</td></tr><tr><th scope="row">博多弁</th><td>19</td><td>1,567</td><td>1.2%</td><td>8.7</td></tr><tr><th scope="row">京都弁</th><td>6</td><td>657</td><td>0.9%</td><td>8.7</td></tr><tr><th scope="row">沖縄弁</th><td>15</td><td>1,086</td><td>1.4%</td><td>9.7</td></tr></tbody>
     </table></div>

@@ -26,12 +26,25 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"ログイン不要にした理由","item":"https://mainichi-lab.com/read/no-login-design"}]}
 </script>
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+<style id="j1615-tables">
+/* J1187(K96): 3列以上の文章表は375pxで列が約100pxに潰れ6行に割れる＝1行を1枚のカードにする（手本：マイベストの比較は1商品1カード） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
 <header class="site">
   <div class="wrap">
-    <div class="logo"><a href="/">🧪 毎日ラボ</a></div>
+    <div class="logo"><a href="/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-right:8px"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 19l-5-10V3"/><path d="M7.5 15h9"/></svg>毎日ラボ</a></div>
     <nav class="gnav">
       <a href="/">ホーム</a>
       <a href="/story">毎日ラボとは</a>
@@ -115,7 +128,7 @@
       <li><strong>ブラウザの「サイトデータを削除」に注意する。</strong> キャッシュ削除とまとめて実行すると消えます</li>
       <li><strong>機種変更の前に、宅建GYMなら引き継ぎコードを作って保管する。</strong> 設定の「進捗のバックアップ / 引き継ぎ」から作れます。ほかのツールは記録が引き継がれない前提で、大事な数字はスクリーンショットを撮っておく、くらいが現実的です</li>
     </ul>
-    <div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left" class="w3"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：機種変更のとき、記録を持ち出せるか（2026年11月23日・公開しているページのコードで確認した範囲）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">確認すること</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">宅建GYM</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ほかのツール</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">持ち出す手段</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">設定の「進捗のバックアップ / 引き継ぎ」でコードを作る</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">確認できた範囲では置いていない</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">新しい端末での復元</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「貼り付けて復元」（その端末の記録を上書き）</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">ー</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">機種変更の前にやること</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">コードを作ってコピーし、保管する</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">大事な数字はスクリーンショットで残す</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">端末をなくした後</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">コードが無ければ戻せない</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">戻せない</td></tr></tbody></table></div>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left" class="t-cards w3"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：機種変更のとき、記録を持ち出せるか（2026年11月23日・公開しているページのコードで確認した範囲）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">確認すること</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">宅建GYM</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ほかのツール</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">持ち出す手段</th><td data-label="宅建GYM" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">設定の「進捗のバックアップ / 引き継ぎ」でコードを作る</td><td data-label="ほかのツール" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">確認できた範囲では置いていない</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">新しい端末での復元</th><td data-label="宅建GYM" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「貼り付けて復元」（その端末の記録を上書き）</td><td data-label="ほかのツール" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">ー</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">機種変更の前にやること</th><td data-label="宅建GYM" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">コードを作ってコピーし、保管する</td><td data-label="ほかのツール" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">大事な数字はスクリーンショットで残す</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">端末をなくした後</th><td data-label="宅建GYM" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">コードが無ければ戻せない</td><td data-label="ほかのツール" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">戻せない</td></tr></tbody></table></div>
 
     <h2 id="h6">この判断は変わるかもしれない</h2>
     <p>最後に。これは「今の規模での最適解」であって、永久に正しいとは思っていません。宅建GYMのように何か月も積み上げるタイプのツールでは、データが消える問題は年々重くなります。宅建GYMの引き継ぎコードは、アカウントを作らずにデータだけ持ち運べる形の第一歩ですが、自分で作らないと守れず、ファイルとして書き出す仕組みでもありません。ほかのツールにも、同じようにデータを持ち運べる機能を広げたいと思っています。</p>
