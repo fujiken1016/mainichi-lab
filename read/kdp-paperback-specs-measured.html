@@ -32,6 +32,19 @@
 .prose .tscroll.fit::before{display:none}
 .prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
 </style>
+<style id="j1622-cards">
+/* J1627（J1622と同型）: 幅480px超の表を375pxで横スクロールさせず、1行1カードにする（J1187と同じ型） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -70,13 +83,13 @@
 
     <h2 id="tehon">1. 先に読んだ3本と、足りなかったもの</h2>
     <p>書く前に、「KDP ペーパーバック 背幅 余白」で検索して出てきた解説を3本、本文まで開きました（2026年11月4日）。</p>
-<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+<div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left"
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表1：先に読んだ3本の中身（2026年11月4日に確認）</caption>
 <thead><tr><th scope="col" style="min-width:120px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">記事</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">冒頭の答え</th><th scope="col" style="min-width:120px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">表・図</th><th scope="col" style="min-width:120px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">自分で測った数字</th></tr></thead>
 <tbody>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href='https://univers.studio/ja/kdp-calculator/' rel='nofollow noopener'>Univers Studio「KDP 電卓」</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">計算ツールのボタンが答えの代わり。式は背幅が白紙「ページ数×0.002252インチ」</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">価格比較表あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし（式とツールの出力）</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href='https://www.vappingo.com/word-blog/kdp-cover-size-calculator/' rel='nofollow noopener'>Vappingo「KDP Cover Size Calculator」</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">裁ち落とし0.125インチ、背文字は79ページ以上、300 DPIを先頭で提示</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし（チェックリストのみ）</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし（公式の引用）。背幅の式は載っていない</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href='https://creativeparamita.com/?p=18114' rel='nofollow noopener'>Creative Paramita「Paperback Spine Width」</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">式は第2節まで出てこない</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし（例題の計算のみ）</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href='https://univers.studio/ja/kdp-calculator/' rel='nofollow noopener'>Univers Studio「KDP 電卓」</a></th><td data-label="冒頭の答え" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">計算ツールのボタンが答えの代わり。式は背幅が白紙「ページ数×0.002252インチ」</td><td data-label="表・図" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">価格比較表あり</td><td data-label="自分で測った数字" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし（式とツールの出力）</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href='https://www.vappingo.com/word-blog/kdp-cover-size-calculator/' rel='nofollow noopener'>Vappingo「KDP Cover Size Calculator」</a></th><td data-label="冒頭の答え" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">裁ち落とし0.125インチ、背文字は79ページ以上、300 DPIを先頭で提示</td><td data-label="表・図" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし（チェックリストのみ）</td><td data-label="自分で測った数字" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし（公式の引用）。背幅の式は載っていない</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href='https://creativeparamita.com/?p=18114' rel='nofollow noopener'>Creative Paramita「Paperback Spine Width」</a></th><td data-label="冒頭の答え" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">式は第2節まで出てこない</td><td data-label="表・図" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td data-label="自分で測った数字" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし（例題の計算のみ）</td></tr>
 </tbody></table></div>
     <p>3本とも、公式の数字を整理して、計算式や計算ツールで答えを出す作りでした。足りなかったのは、実際に入稿して通った一冊の数字です。そこで、この記事では式だけでなく、自分の本の寸法と、出力したPDFの実測値を並べました。逆に、3本から取り入れた点もあります。先頭で数字を出す構成、背幅を式と例で示す書き方、そして「最終確認は公式のテンプレートで」という但し書きです。</p>
 
@@ -170,16 +183,16 @@
 
     <h2 id="check">7. 数字で落とした検査と、3回外したこと</h2>
     <p>出す前に、数字で落とせる検査を自作しました。目視だけでは見逃すからです。</p>
-<div class="tscroll rs" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+<div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left"
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表6：本文PDF（62ページ）の検査結果（2026年9月17日）</caption>
 <thead><tr><th scope="col" style="min-width:76px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">検査</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">結果</th></tr></thead>
 <tbody>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">判型</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">A5 148×210&nbsp;mm（PDFのサイズ420×594.96ptで一致）</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">本文の欠落</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">原稿33,785字に対してPDFから抽出できたのが33,825字。100.1%</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">表</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">原稿の表8個が、すべて表として組まれ、崩れた行は0件</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">章の改ページ</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">第2章の冒頭が12ページ目、第10章の冒頭が55ページ目で効いている</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">薄いページ</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">4件。扉（1ページ目）、奥付（62ページ目）、章の最終ページ2件で、すべて説明がつく</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">ノンブル</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3ページで番号が一致。扉は番号なし</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">判型</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">A5 148×210&nbsp;mm（PDFのサイズ420×594.96ptで一致）</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">本文の欠落</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">原稿33,785字に対してPDFから抽出できたのが33,825字。100.1%</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">表</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">原稿の表8個が、すべて表として組まれ、崩れた行は0件</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">章の改ページ</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">第2章の冒頭が12ページ目、第10章の冒頭が55ページ目で効いている</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">薄いページ</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">4件。扉（1ページ目）、奥付（62ページ目）、章の最終ページ2件で、すべて説明がつく</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">ノンブル</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3ページで番号が一致。扉は番号なし</td></tr>
 </tbody></table></div>
     <p>表紙には別の検査を作りました。表紙PDFが1ページか、寸法が期待どおりか、すべての文字が安全域に入っているか、背の上に文字が乗っていないか、本名・住所・電話が入っていないか、の5つを数えます。本文側の検査は、わざと壊した版（本文が欠けた版、ノンブルが入っていない版）を食わせて、ちゃんと落ちることまで確かめています。落ちない検査は、検査になっていないからです。</p>
     <p>いちばん手間取ったのは、ページ番号（ノンブル）です。Chromeの印刷だけではページ番号が入らず、組版ライブラリ（paged.js）を使うことにして、3回外しました。</p>
