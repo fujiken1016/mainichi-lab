@@ -51,3 +51,16 @@
 body .smp.legal h1{font-size:1.75rem;line-height:1.45}
 .smp td,.smp th{text-wrap:balance}
 .smp td{min-width:10.5em}
+
+/* J1624: 375pxでは表を1行1カードにして横スクロールをなくす（J1622・J1187と同じ型）。560px以上は従来の表 */
+@media(min-width:560px){.smp .hint{display:inline}}
+@media(max-width:559px){
+.smp .tbl-wrap.cards{overflow:visible;border:0;background:none}
+.smp table.t-cards,.smp table.t-cards tbody{display:block;min-width:0;width:100%}
+.smp table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.smp table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.smp table.t-cards th,.smp table.t-cards td{display:block;border:0!important;padding:8px 0 0;min-width:0!important}
+.smp table.t-cards tbody th{padding-top:0;font-size:1rem}
+.smp .hint{display:none}
+.smp table.t-cards td[data-label]::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}

@@ -51,16 +51,16 @@
 
 <h2>1. レポートの要約（先頭にくる部分）</h2>
 <p class="big"><b>3 今すぐ直す／5 改善余地あり／4 合格。</b>「トップ・一問一答・講座ページは合格、記事ページと賃管士ガイドが足を引っ張っている」状態でした（2026年9月6日・49ページ＋404画面）。</p>
-<div class="tbl-wrap" tabindex="0" role="region" aria-label="指摘の例（横にスクロールできます）"><table>
+<div class="tbl-wrap cards" tabindex="0" role="region" aria-label="指摘の例（横にスクロールできます）"><table class="t-cards">
 <thead><tr><th scope="col">深刻度</th><th scope="col">見つけたこと（実測）</th><th scope="col">直し方</th></tr></thead>
 <tbody>
-<tr><th scope="row">今すぐ直す</th><td>文字と背景の色の差が足りない箇所が4か所（最小2.39:1。基準は4.5:1以上）</td><td>色を1つ濃くする（4か所とも1か所の変更で済む）</td></tr>
-<tr><th scope="row">今すぐ直す</th><td>14px未満の文字の指定が9ページに67件。実際にスマホ幅で描画すると、あるページでは画面の文字176か所中66か所（38%）</td><td>共通スタイルを直して14px以上にそろえる</td></tr>
-<tr><th scope="row">今すぐ直す</th><td>指で押しづらいボタン・リンク（高さ48px未満）が、あるページで42個中29個（69%）</td><td>高さ48px以上、隣との間を8px以上にする</td></tr>
-<tr><th scope="row">改善余地あり</th><td>記事34本中21本に構成の指摘（計152件）。最多は「図・表・目次がない」46件</td><td>各記事に目次・図1枚・まとめの3点を足す</td></tr>
-<tr><th scope="row">改善余地あり</th><td>似すぎたページ1組（一問一答の2ページで本文の一致42.0%。注意ラインは40%）</td><td>共通の説明文を片方に寄せ、もう一方はリンクで参照する</td></tr>
+<tr><th scope="row">今すぐ直す</th><td data-label="見つけたこと（実測）">文字と背景の色の差が足りない箇所が4か所（最小2.39:1。基準は4.5:1以上）</td><td data-label="直し方">色を1つ濃くする（4か所とも1か所の変更で済む）</td></tr>
+<tr><th scope="row">今すぐ直す</th><td data-label="見つけたこと（実測）">14px未満の文字の指定が9ページに67件。実際にスマホ幅で描画すると、あるページでは画面の文字176か所中66か所（38%）</td><td data-label="直し方">共通スタイルを直して14px以上にそろえる</td></tr>
+<tr><th scope="row">今すぐ直す</th><td data-label="見つけたこと（実測）">指で押しづらいボタン・リンク（高さ48px未満）が、あるページで42個中29個（69%）</td><td data-label="直し方">高さ48px以上、隣との間を8px以上にする</td></tr>
+<tr><th scope="row">改善余地あり</th><td data-label="見つけたこと（実測）">記事34本中21本に構成の指摘（計152件）。最多は「図・表・目次がない」46件</td><td data-label="直し方">各記事に目次・図1枚・まとめの3点を足す</td></tr>
+<tr><th scope="row">改善余地あり</th><td data-label="見つけたこと（実測）">似すぎたページ1組（一問一答の2ページで本文の一致42.0%。注意ラインは40%）</td><td data-label="直し方">共通の説明文を片方に寄せ、もう一方はリンクで参照する</td></tr>
 </tbody></table></div>
-<p class="small">← 横にスクロールできます。数字は2026年9月6日の実測で、その後に直したものを含みます。</p>
+<p class="small"><span class="hint">← 横にスクロールできます。</span>数字は2026年9月6日の実測で、その後に直したものを含みます。</p>
 
 <h2>2. 検査の前提と、範囲外</h2>
 <ul>
@@ -71,14 +71,14 @@
 
 <h2>3. 同じ「書面で返す」型の3つの診断（内容の見本）</h2>
 <p>お客さまが書き出した資料か、公開されている情報だけで進めます。APIキー・管理画面のログイン情報はお預かりしません。</p>
-<div class="tbl-wrap" tabindex="0" role="region" aria-label="3つの診断（横にスクロールできます）"><table>
+<div class="tbl-wrap cards" tabindex="0" role="region" aria-label="3つの診断（横にスクロールできます）"><table class="t-cards">
 <thead><tr><th scope="col">診断</th><th scope="col">お渡しする物</th><th scope="col">見本として公開できるもの</th></tr></thead>
 <tbody>
-<tr><th scope="row">AIエージェントの運用ルール監査<br>¥22,000</th><td>12項目の判定、貼れる設定ファイル案、直す順番3つ</td><td>判定項目の元になった自社の失敗記録（<a href="/read/ai-ops-failure-ledger-215">215件の数え直し</a>）。お客さまの設定ファイルは、秘密情報を伏せてお送りいただく形で、見本としては公開できません</td></tr>
-<tr><th scope="row">回答品質の評価セットの作成と採点<br>¥55,000（30問）</th><td>機械で確かめられる条件と人が見る欄を分けた評価セット（CSV）、不合格の理由、直す順番1枚</td><td>架空のFAQで試した見本を、ご相談時にお送りします</td></tr>
-<tr><th scope="row">生成AI APIの月額費用の見積もり<br>¥38,500</th><td>用途ごとの月額（想定／暴走時の2通り）と、止める上限を1枚に</td><td>同じ考え方で作った自社の公開ツール「<a href="/gemini-tts-cost/">Gemini TTSの費用計算機</a>」（単価の確認日つき）</td></tr>
+<tr><th scope="row">AIエージェントの運用ルール監査<br>¥22,000</th><td data-label="お渡しする物">12項目の判定、貼れる設定ファイル案、直す順番3つ</td><td data-label="見本として公開できるもの">判定項目の元になった自社の失敗記録（<a href="/read/ai-ops-failure-ledger-215">215件の数え直し</a>）。お客さまの設定ファイルは、秘密情報を伏せてお送りいただく形で、見本としては公開できません</td></tr>
+<tr><th scope="row">回答品質の評価セットの作成と採点<br>¥55,000（30問）</th><td data-label="お渡しする物">機械で確かめられる条件と人が見る欄を分けた評価セット（CSV）、不合格の理由、直す順番1枚</td><td data-label="見本として公開できるもの">架空のFAQで試した見本を、ご相談時にお送りします</td></tr>
+<tr><th scope="row">生成AI APIの月額費用の見積もり<br>¥38,500</th><td data-label="お渡しする物">用途ごとの月額（想定／暴走時の2通り）と、止める上限を1枚に</td><td data-label="見本として公開できるもの">同じ考え方で作った自社の公開ツール「<a href="/gemini-tts-cost/">Gemini TTSの費用計算機</a>」（単価の確認日つき）</td></tr>
 </tbody></table></div>
-<p class="small">← 横にスクロールできます。</p>
+<p class="small"><span class="hint">← 横にスクロールできます。</span></p>
 
 <h2>4. この見本から言えないこと</h2>
 <ul>
