@@ -26,6 +26,20 @@
 </script>
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
 <style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
+<style id="j1625-cards">
+/* J1625: 375pxで幅が画面を超える表を1行1カードに（J1187と同じ型） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+@media(max-width:560px){.prose .tw.cards table.t-cards{min-width:0!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -119,16 +133,16 @@
     <h2 id="methods">3. 6通りを本番で試した結果</h2>
     <p>試したのは2026年8月30日、Cloudflare Pagesで配信している本番サイト2つ（資格試験の学習サイトと、ゲーム系サイトの1つ）です。ファイルはリポジトリに残したまま、URLで読めなくすることを目標にしました。</p>
 
-<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+<div class="tw cards tscroll" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表1：内部ファイルを404にする6通りの結果（2026年8月30日、本番で実測）</caption>
 <thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">方法</th><th scope="col" style="min-width:104px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">結果</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">見たこと</th></tr></thead>
 <tbody>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">① <code>_redirects</code> にパスを書く</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><code>/README.md /404.html 404</code> と書いても中身が返った</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">② <code>_redirects</code> に拡張子でまとめて書く</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><code>/*.md /404.html 404</code> でも同じ</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">③ ドット付きフォルダに移す</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><code>.docs/</code> に移したファイルも配信された</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">④ <code>.cfignore</code> に書く</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><code>.cfignore</code> 自体も200で配信された</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">⑤ <code>.assetsignore</code> に書く</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">Workersの静的アセット向けの仕組みで、Pagesでは効かなかった</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">⑥ <code>functions/_middleware.js</code> で404を返す</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">404になった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">本文が <code>Not Found</code>（9バイト）の text/plain で返った</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">① <code>_redirects</code> にパスを書く</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td data-label="見たこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><code>/README.md /404.html 404</code> と書いても中身が返った</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">② <code>_redirects</code> に拡張子でまとめて書く</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td data-label="見たこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><code>/*.md /404.html 404</code> でも同じ</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">③ ドット付きフォルダに移す</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td data-label="見たこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><code>.docs/</code> に移したファイルも配信された</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">④ <code>.cfignore</code> に書く</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td data-label="見たこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><code>.cfignore</code> 自体も200で配信された</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">⑤ <code>.assetsignore</code> に書く</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200のまま</td><td data-label="見たこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">Workersの静的アセット向けの仕組みで、Pagesでは効かなかった</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">⑥ <code>functions/_middleware.js</code> で404を返す</th><td data-label="結果" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">404になった</td><td data-label="見たこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">本文が <code>Not Found</code>（9バイト）の text/plain で返った</td></tr>
 </tbody></table></div>
 
 <figure class="pic">
