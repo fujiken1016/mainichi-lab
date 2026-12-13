@@ -241,9 +241,15 @@ html{scroll-behavior:smooth;scroll-padding-top:8px}
     </section>
 
       <section class="sec mini" id="mini" aria-labelledby="mini-h">
-        <h2 id="mini-h">小さな実用ツール（6つ）</h2>
-        <p class="lead">登録なしで、開いてすぐ使えるツールです。</p>
+        <h2 id="mini-h">小さな実用ツール（12個）</h2>
+        <p class="lead">登録なしで、開いてすぐ使えるツールです。<a href="/tools/">計算ツール一覧</a>にもまとめています。</p>
         <ul class="mini-list">
+          <li><a href="https://warikan.mainichi-lab.com/" data-tool-to="keisha"><span class="t">傾斜わりかん</span><span class="d">役職×倍率で飲み会の会費を割り振る</span></a></li>
+          <li><a href="https://dosei-warikan.mainichi-lab.com/" data-tool-to="dosei"><span class="t">同棲わりかん</span><span class="d">生活費を折半か収入比で分ける</span></a></li>
+          <li><a href="https://drive-warikan.mainichi-lab.com/" data-tool-to="drive"><span class="t">ドライブわりかん</span><span class="d">ガソリン代・高速代を割り勘</span></a></li>
+          <li><a href="https://money-mikata.mainichi-lab.com/" data-tool-to="money"><span class="t">お金のみかた</span><span class="d">ご祝儀・香典の金額の目安</span></a></li>
+          <li><a href="https://run-pace.mainichi-lab.com/" data-tool-to="run"><span class="t">ランペース早見</span><span class="d">目標タイムからペースを計算</span></a></li>
+          <li><a href="https://gacha-calc.mainichi-lab.com/" data-tool-to="gacha"><span class="t">ガチャ天井計算</span><span class="d">確率・天井から必要回数と費用を計算</span></a></li>
           <li><a href="/stock/"><span class="t">TCG BOX 定価在庫チェッカー</span><span class="d">BOXを定価で買える店と在庫を確認</span></a></li>
           <li><a href="/fukugyo-20man/"><span class="t">副業20万円以下の申告判定</span><span class="d">会社員の副業で申告が要るかを判定</span></a></li>
           <li><a href="/nencho-shorui/"><span class="t">年末調整で出す書類の判定</span><span class="d">自分に必要な書類をチェック</span></a></li>
@@ -560,5 +566,9 @@ html{scroll-behavior:smooth;scroll-padding-top:8px}
     <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
   </div>
 </footer>
+<script>
+/* 一覧のツールを開いたことを GA4 に送る（既存の related_tool_click と同じ名前。from_tool=home・個人を特定する値は送らない） */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[data-tool-to]'):null;if(!a||typeof window.gtag!=='function')return;try{window.gtag('event','related_tool_click',{from_tool:'home',to_tool:a.getAttribute('data-tool-to'),link_url:a.href,transport_type:'beacon'});}catch(_){}},true);
+</script>
 </body>
 </html>
