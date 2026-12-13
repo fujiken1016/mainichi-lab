@@ -28,6 +28,21 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AIの失敗を、なぜ会話ではなくファイルに書くのですか？","acceptedAnswer":{"@type":"Answer","text":"AIは、セッションが終わるとその会話を覚えていないからです。次のセッションが読むのは設定ファイルとメモなので、学んだことは会話の中ではなく、ファイルに書いておく必要があります。"}},{"@type":"Question","name":"台帳の件数が多いのは、失敗が多いということですか？","acceptedAnswer":{"@type":"Answer","text":"そうとは限りません。件数は記録の量で、作業量や書く量にも左右されます。本体ファイルでは10月が105件と多かったのですが（4ファイル合計では9月が最多・第8節）、失敗が増えたからかどうかは、この数字だけでは言えません。"}},{"@type":"Question","name":"「成功したと報告する失敗」は、どう防げますか？","acceptedAnswer":{"@type":"Answer","text":"処理した本数だけでなく、届いていない本数も最後に1行出す形にしました。条件に合う対象N本、まだ取れていないM本、と出すと、止まっていることに気づけます。"}}]}</script>
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
 <style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
+<style id="j1630-cards">
+/* J1630: 375pxで幅が画面を超える表を1行1カードに（J1625と同じ型） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose .tw.cards::before{display:none}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+@media(max-width:560px){.prose .tw.cards table.t-cards{min-width:0!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -106,13 +121,13 @@
 
     <h2 id="type">3. 10月8日の1日で見つけた、同じ型の3件</h2>
     <p>型の説明に使うのは、数字つきで裏が取れる3件です。すべて2026年10月8日の台帳に書いたものです。</p>
-<div style="overflow-x:auto"><div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
+<div style="overflow-x:auto"><div class="tw cards tscroll" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="min-width:480px;width:100%;border-collapse:collapse;font-size:.9rem;margin:18px 0;text-align:left">
 <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表2：10月8日の台帳から選んだ3件（自分の記録）</caption>
 <thead><tr><th scope="col" style="min-width:104px;padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">型</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">起きたこと</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">気づけなかった理由</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">入れた仕組み</th></tr></thead>
 <tbody>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">成功したと報告する失敗</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">収集ツールが、取りこぼしたまま正常終了していた</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">ログに「やったこと」しか出ていなかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">最後に「まだ取れていない本数」を1行出す</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">落ちない検査</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">検査を足したのに、壊しても落ちるかを確かめていなかった</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">通ると「守られている」と思い込める</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">足した日に、わざと壊して落ちるのを見る</td></tr>
-<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">古い結論の書き写し</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「この環境に node は無い」を毎週書き写していた</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">一度調べた結論を、条件が変わったあとも信じた</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「無い」と書く前に、フォルダ内を1回探す</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">成功したと報告する失敗</th><td data-label="起きたこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">収集ツールが、取りこぼしたまま正常終了していた</td><td data-label="気づけなかった理由" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">ログに「やったこと」しか出ていなかった</td><td data-label="入れた仕組み" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">最後に「まだ取れていない本数」を1行出す</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">落ちない検査</th><td data-label="起きたこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">検査を足したのに、壊しても落ちるかを確かめていなかった</td><td data-label="気づけなかった理由" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">通ると「守られている」と思い込める</td><td data-label="入れた仕組み" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">足した日に、わざと壊して落ちるのを見る</td></tr>
+<tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">古い結論の書き写し</th><td data-label="起きたこと" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「この環境に node は無い」を毎週書き写していた</td><td data-label="気づけなかった理由" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">一度調べた結論を、条件が変わったあとも信じた</td><td data-label="入れた仕組み" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">「無い」と書く前に、フォルダ内を1回探す</td></tr>
 </tbody></table></div></div>
 
     <h3>型1：成功したと報告する失敗</h3>
