@@ -235,7 +235,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <div class="stat"><b>5分</b><span>短い休憩</span></div>
       <div class="stat"><b>4回</b><span>集中をくり返したら、長めに休む</span></div>
     </div>
-    <p>1980年代の終わりに、フランチェスコ・シリロ氏が考えた時間の使い方です。名前の「ポモドーロ」はイタリア語でトマトのことで、氏が使っていたトマト形のキッチンタイマーに由来すると言われています。やることを1つ決める、タイマーを25分にセットする、鳴るまで集中する、短く休む、を1回として数えます。タイマーが鳴るまでは、ほかのことに手を出さずに1つの作業を続けるのが決まりです。</p>
+    <p>1980年代に、フランチェスコ・シリロ氏が考え始めた時間の使い方です。名前の「ポモドーロ」はイタリア語でトマトのことで、氏が使っていたトマト形のキッチンタイマーに由来すると言われています。やることを1つ決める、タイマーを25分にセットする、鳴るまで集中する、短く休む、を1回として数えます。タイマーが鳴るまでは、ほかのことに手を出さずに1つの作業を続けるのが決まりです。</p>
 
     <h2>このツールの動きと、データの扱い</h2>
     <ul>
@@ -247,7 +247,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 
     <h2>数字が違うとき・誤りに気づいたとき</h2>
     <p>残り時間がずれる、音が出ない、使っている機種で動かない、といったことに気づいたときは、<a href="/contact">お問い合わせ</a>から、端末とブラウザの名前、何をしたらどうなったかを添えてご連絡ください。確認して、このページに直した日を書いて直します。</p>
-    <p class="disc">この文章は2026年11月29日に書きました。ポモドーロ・テクニックの出所の説明は一般に知られている範囲のもので、一次資料による検証は行っていません。</p>
+    <p class="disc">この文章は2026年11月29日に書き、2026年12月13日に見直しました。ポモドーロ・テクニックの出所は、公式サイト（pomodorotechnique.com）が「フランチェスコ・シリロ氏が1980年代に考え始め、トマト形のキッチンタイマーを使った」と書いていることを2026年12月13日に確かめました。1980年代の中のいつかや、名前の由来の細かい経緯までは確かめていません。</p>
   </div>
 </main>
 <script>/* J818(K83) window.fx.toast(msg,{err,silent,ms}) / window.fx.shake(el)。依存なし */
@@ -517,13 +517,14 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   var RNG={cf:[1,180,'集中'],cs:[1,60,'休憩'],cl:[1,90,'長い休憩']};
   ['cf','cs','cl'].forEach(function(i){el(i).addEventListener('change',function(){
     var r=RNG[i],v=Math.round(+this.value),bad=!(v>=r[0]&&v<=r[1]);
+    if(!bad&&String(v)!==String(this.value).trim()){this.value=v;readPreset();}
     if(bad){var fixed=!(v>=r[0])?r[0]:r[1];this.value=fixed;readPreset();fx.shake(this);fx.toast(r[2]+'は'+r[0]+'〜'+r[1]+'分で入れてください（'+fixed+'分にしました）',{err:true});}
   })});
 
   showToday();labels();render(remain);
 })();
 </script>
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-29">2026年11月29日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-29">2026年11月29日</time>　最終更新：<time datetime="2026-12-13">2026年12月13日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>

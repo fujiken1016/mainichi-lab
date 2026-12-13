@@ -164,10 +164,10 @@
 
     <h2 id="src">出典</h2>
     <ul class="srcs" style="list-style:none;padding-left:0">
-      <li><a href="https://kdp.amazon.co.jp/ja_JP/help/topic/G201953020">ペーパーバックの表紙の作成（Amazon KDP ヘルプ）</a>：背幅の厚み・裁ち落とし・背表紙テキストの最低ページ数・表紙の寸法の式（2026年11月29日に読んだ）</li>
-      <li><a href="https://kdp.amazon.co.jp/ja_JP/help/topic/GVBQ3CMEQW3W2VL6">判型、裁ち落とし、マージンの設定（Amazon KDP ヘルプ）</a>：amazon.co.jpの判型12種とページ数の範囲（2026年11月29日に読んだ）</li>
+      <li><a href="https://kdp.amazon.co.jp/ja_JP/help/topic/G201953020">ペーパーバックの表紙の作成（Amazon KDP ヘルプ）</a><br>背幅の厚み・裁ち落とし・背表紙テキストの最低ページ数・表紙の寸法の式（2026年11月29日に読み、2026年12月13日に読み直して同じ値でした）</li>
+      <li><a href="https://kdp.amazon.co.jp/ja_JP/help/topic/GVBQ3CMEQW3W2VL6">判型、裁ち落とし、マージンの設定（Amazon KDP ヘルプ）</a><br>amazon.co.jpの判型12種とページ数の範囲（2026年11月29日に読み、2026年12月13日に読み直して同じ値でした）</li>
     </ul>
-    <p class="disc">2026年11月29日にKDPヘルプを読んで作った目安です。仕様は変わることがあるので、入稿の前にKDPの最新のヘルプと表紙計算ツールで確かめてください。毎日ラボでKDPのペーパーバックを作ったときも、同じ式で表紙を組みました。運営：フジケン（個人事業主）。</p>
+    <p class="disc">2026年11月29日にKDPヘルプを読んで作り、2026年12月13日に読み直して同じ値なことを確かめた目安です。仕様は変わることがあるので、入稿の前にKDPの最新のヘルプと表紙計算ツールで確かめてください。毎日ラボでKDPのペーパーバックを作ったときも、同じ式で表紙を組みました。運営：フジケン（個人事業主）。</p>
   </div>
 </main>
 <script>/* J818(K83) window.fx.toast(msg,{err,silent,ms}) / window.fx.shake(el)。依存なし */
@@ -221,7 +221,7 @@
   }
   function calc(){
     var t=trimNow(), paper=el('paper').value, pg=Math.floor(+el('pages').value||0);
-    if(!t||!pg){cur=null;return null;}
+    if(!t||!(pg>0)){cur=null;return null;}
     var odd=pg%2===1; if(odd)pg+=1;
     var per=PER[paper], spine=pg*per;
     var fw=2*t.w+spine+2*BLEED, fh=t.h+2*BLEED;
@@ -231,7 +231,7 @@
     var c=calc(), out=el('res'), lw=el('layoutWrap');
     el('customBox').hidden=el('trim').value!=='custom';
     cur=c;
-    if(!c){out.className='res';out.textContent='ページ数を入れると結果が出ます。';lw.hidden=true;runFile();return;}
+    if(!c){var raw=el('pages').value;out.className='res'+(raw!==''&&!(Math.floor(+raw)>0)?' warn':'');out.textContent=(raw!==''&&!(Math.floor(+raw)>0))?'ページ数は1以上の整数で入れてください（例：200）。':'ページ数を入れると結果が出ます。';lw.hidden=true;runFile();return;}
     var lim=LIM[c.t.g][c.paper], warns=[];
     if(c.pg<lim[0]||c.pg>lim[1])warns.push('この判型・用紙のページ数の範囲は'+lim[0]+'〜'+lim[1]+'ページです。範囲の外です。');
     if(c.odd)warns.push('奇数のページ数だったので、偶数（'+c.pg+'ページ）に切り上げて計算しました。');
@@ -326,7 +326,7 @@
   run();
 })();
 </script>
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-29">2026年11月29日</time>　最終更新：<time datetime="2026-11-29">2026年11月29日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-29">2026年11月29日</time>　最終更新：<time datetime="2026-12-13">2026年12月13日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
