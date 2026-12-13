@@ -25,7 +25,21 @@
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "GA4計測の全数検査", "item": "https://mainichi-lab.com/read/tracking-audit-235-urls"}]}
 </script>
 <script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
-<style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}</style>
+<style>/* J848: 狭い画面で列が潰れる表は、最小幅を確保して横に流す（右端に影の手がかり） */@media(max-width:600px){.tscroll{background:linear-gradient(to right,var(--bg) 30%,rgba(250,249,246,0)) left center/28px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,rgba(250,249,246,0)) right center/28px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) left center/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),rgba(0,0,0,0)) right center/10px 100% no-repeat scroll}}
+/* J1743: 図を本文の組版(HTML)にした部品。字は本文と同じ16px以上 */
+.hb{margin:18px 0}.hb .r{margin:0 0 14px}.hb .k{display:block;font-weight:700;font-size:1rem;line-height:1.5;margin-bottom:4px}
+.hb .tr{display:flex;align-items:center;gap:8px;margin:3px 0}.hb .b{display:block;flex:none;height:22px;border-radius:6px;background:#1d5f40;width:calc((100% - 8.5em)*var(--w));min-width:6px}
+.hb .b.o{background:#d9a441}.hb .b.g{background:#9a9aa8}.hb .b.n2{background:#c8643c}.hb .n{font-size:1rem;font-weight:700;line-height:1.4}.hb .s{font-size:.9375rem;color:var(--sub);line-height:1.6;margin-top:2px}
+.hb .tag{font-size:.9375rem;font-weight:400;color:var(--sub)}.hb .seg{display:flex;height:40px;border-radius:8px;overflow:hidden;font-weight:700;font-size:1rem}.hb .seg span{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.hb .seg .a{background:#1d5f40;color:#fff}.hb .seg .c{background:#f0d673;color:#1c1c1e}.hb .lg{font-size:.9375rem;color:var(--sub);margin-top:6px}
+.hb .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+.hb .ref{position:relative}.hb .ref::after{content:"";position:absolute;top:-2px;bottom:-2px;left:calc((100% - 8.5em)*var(--ref));border-left:2px dashed #555;pointer-events:none}
+.hb .cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hb .cards div{border-radius:10px;padding:10px 12px;line-height:1.45;background:#e8f1ec;color:#1c1c1e}.hb .cards b{display:block;font-size:1.5rem;line-height:1.2;color:#1d5f40}.hb .cards span{font-size:1rem}
+.hb ol.st{list-style:none;margin:0;padding:0;counter-reset:s}.hb ol.st li{counter-increment:s;border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 48px;margin:0 0 20px;position:relative;line-height:1.5;background:var(--card)}
+.hb ol.st li::before{content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;background:#1d5f40;color:#fff;font-weight:700;text-align:center;line-height:26px}
+.hb ol.st li::after{content:"▼";position:absolute;left:50%;bottom:-19px;font-size:.875rem;color:#1d5f40}.hb ol.st li:last-child::after{content:none}.hb ol.st b{display:block;font-size:1.0625rem}.hb ol.st span{font-size:1rem;color:var(--sub)}
+@media (prefers-color-scheme: dark){.hb .cards div{background:#1f2e26;color:#f2f2f4}.hb .cards b{color:#7fd1a4}.hb .ref::after{border-color:#bbb}}
+</style>
 <style id="j1187-tables">
 .prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
 .prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
@@ -145,26 +159,7 @@
 
     <p>NGの11ページは、どれも宅建の解説記事でした。サイト内のまとめページへ誘導するリンクはあっても、そこから先の出口が本文に1本もありません。中には、このサイトで検索からの表示がいちばん多い記事も入っていました。人がいちばん来るページで、出ていく先を何も測っていなかったことになります。</p>
     <p>同じ日に、11ページそれぞれの文脈に合う出口を、既存の案内枠の中に1本ずつ置きました。共通のテンプレートは変えていません。もう一度検査した実測で、<strong>NGは11から0、OKは34から45</strong>になりました。</p>
-<figure class="pic">
-<div class="fscroll"><svg viewBox="0 0 640 230" width="100%" role="img" aria-labelledby="g-t g-d" style="max-width:640px;display:block;margin:0 auto">
-<title id="g-t">出口検査の内訳（ページ数）</title>
-<desc id="g-d">宅建の学習サイト50ページは、配線前がOK34・NG11・判定不能1・除外4、配線後がOK45・NG0・判定不能1・除外4。トレカ抽選カレンダー61ページはNG61。</desc>
-<style>.lb{font-size:14px;fill:#2b2b3a}.sm{font-size:14px;fill:#53536b}.w{font-size:14px;fill:#fff;font-weight:700}
-@media (prefers-color-scheme: dark){.lb{fill:#ececf2}.sm{fill:#b8b8c8}}</style>
-<text class="lb" x="10" y="38">宅建 配線前</text>
-<rect x="120" y="22" width="231.2" height="26" fill="#2f6f4f"/><rect x="351.2" y="22" width="74.8" height="26" fill="#c8643c"/><rect x="426" y="22" width="6.8" height="26" fill="#9a9aa8"/><rect x="432.8" y="22" width="27.2" height="26" fill="#cfcfd8"/>
-<text class="w" x="128" y="40">OK 34</text><text class="w" x="358" y="40">NG 11</text>
-<text class="lb" x="10" y="98">宅建 配線後</text>
-<rect x="120" y="82" width="306" height="26" fill="#2f6f4f"/><rect x="426" y="82" width="6.8" height="26" fill="#9a9aa8"/><rect x="432.8" y="82" width="27.2" height="26" fill="#cfcfd8"/>
-<text class="w" x="128" y="100">OK 45</text><text class="sm" x="468" y="100">NG 0</text>
-<text class="lb" x="10" y="158">トレカ</text>
-<rect x="120" y="142" width="414.8" height="26" fill="#c8643c"/>
-<text class="w" x="128" y="160">NG 61（全ページ）</text>
-<text class="sm" x="10" y="200">緑＝測れる出口あり　橙＝なし　灰＝判定不能　薄灰＝除外</text>
-<text class="sm" x="10" y="220">1ページ＝6.8px。宅建は2026年9月14日、トレカは9月17日の検査</text>
-</svg></div>
-<figcaption>図1：出口検査の内訳（自作の図。長さはページ数に比例）</figcaption>
-</figure>
+<figure class="pic"><div class="hb" role="group" aria-label="出口検査の内訳。宅建の学習サイト50ページは、配線前がOK34・NG11・判定不能1・除外4、配線後がOK45・NG0・判定不能1・除外4。トレカ抽選カレンダー61ページはNG61。"><div class="r"><span class="k">宅建 配線前（50ページ）</span><div class="seg"><span style="width:68%;background:#2f6f4f;color:#fff">OK 34</span><span style="width:22%;background:#c8643c;color:#fff">NG 11</span><span style="width:10%;background:#cfcfd8;color:#1c1c1e">他5</span></div><div class="s">判定不能1・除外4</div></div><div class="r"><span class="k">宅建 配線後（50ページ）</span><div class="seg"><span style="width:90%;background:#2f6f4f;color:#fff">OK 45</span><span style="width:10%;background:#cfcfd8;color:#1c1c1e">他5</span></div><div class="s">NG 0・判定不能1・除外4</div></div><div class="r"><span class="k">トレカ（61ページ）</span><div class="seg"><span style="width:100%;background:#c8643c;color:#fff">NG 61（全ページ）</span></div></div><p class="s">緑＝測れる出口あり　橙＝なし　灰＝判定不能・除外。棒1本の長さはそのサイトのページ数全体を100%にした割合です。宅建は2026年9月14日、トレカは9月17日の検査。</p></div><figcaption>図1：出口検査の内訳（ページ数）</figcaption></figure>
 
     <h2 id="tool">5. 検査ツールのほうが間違えていた</h2>
     <p>正直に書くと、最初に出た数字はNG11ではなく、NG20でした（2026年9月14日時点の初回判定）。</p>
@@ -217,10 +212,7 @@
       <li>それでも、流入元の名前が間違っている</li>
     </ul>
     <p>直すにはnote側のリンクの貼り替えとセットになるので、2026年9月16日の時点では未修正として記録しました。</p>
-<figure class="pic">
-      <img src="/read/img/tracking-audit-235-urls/j1105-note-flow.webp" width="1440" height="1321" alt="短いURL「/note」を通る人の流れ。noteのプロフィールから来た人も、検索から来た人も同じ転送を通り、転送先に「noteから来た」という印が付くので、GA4では全員がnote経由の訪問として記録される。" loading="lazy">
-      <figcaption>図2：転送を通ると、検索から来た人まで「note経由」に化ける流れ（自作の図）</figcaption>
-    </figure>
+<figure class="pic"><div class="hb" role="group" aria-label="「note経由」に化ける流れの4段階"><ol class="st"><li><b>noteのプロフィールのリンク</b><span>短いURL「/note」を貼ってある</span></li><li><b>検索から「/note」に来た人も</b><span>同じ転送を通る</span></li><li><b>転送先に印（utm）が付く</b><span>「noteのプロフィールから来た」の印</span></li><li><b>GA4では全員が「note経由」</b><span>流入元の名前が間違って記録される</span></li></ol></div><figcaption>図2：転送を通ると、検索から来た人まで「note経由」に化ける流れ（宅建の学習サイトの転送設定・2026年9月16日の確認）</figcaption></figure>
     <p>本番以外のホストからの記録が混ざっていた件は、<a href="/read/ga4-self-traffic-measured">GA4に混ざっていた本番以外のホストの実測</a>に書いています。あちらは「余計なものが入っている」、この記事は「入っているが足りない・名前が違う」という話です。</p>
 
     <h2 id="how">9. 同じ検査を自分でやる手順</h2>

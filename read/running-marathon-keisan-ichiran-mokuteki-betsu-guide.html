@@ -57,6 +57,20 @@
 .prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
 .prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
 }
+
+/* J1743: 図を本文の組版(HTML)にした部品。字は本文と同じ16px以上 */
+.hb{margin:18px 0}.hb .r{margin:0 0 14px}.hb .k{display:block;font-weight:700;font-size:1rem;line-height:1.5;margin-bottom:4px}
+.hb .tr{display:flex;align-items:center;gap:8px;margin:3px 0}.hb .b{display:block;flex:none;height:22px;border-radius:6px;background:#1d5f40;width:calc((100% - 8.5em)*var(--w));min-width:6px}
+.hb .b.o{background:#d9a441}.hb .b.g{background:#9a9aa8}.hb .b.n2{background:#c8643c}.hb .n{font-size:1rem;font-weight:700;line-height:1.4}.hb .s{font-size:.9375rem;color:var(--sub);line-height:1.6;margin-top:2px}
+.hb .tag{font-size:.9375rem;font-weight:400;color:var(--sub)}.hb .seg{display:flex;height:40px;border-radius:8px;overflow:hidden;font-weight:700;font-size:1rem}.hb .seg span{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.hb .seg .a{background:#1d5f40;color:#fff}.hb .seg .c{background:#f0d673;color:#1c1c1e}.hb .lg{font-size:.9375rem;color:var(--sub);margin-top:6px}
+.hb .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+.hb .ref{position:relative}.hb .ref::after{content:"";position:absolute;top:-2px;bottom:-2px;left:calc((100% - 8.5em)*var(--ref));border-left:2px dashed #555;pointer-events:none}
+.hb .cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hb .cards div{border-radius:10px;padding:10px 12px;line-height:1.45;background:#e8f1ec;color:#1c1c1e}.hb .cards b{display:block;font-size:1.5rem;line-height:1.2;color:#1d5f40}.hb .cards span{font-size:1rem}
+.hb ol.st{list-style:none;margin:0;padding:0;counter-reset:s}.hb ol.st li{counter-increment:s;border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 48px;margin:0 0 20px;position:relative;line-height:1.5;background:var(--card)}
+.hb ol.st li::before{content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;background:#1d5f40;color:#fff;font-weight:700;text-align:center;line-height:26px}
+.hb ol.st li::after{content:"▼";position:absolute;left:50%;bottom:-19px;font-size:.875rem;color:#1d5f40}.hb ol.st li:last-child::after{content:none}.hb ol.st b{display:block;font-size:1.0625rem}.hb ol.st span{font-size:1rem;color:var(--sub)}
+@media (prefers-color-scheme: dark){.hb .cards div{background:#1f2e26;color:#f2f2f4}.hb .cards b{color:#7fd1a4}.hb .ref::after{border-color:#bbb}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
@@ -89,10 +103,7 @@
     <p class="meta">2026年12月1日 ／ フジケン</p>
     <script src="/readmeta.js"></script>
 
-<figure class="pic top">
-      <img src="/read/img/running-marathon-keisan-ichiran-mokuteki-betsu-guide/hero_own.webp" width="1440" height="1354" alt="ランニング・マラソンの数字の記事は22本。ペースとタイムの換算5本、タイムの予想と逆算4本、心拍・フォーム4本、練習量3本、補給と準備4本、当日の条件3本" fetchpriority="high">
-      <figcaption>図1：ランニングの記事の地図</figcaption>
-    </figure>
+<figure class="pic top"><div class="hb" role="group" aria-label="ランニング・マラソンの数字の記事は22本。ペースとタイムの換算5本、タイムの予想と逆算4本、心拍・ピッチ・消費4本、練習量3本（1本は共通）、補給と準備4本、当日の条件3本"><div class="cards"><div><b>5本</b><span>ペースとタイムの換算</span></div><div><b>4本</b><span>タイムの予想と逆算</span></div><div><b>4本</b><span>心拍・ピッチ・消費</span></div><div><b>3本</b><span>練習量</span></div><div><b>4本</b><span>補給と準備</span></div><div><b>3本</b><span>当日の条件（暑さ・制限時間・距離）</span></div></div><p class="s">合計22本。練習量3本のうち、Tanda式の1本は「タイムの予想と逆算」と共通なので、重ねて数えていません。（2026年12月時点）</p></div><figcaption>図1：ランニングの記事の地図（目的別の本数）</figcaption></figure>
     <p>ランニングの数字は、ペース、タイムの予想、心拍、練習量、補給、レース当日の条件と、種類がたくさんあります。この記事は、毎日ラボの22本を、知りたいことの順に並べた案内です。</p>
     <p>それぞれの記事は、1つの計算や1つの研究に絞っています。この記事では、各記事のひとことの答えと、どれから読むとよいかを書きました。</p>
     <p>ランニングの記事は、検索すると、記事が別々のページに分かれていて、どれから読むかが分かりにくいことがあります。ここは、その入口です。</p>

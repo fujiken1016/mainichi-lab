@@ -46,6 +46,20 @@
 .prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
 .prose .tscroll.fit::before{display:none}
 .prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
+
+/* J1743: 図を本文の組版(HTML)にした部品。字は本文と同じ16px以上 */
+.hb{margin:18px 0}.hb .r{margin:0 0 14px}.hb .k{display:block;font-weight:700;font-size:1rem;line-height:1.5;margin-bottom:4px}
+.hb .tr{display:flex;align-items:center;gap:8px;margin:3px 0}.hb .b{display:block;flex:none;height:22px;border-radius:6px;background:#1d5f40;width:calc((100% - 8.5em)*var(--w));min-width:6px}
+.hb .b.o{background:#d9a441}.hb .b.g{background:#9a9aa8}.hb .b.n2{background:#c8643c}.hb .n{font-size:1rem;font-weight:700;line-height:1.4}.hb .s{font-size:.9375rem;color:var(--sub);line-height:1.6;margin-top:2px}
+.hb .tag{font-size:.9375rem;font-weight:400;color:var(--sub)}.hb .seg{display:flex;height:40px;border-radius:8px;overflow:hidden;font-weight:700;font-size:1rem}.hb .seg span{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.hb .seg .a{background:#1d5f40;color:#fff}.hb .seg .c{background:#f0d673;color:#1c1c1e}.hb .lg{font-size:.9375rem;color:var(--sub);margin-top:6px}
+.hb .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+.hb .ref{position:relative}.hb .ref::after{content:"";position:absolute;top:-2px;bottom:-2px;left:calc((100% - 8.5em)*var(--ref));border-left:2px dashed #555;pointer-events:none}
+.hb .cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hb .cards div{border-radius:10px;padding:10px 12px;line-height:1.45;background:#e8f1ec;color:#1c1c1e}.hb .cards b{display:block;font-size:1.5rem;line-height:1.2;color:#1d5f40}.hb .cards span{font-size:1rem}
+.hb ol.st{list-style:none;margin:0;padding:0;counter-reset:s}.hb ol.st li{counter-increment:s;border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 48px;margin:0 0 20px;position:relative;line-height:1.5;background:var(--card)}
+.hb ol.st li::before{content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;background:#1d5f40;color:#fff;font-weight:700;text-align:center;line-height:26px}
+.hb ol.st li::after{content:"▼";position:absolute;left:50%;bottom:-19px;font-size:.875rem;color:#1d5f40}.hb ol.st li:last-child::after{content:none}.hb ol.st b{display:block;font-size:1.0625rem}.hb ol.st span{font-size:1rem;color:var(--sub)}
+@media (prefers-color-scheme: dark){.hb .cards div{background:#1f2e26;color:#f2f2f4}.hb .cards b{color:#7fd1a4}.hb .ref::after{border-color:#bbb}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
@@ -78,10 +92,7 @@
     <p class="meta">2026年10月30日 ／ フジケン</p>
     <script src="/readmeta.js"></script>
 
-<figure class="pic top">
-      <img src="/read/img/renmei-kekkon-iwai/hero_own.webp" width="1280" height="720" alt="1人3,000円の連名で贈るときの合計額。3人は9,000円、5人は15,000円、8人は24,000円、10人は30,000円を示す横棒グラフで、5,000円と1万円の位置に点線がある" fetchpriority="high">
-      <figcaption>図1：1人3,000円で連名にしたときの、人数ごとの合計額（※筆者の計算）</figcaption>
-    </figure>
+<figure class="pic top"><div class="hb" role="group" aria-label="1人3,000円で連名にしたときの、人数ごとの合計額"><div class="r"><span class="k">3人で贈る</span><div class="tr"><i class="b " style="--w:0.3000"></i><span class="n">9,000円</span></div></div><div class="r"><span class="k">5人で贈る</span><div class="tr"><i class="b " style="--w:0.5000"></i><span class="n">15,000円</span></div></div><div class="r"><span class="k">8人で贈る</span><div class="tr"><i class="b " style="--w:0.8000"></i><span class="n">24,000円</span></div></div><div class="r"><span class="k">10人で贈る</span><div class="tr"><i class="b " style="--w:1.0000"></i><span class="n">30,000円</span></div></div><p class="s">棒の長さは合計額に比例（10人の30,000円が右端）。目安：5,000円は単独で贈るときのよくある額、1万円は家電の価格帯。ゼクシィ掲載の調査では、連名のときの1人あたりは「3,000円程度」が最多（23.4%）。</p></div><figcaption>図1：1人3,000円で連名にしたときの、人数ごとの合計額（※筆者の計算）</figcaption></figure>
 
     <p>職場の同僚が結婚することになり、何人かでまとめてお祝いを贈ることになった。そのとき最初に止まるのが「1人いくら出すか」と「集めたお金が品物の値段で割り切れないとき、どうするか」です。</p>
     <p>この記事では、調査で最も多かった連名の1人あたりの金額と、人数別の合計額の表、名前の書き方、18,700円の品物を7人で割ったときの端数の扱いを、順に計算しました（※人数・値段は計算のための例）。先に自分の会の数字で出したいときは、計算ページ「<a href="https://money-mikata.mainichi-lab.com/?utm_source=mainichi-lab&amp;utm_medium=read&amp;utm_campaign=renmei_article_top">お金のみかた</a>」でもすぐ計算できます（登録不要）。</p>
@@ -140,10 +151,7 @@
     <h2 id="hasu">6. 端数の割り方：18,700円を7人で割る</h2>
     <p><strong>品物の値段が人数で割り切れないときは、100円単位に丸めて、余りを幹事が持つ形が収まりやすいです。</strong>これは僕の整理で、出典のある決まりではありません。</p>
     <p>例として、18,700円のコーヒーメーカーを7人で割ります。単純に割ると1人2,671.4円で、集金するには細かすぎる額です。</p>
-    <figure class="pic">
-      <img src="/read/img/renmei-kekkon-iwai/body_own.webp" width="1200" height="740" alt="18,700円の品物を7人で割るときに集まる額。100円単位で切り上げると18,900円で200円多く、6人が2,700円で幹事が2,500円だと18,700円でぴったり、500円単位で切り上げると21,000円で2,300円多い横棒グラフ" loading="lazy">
-      <figcaption>図2：18,700円の品物を7人で割ったときに集まる額（※筆者の計算）</figcaption>
-    </figure>
+    <figure class="pic"><div class="hb" role="group" aria-label="18,700円の品物を7人で割ったときに集まる額"><div class="r"><span class="k">A 全員2,700円（100円単位で切り上げ）</span><div class="tr"><i class="b " style="--w:0.9000"></i><span class="n">18,900円（200円多い）</span></div></div><div class="r"><span class="k">B 6人が2,700円・幹事が2,500円</span><div class="tr"><i class="b " style="--w:0.8905"></i><span class="n">18,700円（ぴったり）</span></div></div><div class="r"><span class="k">C 全員3,000円（500円単位で切り上げ）</span><div class="tr"><i class="b n2" style="--w:1.0000"></i><span class="n">21,000円（2,300円多い）</span></div></div><p class="s">品物は18,700円。棒の長さは集まる額に比例（Cの21,000円が右端）。集まる額が18,700円を超えた分は、幹事が余らせるか返すことになります。</p></div><figcaption>図2：18,700円の品物を7人で割ったときに集まる額（※筆者の計算）</figcaption></figure>
     <p style="font-size:.9375rem;color:var(--sub);margin:18px 0 6px">18,700円の品物を7人で割る3通り（※筆者の計算）</p><ul><li><strong>A 100円単位で切り上げ</strong><br>1人分：2,700円×7人<br>集まる額：18,900円（200円多い）</li><li><strong>B 6人が2,700円、幹事が端数分</strong><br>1人分：2,700円×6人＋2,500円<br>集まる額：18,700円（ぴったり）</li><li><strong>C 500円単位で切り上げ</strong><br>1人分：3,000円×7人<br>集まる額：21,000円（2,300円多い）</li></ul>
     <p>Aは全員同額でわかりやすい反面、200円余ります。余りは、包装・カード・送料にあてると使い切れます。Bは集まる額がぴったりで、幹事だけ200円安くなります。誰かが多く出すのは避けたいので、幹事が200円少なく出す形にすれば揉めにくい、と僕は考えます。Cは余りが2,300円で多く、ふだんの割り勘では選びにくい方式です。</p>
 

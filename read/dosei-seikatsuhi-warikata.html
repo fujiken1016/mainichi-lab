@@ -54,6 +54,20 @@
  .prose figure.yon figcaption{font-size:.9375rem;line-height:1.8;color:var(--sub);margin-top:10px}
  .prose figure.yon .p1{background-position:0 0}.prose figure.yon .p2{background-position:100% 0}.prose figure.yon .p3{background-position:0 100%}.prose figure.yon .p4{background-position:100% 100%}
 
+
+/* J1743: 図を本文の組版(HTML)にした部品。字は本文と同じ16px以上 */
+.hb{margin:18px 0}.hb .r{margin:0 0 14px}.hb .k{display:block;font-weight:700;font-size:1rem;line-height:1.5;margin-bottom:4px}
+.hb .tr{display:flex;align-items:center;gap:8px;margin:3px 0}.hb .b{display:block;flex:none;height:22px;border-radius:6px;background:#1d5f40;width:calc((100% - 8.5em)*var(--w));min-width:6px}
+.hb .b.o{background:#d9a441}.hb .b.g{background:#9a9aa8}.hb .b.n2{background:#c8643c}.hb .n{font-size:1rem;font-weight:700;line-height:1.4}.hb .s{font-size:.9375rem;color:var(--sub);line-height:1.6;margin-top:2px}
+.hb .tag{font-size:.9375rem;font-weight:400;color:var(--sub)}.hb .seg{display:flex;height:40px;border-radius:8px;overflow:hidden;font-weight:700;font-size:1rem}.hb .seg span{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.hb .seg .a{background:#1d5f40;color:#fff}.hb .seg .c{background:#f0d673;color:#1c1c1e}.hb .lg{font-size:.9375rem;color:var(--sub);margin-top:6px}
+.hb .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+.hb .ref{position:relative}.hb .ref::after{content:"";position:absolute;top:-2px;bottom:-2px;left:calc((100% - 8.5em)*var(--ref));border-left:2px dashed #555;pointer-events:none}
+.hb .cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hb .cards div{border-radius:10px;padding:10px 12px;line-height:1.45;background:#e8f1ec;color:#1c1c1e}.hb .cards b{display:block;font-size:1.5rem;line-height:1.2;color:#1d5f40}.hb .cards span{font-size:1rem}
+.hb ol.st{list-style:none;margin:0;padding:0;counter-reset:s}.hb ol.st li{counter-increment:s;border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 48px;margin:0 0 20px;position:relative;line-height:1.5;background:var(--card)}
+.hb ol.st li::before{content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;background:#1d5f40;color:#fff;font-weight:700;text-align:center;line-height:26px}
+.hb ol.st li::after{content:"▼";position:absolute;left:50%;bottom:-19px;font-size:.875rem;color:#1d5f40}.hb ol.st li:last-child::after{content:none}.hb ol.st b{display:block;font-size:1.0625rem}.hb ol.st span{font-size:1rem;color:var(--sub)}
+@media (prefers-color-scheme: dark){.hb .cards div{background:#1f2e26;color:#f2f2f4}.hb .cards b{color:#7fd1a4}.hb .ref::after{border-color:#bbb}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
@@ -86,10 +100,7 @@
     <p class="meta">2026年10月27日 ／ フジケン</p>
     <script src="/readmeta.js"></script>
 
-    <figure class="pic top">
-      <img src="/read/img/dosei-seikatsuhi-warikata/hero_own.webp" width="1280" height="720" alt="手取り30万円と20万円のふたりが共通費18万円を分ける額。完全折半は9万円と9万円、手取りの比は10.8万円と7.2万円、払ったあとの残りを同額にすると14万円と4万円の横棒グラフ" fetchpriority="high">
-      <figcaption>図1：共通費18万円を3通りで分けたときの負担額（※筆者の計算）</figcaption>
-    </figure>
+    <figure class="pic top"><div class="hb" role="group" aria-label="共通費18万円を3通りで分けたときの負担額"><div class="r"><span class="k">① 完全折半</span><div class="seg"><span class="a" style="width:50.00%">9万円</span><span class="c" style="width:50.00%">9万円</span></div><div class="s">残り　21万円（30万円の人）／ 11万円（20万円の人）</div></div><div class="r"><span class="k">② 手取りの比（3:2）で割る</span><div class="seg"><span class="a" style="width:60.00%">10.8万円</span><span class="c" style="width:40.00%">7.2万円</span></div><div class="s">残り　19.2万円（30万円の人）／ 12.8万円（20万円の人）</div></div><div class="r"><span class="k">③ 払ったあとの残りを同額に</span><div class="seg"><span class="a" style="width:77.78%">14万円</span><span class="c" style="width:22.22%">4万円</span></div><div class="s">残り　16万円（30万円の人）／ 16万円（20万円の人）</div></div><p class="lg"><span class="sw" style="background:#1d5f40"></span>手取り30万円の人　<span class="sw" style="background:#f0d673"></span>手取り20万円の人</p></div><figcaption>図1：共通費18万円を3通りで分けたときの負担額（※筆者の計算）</figcaption></figure>
     <p>「同棲するなら生活費は折半で」と思っていても、手取りに差があると、片方だけ月末がきつくなります。かといって収入比で分けるとなると、計算が面倒そうで、手取りが変わるたびに話し合い直しになりそうです。</p>
     <p>この記事では、手取り30万円と20万円のふたりが共通費18万円を分ける設定で、完全折半・手取りの比・払ったあとの残りを同額にする方式の3通りを計算して並べました。共通費が12万円・24万円に変わったときと、手取りが変わったときに、負担がどう動くかも確かめています。検索上位の記事は、折半が多数派であることと収入比の考え方を紹介するものが中心で、金額が変わったときの負担の動きを同じ条件で並べた記事は見つけられなかったので、自分で計算しました。先に自分の会の数字で出したいときは、計算ページ「<a href="https://dosei-warikan.mainichi-lab.com/?utm_source=mainichi-lab&amp;utm_medium=read&amp;utm_campaign=dosei_article_top">同棲わりかん</a>」でもすぐ計算できます（登録不要）。</p>
 
@@ -152,10 +163,7 @@
 
     <h2 id="kyotsuhi">5. 共通費が12万・24万円になったら</h2>
     <p><strong>折半は、共通費が大きくなるほど、手取りが低いほうの負担率が急に上がります。</strong>手取りは30万円と20万円のまま、共通費だけを12万円・18万円・24万円に変えて計算しました。</p>
-    <figure class="pic">
-      <img src="/read/img/dosei-seikatsuhi-warikata/body_own.webp" width="1200" height="740" alt="手取り20万円の人の負担率。共通費12万円では折半30%・手取りの比24%、18万円では折半45%・手取りの比36%、24万円では折半60%・手取りの比48%の横棒グラフ" loading="lazy">
-      <figcaption>図2：手取り20万円の人の、手取りに対する共通費の負担率（※筆者の計算）</figcaption>
-    </figure>
+    <figure class="pic"><div class="hb" role="group" aria-label="手取り20万円の人の、手取りに対する共通費の負担率"><div class="r"><span class="k">共通費 12万円</span><div class="tr"><i class="b o" style="--w:0.5000"></i><span class="n">折半 30%</span></div><div class="tr"><i class="b " style="--w:0.4000"></i><span class="n">手取りの比 24%</span></div></div><div class="r"><span class="k">共通費 18万円</span><div class="tr"><i class="b o" style="--w:0.7500"></i><span class="n">折半 45%</span></div><div class="tr"><i class="b " style="--w:0.6000"></i><span class="n">手取りの比 36%</span></div></div><div class="r"><span class="k">共通費 24万円</span><div class="tr"><i class="b o" style="--w:1.0000"></i><span class="n">折半 60%</span></div><div class="tr"><i class="b " style="--w:0.8000"></i><span class="n">手取りの比 48%</span></div></div><p class="lg"><span class="sw" style="background:#d9a441"></span>完全折半　<span class="sw" style="background:#1d5f40"></span>手取りの比で割る（棒の長さは負担率に比例）</p></div><figcaption>図2：手取り20万円の人の、手取りに対する共通費の負担率（※筆者の計算）</figcaption></figure>
 <div style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：共通費別の負担率（※筆者の計算。手取り30万円／20万円の人）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">共通費</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">折半</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">手取り比</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">差</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top;font-weight:700">12万円</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top">20%／30%</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top">24%</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top">10pt</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top;font-weight:700">18万円</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top">30%／45%</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top">36%</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top">15pt</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;white-space:nowrap;vertical-align:top;font-weight:700">24万円</th><td style="padding:8px 8px 8px 0;white-space:nowrap;vertical-align:top">40%／60%</td><td style="padding:8px 8px 8px 0;white-space:nowrap;vertical-align:top">48%</td><td style="padding:8px 0 8px 8px;white-space:nowrap;vertical-align:top">20pt</td></tr></tbody></table></div>
     <p>折半では、共通費が12万円なら負担率の差は10ポイントですが、24万円（家賃の高い部屋に引っ越した場合など）には20ポイントまで開きます。手取りの比にすれば、共通費がいくらになっても、ふたりの負担率は同じです。ただし、その率は共通費が増えるほど上がります。24万円なら、ふたりとも手取りの48%です。</p>
 
