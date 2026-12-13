@@ -330,3 +330,30 @@ main:has(a.back){padding-bottom:16px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .gnav a:focus-visible,footer.site a:focus-visible,.logo a:focus-visible{outline-offset:-3px;border-radius:6px}
 @media(max-width:560px){body .legal h1{font-size:1.625rem;margin-bottom:14px}}
+
+/* ---------- J1555（K96/K95/K103）スキップリンクと /read/ の記事検索 ----------
+   手本（2026-12-13・375px・スクショ＝副業/design_compare/J1555/）：
+   ①スキップリンク＝note「メインコンテンツへスキップ」・MDN「メインコンテンツへスキップ」・Linear「Skip to content」・NHK「ページの本文へ」。通常は見えず、Tab で最初に出る（出た時だけ 48px 以上・色の面・文字14〜16px太字）。
+   ②記事検索＝Cookpad（ページ上端の1行の丸い検索窓・36px）・マイベスト（48px・全幅の丸い窓）・Yahoo!ニュース（上端・全幅・右に虫眼鏡）。一覧の上に1行・全幅・48px。 */
+.skip{position:fixed;top:8px;left:8px;z-index:1000;display:inline-flex;align-items:center;min-height:48px;padding:0 20px;
+  background:var(--accent-dk);color:#fff;border-radius:8px;font-size:.9375rem;font-weight:700;line-height:1.4;text-decoration:none;
+  box-shadow:0 2px 8px rgba(23,23,34,.28);transform:translateY(-200%);transition:transform .15s}
+.skip:focus,.skip:focus-visible{transform:none;outline:2px solid #fff;outline-offset:-4px}
+@media(prefers-color-scheme:dark){.skip{color:#10281c;background:var(--accent)}.skip:focus-visible{outline-color:#10281c}}
+@media(prefers-reduced-motion:reduce){.skip{transition:none}}
+main:focus{outline:none}
+.rd-search{margin:18px 0 6px}
+.rd-search[hidden]{display:none}
+.rd-search .box{position:relative}
+.rd-search svg{position:absolute;left:16px;top:50%;margin-top:-10px;width:20px;height:20px;color:var(--sub);pointer-events:none}
+.rd-search input{display:block;width:100%;box-sizing:border-box;min-height:48px;padding:0 16px 0 44px;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);color:var(--ink);font:inherit;font-size:1rem;line-height:1.4;-webkit-appearance:none;appearance:none}
+.rd-search input::placeholder{color:var(--sub);opacity:1}
+.rd-search input:focus{border-color:var(--accent)}
+.rd-search input::-webkit-search-cancel-button{height:18px;width:18px}
+.rd-st{margin:6px 4px 0;font-size:.875rem;line-height:1.7;color:var(--sub);display:flex;flex-wrap:wrap;align-items:center;column-gap:8px}
+.rd-st:empty{display:none}
+.rd-st span{text-wrap:pretty;word-break:auto-phrase}
+.rd-st button{font:inherit;color:var(--accent);background:none;border:0;padding:0 4px;min-height:48px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.rd-searching .prose .rd-stats,.rd-searching .prose h2.rd-h,.rd-searching .prose ul.th-grid,.rd-searching .prose details.th-all,.rd-searching .rd-new{display:none}
+.post-list>li[hidden]{display:none}
