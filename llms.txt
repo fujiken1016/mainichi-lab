@@ -148,6 +148,14 @@
 - [生命保険料控除の23歳未満の特例：令和8・9年分は一般枠が最高6万円に。共働き・子の年齢と所得の判定表](https://mainichi-lab.com/read/seimei-hoken-ryo-koujo-23sai-miman-tokurei-r8-r9-tomobataraki-hantei-hyo)
 - [生命保険料控除の年末調整と確定申告：控除証明書の使い方と、出し忘れたときの手順（令和8年分）](https://mainichi-lab.com/read/seimei-hoken-ryo-koujo-nenmatsu-chosei-kakutei-shinkoku-wasureta-tetsuzuki-calendar)
 
+## 社会保険料控除（国民年金・国保の節税額・対象・控除証明書と手続き・家族の分を国税庁・日本年金機構の一次資料で整理）
+
+- [社会保険料控除の数字まとめ：国民年金・国保は全額が控除に。節税額・対象・手続き・家族の分（令和8年分）](https://mainichi-lab.com/read/shakai-hoken-ryo-koujo-kokumin-nenkin-kokuho-zengaku-kojo-kazu-ichiran-guide)
+- [社会保険料控除でいくら税金が減る？課税所得別・払った保険料別の所得税と住民税の表（令和8年分）](https://mainichi-lab.com/read/shakai-hoken-ryo-koujo-ikura-modoru-kazei-shotoku-betsu-hoken-ryo-betsu-hyo)
+- [社会保険料控除の対象になる保険料・ならない保険料の判定表（国民年金・国保・年金天引き・民間保険）](https://mainichi-lab.com/read/shakai-hoken-ryo-koujo-taisho-taishogai-kokuho-kokumin-nenkin-hantei-hyo)
+- [国民年金保険料の控除証明書はいつ届く？年末調整と確定申告で社会保険料控除を受ける日付と手順（令和8年分）](https://mainichi-lab.com/read/shakai-hoken-ryo-koujo-nenmatsu-chosei-kakutei-shinkoku-kokumin-nenkin-shomeisho-calendar)
+- [家族の保険料は誰の控除になる？子の国民年金・親の国保・年金天引き・口座振替の判定表（社会保険料控除）](https://mainichi-lab.com/read/shakai-hoken-ryo-koujo-kazoku-no-bun-dare-ga-harau-kojo-hantei-hyo)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
