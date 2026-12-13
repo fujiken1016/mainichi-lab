@@ -49,6 +49,14 @@
 .prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
 .prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
 .prose .tscroll.fit::before{display:none}
+.prose .tscroll.rw4 td,.prose .tscroll.rw4 th[scope=col]{white-space:normal!important}
+.prose .tscroll.rw4 th[scope=row]{min-width:6em;max-width:12em;white-space:normal!important}
+.prose .tscroll.rw4.c3 table{min-width:440px}
+.prose .tscroll.rw4.c4 table{min-width:520px}
+.prose .tscroll.rw4.c5 table{min-width:600px}
+.prose .tscroll.rw4.c6 table{min-width:680px}
+.prose .tscroll.rw4.c7 table{min-width:760px}
+.prose .tscroll.rw4.c8 table{min-width:840px}
 .prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
 /* J1187(K96): 3列以上の文章表は375pxで列が約100pxに潰れ6行に割れる＝1行を1枚のカードにする（手本：マイベストの比較は1商品1カード） */
 @media(max-width:560px){
@@ -197,7 +205,7 @@
       <li>レシートの給油量と金額を確認し、金額を人数で割る</li>
     </ol>
     <p>仮に、300km走って26.5L入り、単価が172円/Lだったとします。給油額は4,558円で、4人なら1人あたり1,139.5円です。走行距離÷給油量で、実燃費は約11.3km/Lと分かります。カタログ燃費が15km/Lの車なら、約25%低かったことになります。</p>
-<div class="tscroll" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：ガソリン代の出し方3つ（※筆者の整理）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">出し方</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">必要なもの</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">ずれやすい点</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">① カタログ燃費で計算</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">距離・カタログ燃費・単価</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">実燃費がカタログより低いと、足りなくなる</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">② 実燃費で計算</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">距離・自分の車の平均燃費・単価</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">燃費を測った条件と、今回の道が違うとずれる</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;vertical-align:top;font-weight:700">③ 満タン法</th><td style="padding:8px 8px 8px 0;vertical-align:top">前後の満タン給油のレシート</td><td style="padding:8px 0 8px 8px;vertical-align:top">同じ給油機で満タンにしないと、給油量がずれる</td></tr></tbody></table></div>
+<div class="tscroll rw4 c3" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：ガソリン代の出し方3つ（※筆者の整理）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">出し方</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">必要なもの</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">ずれやすい点</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">① カタログ燃費で計算</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">距離・カタログ燃費・単価</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">実燃費がカタログより低いと、足りなくなる</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">② 実燃費で計算</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">距離・自分の車の平均燃費・単価</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">燃費を測った条件と、今回の道が違うとずれる</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;vertical-align:top;font-weight:700">③ 満タン法</th><td style="padding:8px 8px 8px 0;vertical-align:top">前後の満タン給油のレシート</td><td style="padding:8px 0 8px 8px;vertical-align:top">同じ給油機で満タンにしないと、給油量がずれる</td></tr></tbody></table></div>
     <p>満タン法で出した給油額は、自作の計算ページ「<a href="https://drive-warikan.mainichi-lab.com/?utm_source=mainichi-lab&amp;utm_medium=read&amp;utm_campaign=gasoline_article" rel="noopener">ドライブわりかん</a>」の「給油額を入れる」に入れると、運転手の扱い別の1人あたりが出ます。レンタカーの満タン返しの金額も、同じように入れられます。</p>
 
     <h2 id="junban">9. 出発前に決める順番</h2>
