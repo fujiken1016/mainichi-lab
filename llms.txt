@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 育児時短就業給付金（2歳未満の子を育てるため所定労働時間を短縮して働いたとき、賃金の10%を目安に出る雇用保険の給付。対象・支給額の計算・申請手続き・支給期間と終了を、厚生労働省のパンフレットとQ＆Aで整理）
+
+- [育児時短就業給付金のまとめ：2026年8月時点の要件、支給額、申請の流れ](https://mainichi-lab.com/read/ikuji-tanjikan-shugyo-kyufukin-r8-gaku-yoken-shinsei-ichiran-guide)
+- [育児時短就業給付金の対象：受給資格、各月の要件、週20時間未満の注意](https://mainichi-lab.com/read/ikuji-tanjikan-shugyo-kyufukin-taisho-jukyu-shikaku-20jikan-miman-hantei-hyo)
+- [育児時短就業給付金の支給額：賃金の10％と上限・下限、計算例と早見表](https://mainichi-lab.com/read/ikuji-tanjikan-shugyo-kyufukin-shikyugaku-10pasento-jogen-kagen-keisan-hayami-hyo)
+- [育児時短就業給付金の申請手続き：ハローワーク、4か月以内、必要書類](https://mainichi-lab.com/read/ikuji-tanjikan-shugyo-kyufukin-shinsei-hello-work-4kagetsu-shorui-nagare-guide)
+- [育児時短就業給付金の支給期間：2歳まで、終了の事由、再度の時短と転職](https://mainichi-lab.com/read/ikuji-tanjikan-shugyo-kyufukin-shikyu-kikan-2sai-shuryo-jiyu-saido-tenshoku-keika-sochi-guide)
+
 ## 高校の授業料支援（高等学校等就学支援金・高校生等奨学給付金。令和8年度の新制度の対象、支給上限額、申請手続き、授業料以外の給付金を、文部科学省の案内で整理）
 
 - [高校の授業料支援（高校無償化）のまとめ：令和8年度の新制度、対象、支給額、申請](https://mainichi-lab.com/read/koukou-shugaku-shienkin-r8-shinseido-shotoku-seigen-teppai-taisho-gaku-moshikomi-kyufukin-ichiran-guide)
