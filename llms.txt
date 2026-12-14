@@ -267,6 +267,14 @@
 - [軽自動車の自動車重量税：車検2年分は6,600円、13年経過は8,200円](https://mainichi-lab.com/read/juryozei-kei-jidosha-zeigaku-2nen-6600en-13nen-18nen-11gatsu-keika-hyo)
 - [自動車重量税の廃車還付と納め方：解体して抹消と同時に申請、残り1か月以上で戻る](https://mainichi-lab.com/read/juryozei-haisha-kanpu-keisan-nofu-shaken-zanzon-1kagetsu-ijo-hyo)
 
+## 個人事業税（事業主控除290万円・税率3〜5%・法定70業種・会社員の副業・納期を都道府県の案内で整理）
+
+- [個人事業税の数字まとめ：事業主控除は290万円、税率は3〜5%、納期は8月と11月](https://mainichi-lab.com/read/jigyozei-kojin-r8-jigyonushi-koujo-290man-zeiritsu-3-4-5percent-8gatsu-11gatsu-kazu-ichiran-guide)
+- [個人事業税の計算式：（所得−290万円）×税率、青色申告特別控除は足し戻す](https://mainichi-lab.com/read/jigyozei-kojin-keisan-shotoku-betsu-zeigaku-290man-aoiro-tokubetsu-koujo-tashi-modoshi-hyo)
+- [個人事業税の対象は法定70業種：一覧と、請負業・不動産貸付業の判定の線](https://mainichi-lab.com/read/jigyozei-kojin-hoteigyoshu-70-gyoshu-ichiran-ukeoi-fudosan-chushajo-kijun-hantei-hyo)
+- [会社員の副業にも個人事業税はかかる？法定業種で所得が290万円を超えるとき](https://mainichi-lab.com/read/jigyozei-fukugyo-kaishain-290man-kaigyo-todoke-zatsu-shotoku-shinkoku-fuyo-hantei-hyo)
+- [個人事業税の納め方：納税通知書は8月に届き、納期は8月と11月、廃業は別に申告](https://mainichi-lab.com/read/jigyozei-nofu-8gatsu-11gatsu-nozeitsuchi-1man-en-ika-genmen-kaigyo-haigyo-tetsuzuki-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
