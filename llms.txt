@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 遺族年金（遺族基礎年金と遺族厚生年金。もらえる人、令和8年度の金額、請求手続き、令和10年4月の見直しを、日本年金機構・厚生労働省の案内と条文で整理）
+
+- [遺族年金のまとめ：遺族基礎年金と遺族厚生年金、もらえる人、金額、手続きと令和10年4月の見直し](https://mainichi-lab.com/read/izoku-nenkin-kiso-kosei-jukyu-yoken-kingaku-tetsuzuki-r10-minaoshi-kazu-ichiran-guide)
+- [遺族年金をもらえる人：死亡した人の要件、遺族の範囲と優先順位、子のない配偶者の判断表](https://mainichi-lab.com/read/izoku-nenkin-taisho-yusen-junni-seikei-iji-850man-ko-no-nai-tsuma-kafu-nenkin-shibo-ichijikin-hantei-hyo)
+- [遺族年金の金額（令和8年度）：遺族基礎847,300円、厚生年金の4分の3、中高齢寡婦加算635,500円](https://mainichi-lab.com/read/izoku-nenkin-kingaku-r8-847300en-ko-no-kasan-3bun-no-4-chukorei-kafu-635500en-keikateki-kafu-65sai-keisan-reidai-hyo)
+- [遺族年金の請求手続き：提出先と書類、5年の時効、失権の届出、未支給年金](https://mainichi-lab.com/read/izoku-nenkin-seikyu-tetsuzuki-koseki-juminhyo-shibo-shindansho-5nen-jiko-shikkenkin-miharai-calendar)
+- [遺族厚生年金の令和10年4月の見直し：5年の有期給付と継続給付、対象になる人とならない人](https://mainichi-lab.com/read/izoku-nenkin-kosei-r10-4gatsu-minaoshi-otto-55sai-yuki-kyufu-5nen-kasan-keizoku-kyufu-ko-no-kasan-hantei-hyo)
+
 ## 障害年金（障害基礎年金と障害厚生年金。受給の3要件、令和8年度の金額、請求手続きと更新、等級と障害手当金を、日本年金機構の案内と条文で整理）
 
 - [障害年金のまとめ：受給の3要件、障害基礎年金と障害厚生年金の違い、金額と手続き](https://mainichi-lab.com/read/shogai-nenkin-kiso-kosei-1kyu-2kyu-3kyu-jukyu-yoken-kingaku-tetsuzuki-kazu-ichiran-guide)
