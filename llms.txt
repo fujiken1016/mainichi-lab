@@ -156,6 +156,15 @@
 - [国民年金保険料の控除証明書はいつ届く？年末調整と確定申告で社会保険料控除を受ける日付と手順（令和8年分）](https://mainichi-lab.com/read/shakai-hoken-ryo-koujo-nenmatsu-chosei-kakutei-shinkoku-kokumin-nenkin-shomeisho-calendar)
 - [家族の保険料は誰の控除になる？子の国民年金・親の国保・年金天引き・口座振替の判定表（社会保険料控除）](https://mainichi-lab.com/read/shakai-hoken-ryo-koujo-kazoku-no-bun-dare-ga-harau-kojo-hantei-hyo)
 
+## 扶養控除（年収136万円・年金172万円の線・控除額と節税額・対象の判定・親の扶養・手続きを国税庁の一次資料で整理）
+
+- [扶養控除の数字まとめ：給与136万円・65歳以上の年金172万円まで。対象・節税額・手続き（令和8年分）](https://mainichi-lab.com/read/fuyo-koujo-r8-136man-kingaku-taisho-tetsuzuki-kazu-ichiran-guide)
+- [扶養控除でいくら税金が減る？区分別・課税所得の帯別の節税額の表（令和8年分）](https://mainichi-lab.com/read/fuyo-koujo-kingaku-setsuzei-ippan-tokutei-rojin-kazei-shotoku-betsu-hyo)
+- [扶養控除の対象になる人の判定表：親族の範囲・生計・年齢（生まれた日の早見表）・国外の親族（令和8年分）](https://mainichi-lab.com/read/fuyo-koujo-taisho-hantei-shinzoku-seikei-nenrei-hayami-hyo)
+- [扶養に入れる年収はいくらまで？給与136万円・年金172万円・バイト・副業・株の判定表（令和8年分）](https://mainichi-lab.com/read/fuyo-koujo-shotoku-yoken-kyuyo-nenkin-baito-fukugyo-shunyu-betsu-hyo)
+- [親を扶養控除に入れる条件：別居・仕送り・兄弟で分担・同居老親等・年金収入・老人ホームの判定表（令和8年分）](https://mainichi-lab.com/read/fuyo-koujo-oya-bekkyo-kyodai-doukyo-rojin-nenkin-hantei-hyo)
+- [扶養控除の手続きはいつ何を出す？扶養控除等申告書・異動申告・確定申告の日付表（令和8年分）](https://mainichi-lab.com/read/fuyo-koujo-nenmatsu-chosei-kakutei-shinkoku-ijo-shinkokusho-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
