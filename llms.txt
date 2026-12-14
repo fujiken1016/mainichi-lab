@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 労災の療養・傷病・介護の給付（労災のけが・病気の治療と、治らないときの傷病補償年金、介護補償給付。療養の給付と費用、治ゆ（症状固定）、アフターケア、通院費、等級ごとの日数、介護の月額と上限、時効を、厚生労働省のパンフレットと条文で整理）
+
+- [労災の療養・傷病・介護の給付：治療費は指定医療機関なら無料、傷病年金は313〜245日分、介護は月額に上限](https://mainichi-lab.com/read/rosai-ryoyo-shobyo-kaigo-hosho-kyufu-muryo-nenkin-313nichi-277nichi-245nichi-kaigo-gaku-tetsuzuki-ichiran-guide)
+- [労災の療養補償給付：指定医療機関なら無料（療養の給付）、それ以外は立て替えて請求（療養の費用）。時効は2年](https://mainichi-lab.com/read/rosai-ryoyo-hosho-kyufu-ryoyo-no-kyufu-ryoyo-no-hiyo-shitei-iryokikan-yoshiki-5go-7go-jiko-2nen-tetsuzuki-hyo)
+- [労災の治ゆ（症状固定）とアフターケア：治療の終わり、通院費の2km要件、はり・きゅう・マッサージの書類](https://mainichi-lab.com/read/rosai-ryoyo-hosho-chiyu-shojo-kotei-aftercare-techo-tsuinhi-2km-hari-kyu-massage-shorui-hantei-hyo)
+- [労災の傷病補償年金：療養1年6か月で治らないとき。第1〜3級は313・277・245日分、休業補償は止まる](https://mainichi-lab.com/read/rosai-shobyo-hosho-nenkin-1nen6kagetsu-1kyu-3kyu-313nichi-277nichi-245nichi-tokubetsu-shikyukin-kyugyo-teishi-hyo)
+- [労災の介護補償給付：常時介護は上限186,050円、随時は92,980円。入院・施設入所中は出ない。時効2年](https://mainichi-lab.com/read/rosai-kaigo-hosho-kyufu-jokyo-kaigo-186050en-90790en-zuiji-92980en-45400en-shisetsu-nyusho-jiko-2nen-seikyu-hyo)
+
 ## 労災の障害・遺族給付（労災で障害が残ったとき、亡くなったときの障害補償給付・遺族補償給付・葬祭料。等級ごとの日数、遺族年金の順位、時効、請求の手続きを、厚生労働省のパンフレットと条文で整理）
 
 - [労災の障害・遺族給付とは：年金と一時金、葬祭料の額と手続き。給付基礎日額の何日分かの早見表](https://mainichi-lab.com/read/rosai-shogai-izoku-hosho-kyufu-nenkin-ichijikin-sosairyo-kingaku-tetsuzuki-kazu-ichiran-guide)
