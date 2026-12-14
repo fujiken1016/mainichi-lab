@@ -210,6 +210,15 @@
 - [雑損控除は住民税にも効く？繰越3年と、災害減免法を選んだときの扱いの表](https://mainichi-lab.com/read/zasson-koujo-juminzei-kurikoshi-3nen-saigai-genmen-sentaku-shinkoku-hyo)
 - [雑損控除の確定申告：り災証明書・領収書・期限と、出し忘れたときの手順（令和8年分）](https://mainichi-lab.com/read/zasson-koujo-kakutei-shinkoku-risai-shomeisho-ryoshusho-kigen-calendar)
 
+## 配偶者控除（令和8年分の控除額・配偶者の所得62万円と給与136万円の線・減る税額・対象の判定・住民税・手続きを国税庁の一次資料で整理）
+
+- [配偶者控除の数字まとめ：控除額・配偶者の所得62万円・給与136万円の線（令和8年分）](https://mainichi-lab.com/read/haigusha-koujo-r8-62man-136man-kingaku-taisho-tetsuzuki-kazu-ichiran-guide)
+- [配偶者控除で減る税額の表：本人の課税所得・税率別の所得税と住民税（令和8年分）](https://mainichi-lab.com/read/haigusha-koujo-herugaku-shotokuzei-juminzei-zeiritsu-kazei-shotoku-betsu-hyo)
+- [配偶者控除の対象になる人・ならない人：内縁・別居・専従者・年の途中の判定表](https://mainichi-lab.com/read/haigusha-koujo-taisho-taishogai-naien-bekkyo-senju-nenchu-hantei-hyo)
+- [配偶者の所得に入る収入・入らない収入：失業給付・育休給付・遺族年金の判定表](https://mainichi-lab.com/read/haigusha-koujo-gokei-shotoku-hairu-hairanai-shitsugyo-ikukyu-izoku-nenkin-hantei-hyo)
+- [配偶者控除は住民税にも効く？令和8年度の58万円と、控除額33万円の表](https://mainichi-lab.com/read/haigusha-koujo-juminzei-r8-nendo-58man-33man-tokubetsu-koujo-hyo)
+- [配偶者控除の手続き：年末調整の申告書・確定申告・出し忘れの直し方（令和8年分）](https://mainichi-lab.com/read/haigusha-koujo-nenmatsu-chosei-kakutei-shinkoku-wasureta-r8-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
