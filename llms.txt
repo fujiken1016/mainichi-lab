@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 後期高齢者の窓口負担（1割・2割・3割の判定・3割の対象外・外来の上限・金融所得と見直しの動きを国と広域連合の案内で整理）
+
+- [後期高齢者の窓口負担の数字まとめ：1割・2割・3割、70〜74歳、外来の上限（令和8年）](https://mainichi-lab.com/read/madoguchi-futan-koki-1wari-2wari-3wari-70-74sai-2wari-haryo-shuryo-22000en-kazu-ichiran-guide)
+- [後期高齢者の窓口負担の判定：課税所得28万円・145万円と、収入200万円・320万円](https://mainichi-lab.com/read/madoguchi-futan-hantei-koki-koreisha-kazeishotoku-28man-145man-nenkin-200man-320man-hyo)
+- [窓口負担3割の対象外：所得210万円以下と、収入383万円・520万円未満の申請](https://mainichi-lab.com/read/madoguchi-futan-3wari-taishogai-210man-kijun-shunyu-383man-520man-shinsei-hyo)
+- [2割負担の外来上限：配慮措置は終了、令和8年8月〜令和9年7月は22,000円](https://mainichi-lab.com/read/madoguchi-futan-haryo-sochi-shuryo-gairai-18000en-22000en-nenkan-jogen-216000en-hyo)
+- [窓口負担のこれから：金融所得の反映は2029年8月予定、見直しは年末までに結論の方針](https://mainichi-lab.com/read/madoguchi-futan-kinyu-shotoku-2029-8gatsu-minaoshi-ronten-r8-matsu-3wari-2wari-taisho-kakudai)
+
 ## 高額介護合算療養費（年額の限度額・計算の順番・合算できないもの・申請の時期と期限を国と自治体の案内で整理）
 
 - [高額介護合算療養費の数字まとめ：年額の上限、8月〜7月の計算、対象外、申請（令和8年）](https://mainichi-lab.com/read/gassan-ryoyohi-r8-nengaku-gendogaku-212man-34man-8gatsu-7gatsu-taishogai-shinsei-kazu-ichiran-guide)
