@@ -192,6 +192,15 @@
 - [地震保険の5年一括払い・月払い・解約・更新で控除はどうなる？年別の判定表](https://mainichi-lab.com/read/jishin-hoken-koujo-5nen-ichijibarai-tsukibarai-kaiyaku-koushin-nenbetsu-hyo)
 - [地震保険料控除の手続きの日付表：控除証明書・年末調整・確定申告・出し忘れ（令和8年分）](https://mainichi-lab.com/read/jishin-hoken-koujo-nenmatsu-chosei-kakutei-shinkoku-shomeisho-wasureta-calendar)
 
+## 寄附金控除（ふるさと納税以外の所得控除・税額控除・認定NPO・政党・住民税・併用と手続きを国税庁・総務省の一次資料で整理）
+
+- [寄附金控除（ふるさと納税以外）の数字まとめ：所得控除・税額控除・住民税（令和8年分）](https://mainichi-lab.com/read/kifukin-koujo-furusato-igai-2000en-40percent-zeigaku-koujo-kazu-ichiran-guide)
+- [寄附金控除の計算表：寄附額別の控除額と総所得金額等40%の上限（令和8年分）](https://mainichi-lab.com/read/kifukin-koujo-keisan-kifugaku-betsu-shotoku-koujo-gendo-40percent-hyo)
+- [寄附金の所得控除と税額控除はどっちが得？税率別・寄附額別の比較表（令和8年分）](https://mainichi-lab.com/read/kifukin-koujo-shotoku-koujo-zeigaku-koujo-dochira-ga-tokuka-zeiritsu-betsu-hyo)
+- [寄附金控除の対象になる寄付・ならない寄付：認定NPO・赤十字・政党・お寺・町内会の判定表](https://mainichi-lab.com/read/kifukin-koujo-taisho-taishogai-nintei-npo-seito-tera-chonaikai-hantei-hyo)
+- [住民税の寄附金税額控除：日赤・共同募金・条例指定の控除率と政党が対象外の表（令和8年分）](https://mainichi-lab.com/read/kifukin-koujo-juminzei-nisseki-kyodobokin-jorei-shitei-seito-taishogai-hyo)
+- [寄附金控除の確定申告：ふるさと納税との併用・ワンストップ無効・必要書類の表（令和8年分）](https://mainichi-lab.com/read/kifukin-koujo-kakutei-shinkoku-furusato-heiyo-onestop-mukou-shorui-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
