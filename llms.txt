@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 自賠責（令和8年11月の保険料改定・車検の法定費用・期限切れの罰則・保険金の限度額を国の資料で整理）
+
+- [自賠責保険料の数字まとめ：令和8年11月から値上げ。自家用乗用は24か月で18,560円](https://mainichi-lab.com/read/jibaiseki-r8-11gatsu-kaitei-12250en-18560en-24kagetsu-kigengire-bassoku-shaken-hoteihiyo-kazu-ichiran-guide)
+- [自賠責保険料の表：令和8年11月の改定。自家用乗用・軽・小型二輪の12・24・25・36・37か月](https://mainichi-lab.com/read/jibaiseki-hokenryo-r8-11gatsu-kaitei-jikayo-joyosha-kei-nirin-24-25-37kagetsu-ritou-okinawa-hyo)
+- [車検の法定費用の合計：自賠責・重量税・検査手数料。1.0t超〜1.5t以下の乗用車は45,010円](https://mainichi-lab.com/read/shaken-hoteihiyo-jibaiseki-juryozei-kensatesuryo-gokei-joyosha-kei-r8-4gatsu-kaitei-reidai-hyo)
+- [自賠責の期限切れ・無保険の罰則：1年以下の拘禁刑か50万円以下の罰金、違反点数6点](https://mainichi-lab.com/read/jibaiseki-kigengire-muhoken-bassoku-1nen-ika-50man-6ten-menkyo-teishi-sticker-20man-50man-hyo)
+- [自賠責保険金の限度額：傷害120万円・死亡3,000万円・後遺障害75万〜4,000万円](https://mainichi-lab.com/read/jibaiseki-hokenkin-gendogaku-shobo-120man-shibo-3000man-koi-shogai-75man-4000man-shiharai-kijun-hyo)
+
 ## 印紙税（領収書・契約書の税額と記載金額・不動産と建設工事の軽減・電子契約と過怠税を国税庁の案内で整理）
 
 - [印紙税の数字まとめ：領収書は5万円未満が非課税、契約書は号ごと、不動産の軽減は令和9年3月まで](https://mainichi-lab.com/read/inshizei-ichiran-r8-ryoshusho-5man-mimon-hikazei-keiyakusho-1go-2go-7go-fudosan-keigen-kazu-ichiran-guide)
