@@ -360,3 +360,7 @@ main:focus{outline:none}
 .rd-st button{font:inherit;color:var(--accent);background:none;border:0;padding:0 4px;min-height:48px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .rd-searching .prose .rd-stats,.rd-searching .prose h2.rd-h,.rd-searching .prose ul.th-grid,.rd-searching .prose details.th-all,.rd-searching .rd-new{display:none}
 .post-list>li[hidden]{display:none}
+/* J1785：記事末尾「ほかの読みもの」＝手本（Yahoo!ニュース 80px サムネ・東洋経済 題名15〜18px/600）に合わせ、サムネを 96×54 に縮めて題名の幅を広げ（207→約227px）、題名は太さ600・行間1.5・balance をやめて行を埋める。構造（左サムネ＋右題名の縦リスト）は不変 */
+.prose nav.related-posts[aria-label="関連記事"] li a.rl{min-height:82px;padding:14px 0 14px 110px}
+.prose nav.related-posts[aria-label="関連記事"] .rt{top:14px;width:96px;height:54px;border-radius:6px}
+.prose nav.related-posts[aria-label="関連記事"] .t{font-size:1rem;font-weight:600;line-height:1.5;text-wrap:pretty}
