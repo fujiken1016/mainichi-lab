@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 労災の障害・遺族給付（労災で障害が残ったとき、亡くなったときの障害補償給付・遺族補償給付・葬祭料。等級ごとの日数、遺族年金の順位、時効、請求の手続きを、厚生労働省のパンフレットと条文で整理）
+
+- [労災の障害・遺族給付とは：年金と一時金、葬祭料の額と手続き。給付基礎日額の何日分かの早見表](https://mainichi-lab.com/read/rosai-shogai-izoku-hosho-kyufu-nenkin-ichijikin-sosairyo-kingaku-tetsuzuki-kazu-ichiran-guide)
+- [労災の障害補償給付の額：第1〜7級は年金（313〜131日分）、第8〜14級は一時金（503〜56日分）](https://mainichi-lab.com/read/rosai-shogai-hosho-kyufu-1kyu-7kyu-nenkin-8kyu-14kyu-ichijikin-nissu-tokubetsu-shikyukin-kingaku-hayami-hyo)
+- [労災の障害補償給付の手続き：治ゆ（症状固定）のあと診断書で請求。時効は5年、前払一時金は2年](https://mainichi-lab.com/read/rosai-shogai-hosho-kyufu-chiyu-shojo-kotei-shindansho-seikyu-jiko-5nen-maebarai-sagaku-ichijikin-tetsuzuki-hyo)
+- [労災の遺族補償年金：遺族が1人なら153日分、4人以上なら245日分。受給資格者と順位の判定表](https://mainichi-lab.com/read/rosai-izoku-hosho-nenkin-153nichi-245nichi-jukyu-shikakusha-junni-wakai-teishi-tenkyu-kazu-betsu-kingaku-hantei-hyo)
+- [労災の遺族補償一時金と葬祭料：一時金は1,000日分、葬祭料は33万円＋30日分。時効は5年と2年](https://mainichi-lab.com/read/rosai-izoku-hosho-ichijikin-1000nichi-sosairyo-33man-30nichi-60nichi-jiko-5nen-2nen-seikyu-shorui-reidai-hyo)
+
 ## 求職者支援制度（雇用保険を受けられない人が無料の職業訓練を受け、条件を満たせば月10万円の給付金をもらえる国の制度。金額・要件・手続き・欠席の扱いを、厚生労働省・ハローワークの案内と条文で整理）
 
 - [求職者支援制度とは：無料の職業訓練と月10万円の給付金。対象・金額・手続き・欠席の扱いの案内](https://mainichi-lab.com/read/kyushokusha-shien-seido-kunren-jukokyufukin-10man-musho-kunren-gaku-yoken-tetsuzuki-kesseki-ichiran-guide)
