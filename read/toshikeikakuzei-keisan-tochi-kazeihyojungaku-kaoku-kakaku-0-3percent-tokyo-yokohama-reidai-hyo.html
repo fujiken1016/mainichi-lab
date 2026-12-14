@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>都市計画税の計算式：土地は課税標準額×税率、家屋は価格×税率（東京都・横浜市の例） | 毎日ラボ</title>
+<meta name="description" content="都市計画税は、土地が課税標準額×税率、家屋が価格×税率。税率は0.3％まで。東京都の設例の全数字（土地22,500円・家屋27,000円）と横浜市の例、筆者の例（300㎡）で計算の順番を整理。">
+<link rel="canonical" href="https://mainichi-lab.com/read/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo">
+<meta property="og:site_name" content="毎日ラボ">
+<meta property="og:title" content="都市計画税の計算式：土地は課税標準額×税率、家屋は価格×税率（東京都・横浜市の例）">
+<meta property="og:description" content="都市計画税の計算式。東京都の設例の全数字・横浜市の例・筆者の例で、土地と家屋の税額を追う。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mainichi-lab.com/read/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo">
+<meta property="og:image" content="https://mainichi-lab.com/read/img/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo/og_own.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mainichi-lab.com/read/img/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo/og_own.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style id="read-visual">
+.tscroll::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
+@media(min-width:640px){.tscroll::before{display:none}}
+.prose .tscroll td,.prose .tscroll th[scope=col]{white-space:nowrap}
+.prose .tscroll th[scope=row]{min-width:12em}
+:root{--shadow-sm:0 1px 2px rgba(23,23,34,.06),0 1px 3px rgba(23,23,34,.10)}
+.prose h1{font-size:1.875rem;line-height:1.4;margin:22px 0 12px}
+.prose>h2{font-size:1.375rem;line-height:1.4;margin:52px 0 12px;padding-top:0}
+.prose>h2::before{content:"";display:block;width:32px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:12px}
+.prose>p{margin-top:1.25rem}
+.prose>h3{font-size:1.1875rem;line-height:1.4;margin:32px 0 8px}
+.prose figure.pic{margin:20px 0 24px}
+.prose figure.pic.top{margin:16px 0 24px}
+.prose figure.pic img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-sm);background:var(--accent-soft)}
+.prose figure.pic figcaption{font-size:.9375rem;line-height:1.85;color:var(--sub);margin-top:8px}
+.prose nav[aria-label="目次"]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 10px;margin:28px 0 8px}
+.prose nav[aria-label="目次"] h2{font-size:1.375rem;line-height:1.4;margin:12px 0 0}
+.prose nav.related-posts ul.post-list{padding-left:0}
+.prose nav.related-posts li a.rl{position:relative;min-height:79px;padding:15px 0 15px 128px}
+.prose nav.related-posts .rt{position:absolute;left:0;top:15px;width:112px;height:63px;border-radius:8px;object-fit:cover}
+@media(prefers-color-scheme:dark){.prose figure.pic img,.prose nav.related-posts .rt{filter:brightness(.88)}}
+.prose h1,.prose h2,.prose h3,.prose p,.prose li,.prose a,.prose figcaption{word-break:auto-phrase}
+.prose h1,.prose h2,.prose h3{text-wrap:balance}
+.prose p,.prose li,.prose td,.prose th,.prose figcaption{text-wrap:pretty}
+.prose th,.prose nav li a{text-wrap:balance}
+@media(min-width:1024px){.prose td{text-wrap:balance}}
+.prose td{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
+.prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
+.prose .tscroll.fit::before{display:none}
+.prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
+/* J1187(K96): 3列以上の文章表は375pxで列が約100pxに潰れ6行に割れる＝1行を1枚のカードにする（手本：マイベストの比較は1商品1カード） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+</style>
+<script type="text/plain" async data-sl-ads="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script src="/consent.js" data-ga="G-XRJ40EFR6C" data-host="(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo/hero_own.webp", "headline": "都市計画税の計算式：土地は課税標準額×税率、家屋は価格×税率（東京都・横浜市の例）", "description": "都市計画税は、土地が課税標準額×税率、家屋が価格×税率。税率は0.3％まで。東京都の設例の全数字（土地22,500円・家屋27,000円）と横浜市の例、筆者の例（300㎡）で計算の順番を整理。", "inLanguage": "ja", "datePublished": "2026-12-14T10:00:00+09:00", "dateModified": "2026-12-14", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about"}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo"}, "url": "https://mainichi-lab.com/read/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo"}</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "都市計画税の計算式：土地は課税標準額×税率、家屋は価格×税率（東京都・横浜市の例）", "item": "https://mainichi-lab.com/read/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo"}]}
+</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><a href="/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-right:8px"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 19l-5-10V3"/><path d="M7.5 15h9"/></svg>毎日ラボ</a></div>
+    <nav class="gnav">
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/" aria-current="page">読みもの</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap prose">
+    <p class="crumb"><a href="/">ホーム</a><span>›</span><a href="/read/">読みもの</a><span>›</span>都市計画税の計算式</p>
+
+    <h1>都市計画税の計算式：土地は課税標準額×税率、家屋は価格×税率（東京都・横浜市の例）</h1>
+    <p class="meta">2026年12月14日 ／ フジケン</p>
+    <script src="/readmeta.js"></script>
+
+<figure class="pic top">
+      <img src="/read/img/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo/hero_own.webp" width="1440" height="520" alt="都市計画税の計算式。土地は課税標準額に税率をかける。税率は0.3％まで" fetchpriority="high">
+      <figcaption>図1：都市計画税の計算式</figcaption>
+    </figure>
+    <p>都市計画税の計算は、固定資産税と同じ価格から始まります。土地は課税標準額に税率をかけ、家屋は価格に税率をかけます。固定資産税と違うのは、税率が0.3％までであることと、住宅用地の特例の割合が1/3と2/3であることです。</p>
+    <p>この記事は、東京都の設例の全数字と、横浜市の計算例、筆者の例で、都市計画税が出る順番を追います。固定資産税との並べ方は<a href="/read/koteishisanzei-keisan-jutakuyochi-tokurei-1-6-1-3-toshikeikakuzei-0-3percent-zeigaku-reidai-hyo">固定資産税の計算式の記事</a>にもあります。</p>
+
+    <nav class="related-posts" aria-label="目次">
+      <details><summary><h2>目次</h2><span class="cnt">9項目</span></summary>
+      <ul>
+        <li><a href="#ketsuron">1. 先に結論</a></li>
+        <li><a href="#shiki">2. 式を並べる</a></li>
+        <li><a href="#tokyo">3. 東京都の設例</a></li>
+        <li><a href="#yokohama">4. 横浜市の例</a></li>
+        <li><a href="#reidai">5. 筆者の例</a></li>
+        <li><a href="#chui">6. 注意</a></li>
+        <li><a href="#mae">前提と確認できなかったこと</a></li>
+        <li><a href="#matome">まとめ</a></li>
+        <li><a href="#shuten">出典</a></li>
+      </ul></details>
+    </nav>
+
+
+    <h2 id="ketsuron">1. 先に結論：土地は課税標準額×税率、家屋は価格×税率</h2>
+    <p><strong>都市計画税は、土地が課税標準額×税率、家屋が固定資産課税台帳の価格×税率で決まります。税率は0.3％までで、東京23区・名古屋市・横浜市・京都市は0.3％です。東京都の設例では、価格4,500万円の土地（小規模住宅用地）の都市計画税が22,500円、価格900万円の家屋が27,000円でした（東京都）。</strong></p>
+    <ul>
+      <li>課税標準額は、土地の価格に住宅用地の特例（1/3または2/3）と負担調整措置を当てはめて出します（東京都・和歌山県）</li>
+      <li>東京23区は、小規模住宅用地の都市計画税を、令和8年度も1/2に軽減しています（東京都）</li>
+      <li>家屋は、課税台帳の価格（課税標準の特例があるときは適用後の額）が課税標準額です（東京都）</li>
+      <li>端数の扱いは、東京都の設例は土地1筆・家屋1個ごとに円未満切捨てで、実際の納付額と一致しないことがあります。横浜市は、区内の全資産の課税標準額を合算して1,000円未満を切り捨てた額に税率をかけ、税額の100円未満を切り捨てると書いています</li>
+    </ul>
+
+    <h2 id="shiki">2. 式を並べる</h2>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：都市計画税の式（令和8年度）（※＝総務省・和歌山県・東京都の案内の要約）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">式</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">出典</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">土地<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="式" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">課税標準額×税率。課税標準額は価格に、住宅用地の特例と負担調整措置を当てはめて出す</td><td data-label="出典" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">総務省・和歌山県・東京都</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">家屋<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="式" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">固定資産課税台帳の価格（課税標準の特例があるときは適用後の額）×税率</td><td data-label="出典" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">東京都</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">税率<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="式" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0.3％まで（条例）。東京23区・名古屋市・横浜市・京都市は0.3％</td><td data-label="出典" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">総務省・各市</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">価格<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="式" style="padding:8px 8px 8px 0;;vertical-align:top">固定資産税と同じ価格</td><td data-label="出典" style="padding:8px 0 8px 8px;;vertical-align:top">和歌山県</td></tr></tbody></table></div>
+    <p>固定資産税と都市計画税は、住宅用地の特例の割合が違う（小規模住宅用地は1/6と1/3）ので、土地の課税標準額も別々に出ます（東京都）。東京都は、課税明細書の見方と税額の出し方をPDFで案内しています。</p>
+
+    <h2 id="tokyo">3. 東京都の設例：土地は22,500円、家屋は27,000円</h2>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表2：東京都の設例の前提（令和8年度・23区内・住宅を新築）（※＝東京都の案内そのまま）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">設例</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">新築<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">令和6年10月に23区内の土地に住宅を新築</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">土地<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">面積150㎡。令和8年度価格45,000,000円。令和7年度の都市計画税の課税標準額14,700,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">家屋<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;;vertical-align:top">床面積100㎡（木造2階建）。令和8年度価格9,000,000円</td></tr></tbody></table></div>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：土地の都市計画税（東京都の設例の全数字）（※＝東京都の案内そのまま）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">順番</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">内容</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">金額・式</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">(1)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">令和8年度価格</td><td data-label="金額・式" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">45,000,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">(2)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">本則課税標準額（小規模住宅用地）</td><td data-label="金額・式" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">15,000,000円（(1)×1/3）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">(3)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">令和7年度の課税標準額</td><td data-label="金額・式" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">14,700,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">(4)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">負担水準</td><td data-label="金額・式" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">98％（(3)÷(2)×100）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">(5)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">負担調整措置の額</td><td data-label="金額・式" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">15,450,000円（(3)＋(2)×5％）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">(6)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">令和8年度の課税標準額</td><td data-label="金額・式" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">15,000,000円（(5)は(2)を上回るので、(2)で止まる）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">(7)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">当初税額</td><td data-label="金額・式" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">45,000円（(6)×0.3％）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">(8)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">小規模住宅用地の軽減</td><td data-label="金額・式" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">22,500円（(7)×1/2・円未満切上げ）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">(9)<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="内容" style="padding:8px 8px 8px 0;;vertical-align:top">都市計画税（土地）</td><td data-label="金額・式" style="padding:8px 0 8px 8px;;vertical-align:top">22,500円（(7)－(8)）</td></tr></tbody></table></div>
+    <figure class="pic">
+      <img src="/read/img/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo/f2.webp" width="1440" height="1321" alt="東京都の設例での土地の都市計画税。本則課税標準額1,500万円、税額45,000円、軽減後22,500円" loading="lazy">
+      <figcaption>図2：土地の都市計画税の順番</figcaption>
+    </figure>
+    <p>表3の(5)は、前年度の課税標準額に本則課税標準額の5％を足した額です。14,700,000円に750,000円を足すと15,450,000円で、本則の15,000,000円を上回るため、(6)は本則で止まります。軽減は、東京都の案内で「円未満切上げ」と書かれています。</p>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：家屋の都市計画税（東京都の設例）（※＝東京都の案内そのまま）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">金額・式</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">令和8年度価格＝課税標準額<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">9,000,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">都市計画税（家屋）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">27,000円（9,000,000円×0.3％）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">（参考）固定資産税（新築住宅の減額前）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">126,000円（9,000,000円×1.4％）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">（参考）固定資産税の新築住宅の減額<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;;vertical-align:top">63,000円（1/2）</td></tr></tbody></table></div>
+    <p>家屋の都市計画税は、新築住宅の減額が入らず、価格9,000,000円×0.3％の27,000円です。固定資産税は、新築住宅の減額で126,000円が63,000円になります（東京都）。減額の仕組みは<a href="/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo">軽減の記事</a>にあります。</p>
+
+    <h2 id="yokohama">4. 横浜市の例：新築住宅の減額は固定資産税だけ</h2>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表5：横浜市の税額計算例（令和8年築・令和9年度・家屋）（※＝横浜市の案内そのまま）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">例1：価格1,040万円・110㎡</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">例2：価格1,330万円・140㎡</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">固定資産税（1.4％）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="例1：価格1,040万円・110㎡" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">145,600円</td><td data-label="例2：価格1,330万円・140㎡" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">186,200円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">都市計画税（0.3％）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="例1：価格1,040万円・110㎡" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">31,200円</td><td data-label="例2：価格1,330万円・140㎡" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">39,900円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">新築住宅の減額（固定資産税のみ）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="例1：価格1,040万円・110㎡" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">72,800円</td><td data-label="例2：価格1,330万円・140㎡" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">79,800円（120㎡÷140㎡を考慮して1/2）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">納める額の合計<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="例1：価格1,040万円・110㎡" style="padding:8px 8px 8px 0;;vertical-align:top">104,000円</td><td data-label="例2：価格1,330万円・140㎡" style="padding:8px 0 8px 8px;;vertical-align:top">146,300円</td></tr></tbody></table></div>
+    <p>横浜市の案内では、この例の新築住宅の減額は固定資産税だけで、「都市計画税は減額されません」と書かれています。ただし横浜市には、令和8年4月1日以降に新築した断熱等級6以上の住宅（申告が要る）の都市計画税を1/2にする制度もあります。この表の例には入っていません（<a href="/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo">軽減の記事</a>）。例2は、床面積が120㎡を超えるので、減額の対象が120㎡相当分に限られています（横浜市）。実際の税額計算は、区内の全ての固定資産の課税標準額を合算し、1,000円未満を切り捨てた額に税率をかけて、税額の100円未満を切り捨てます（横浜市）。</p>
+
+    <h2 id="reidai">5. 筆者の例：300㎡の宅地</h2>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表6：筆者の例（宅地300㎡・価格9,000万円・住宅1戸・床面積120㎡の家屋）（※＝筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">計算</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">税額</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">小規模住宅用地の部分（200㎡）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">価格6,000万円×1/3＝2,000万円。×0.3％</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">60,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">一般住宅用地の部分（100㎡）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">価格3,000万円×2/3＝2,000万円。×0.3％</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">60,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">都市計画税（土地・東京23区以外）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">課税標準額の合計4,000万円×0.3％</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">120,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">東京23区の場合<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">小規模部分60,000円を1/2にして30,000円。一般部分60,000円と合計</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">90,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">（参考）固定資産税（土地）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">小規模6,000万円×1/6＋一般3,000万円×1/3＝2,000万円。×1.4％</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">280,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">（参考）住宅用地でない土地<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;;vertical-align:top">課税標準額に価格の70％という上限がある（商業地等・東京都）。この表の計算は使えない</td><td data-label="税額" style="padding:8px 0 8px 8px;;vertical-align:top">別の計算</td></tr></tbody></table></div>
+    <figure class="pic">
+      <img src="/read/img/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo/f3.webp" width="1440" height="853" alt="筆者の例。価格9,000万円の宅地300㎡の都市計画税。東京23区以外は120,000円、東京23区は90,000円、0.25％の市は100,000円" loading="lazy">
+      <figcaption>図3：筆者の例の税額</figcaption>
+    </figure>
+    <p>表6は筆者の計算です。小規模住宅用地は住宅1戸につき200㎡までなので、300㎡のうち200㎡が小規模、100㎡が一般です。課税標準額は、小規模が6,000万円×1/3＝2,000万円、一般が3,000万円×2/3＝2,000万円で、合計4,000万円です。土地の価格が負担調整の途中でないこと（課税標準額が本則に達していること）を前提にしています。</p>
+    <p>東京23区以外では、4,000万円×0.3％で120,000円です。東京23区は、小規模部分60,000円を1/2にして30,000円、一般部分60,000円と合わせて90,000円です。同じ宅地で住宅がなく住宅用地の特例が使えないと、商業地等として、負担水準に応じた別の計算になります（課税標準額は価格の70％が法定上限・東京都）。この表の計算は使えません。特例が外れる場面は、<a href="/read/koteishisanzei-keisan-jutakuyochi-tokurei-1-6-1-3-toshikeikakuzei-0-3percent-zeigaku-reidai-hyo">固定資産税の計算式の記事</a>の表にあります。</p>
+
+    <h2 id="chui">6. 計算するときの注意</h2>
+    <ul>
+      <li>税率は条例で決まります。東京23区・名古屋市・横浜市・京都市は0.3％でしたが、藤沢市は0.25％です（<a href="/read/toshikeikakuzei-kuiki-shigaikuiki-chosei-kuiki-hikazei-zeiritsu-0-3-0-25-639dantai-hyo">課税される場所の記事</a>）</li>
+      <li>負担調整措置は、固定資産税と同様に行われます（和歌山県）。負担水準は、前年度の課税標準額÷当該年度の評価額×100で、住宅用地は特例を掛けた額で比べます</li>
+      <li>課税明細書と納税通知書に載る課税標準額・税額で、自分の計算と突き合わせられます。載せ方は市町村で違うので、案内で確かめてください</li>
+      <li>免税点未満なら、都市計画税はかかりません（<a href="/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo">免税点と納め方の記事</a>）</li>
+    </ul>
+
+        <h2 id="mae">前提と、確認できなかったこと</h2>
+    <ul>
+      <li>この記事の制度は、令和8年度（2026年度）を前提に、総務省・東京都・名古屋市・横浜市などの案内（2026年12月14日時点）で整理しています。都市計画税は市町村が条例で課す税で、課税するかどうか・税率・納期は市町村で違います。東京23区は都が都税として課税します（総務省・東京都）</li>
+      <li>この記事で計算の手順を確認したのは東京都と横浜市の案内です。ほかの市町村の端数処理は確認していません</li>
+      <li>計算例は、東京都と横浜市の案内にある例を除いて筆者の計算です。固定資産税の評価額や課税標準額は、毎年届く課税明細書で確かめてください。この記事は制度の整理で、税額や軽減の可否を判断するものではありません。判断は、物件がある市町村（東京23区は都税事務所）が行います</li>
+      <li>確認できなかったこと：線引きのない都市計画区域などでの課税の扱い、都市計画税を課していない市町村の一覧、令和9年度以後の評価替えの結果、令和9年度以後の東京23区の小規模住宅用地の軽減の扱い（東京都の案内は令和8年度まで）</li>
+      <li>このほか確認できなかったこと：東京都の条例減額（前年度の税額の1.1倍を超える分の減額）が令和9年度以後も続くか</li>
+    </ul>
+
+    <h2 id="matome">まとめ</h2>
+    <ul>
+      <li>都市計画税は、土地が課税標準額×税率、家屋が価格×税率。税率は0.3％まで</li>
+      <li>東京都の設例は、土地（小規模住宅用地）が価格4,500万円で22,500円、家屋が価格900万円で27,000円</li>
+      <li>横浜市の新築住宅の減額の計算例では、減額されるのは固定資産税だけ（都市計画税は別の制度）</li>
+      <li>筆者の例（300㎡・9,000万円）は、東京23区以外が120,000円、東京23区が90,000円</li>
+    </ul>
+    <p>次の1アクションは、課税明細書の都市計画税の課税標準額に、自分の市町村の税率をかけて、納税通知書の額と合うかを確かめることです。数字の入口は、<a href="/read/toshikeikakuzei-jogen-0-3percent-shigaikuiki-jutakuyochi-1-3-2-3-menzeiten-kazu-ichiran-guide">都市計画税の数字まとめ</a>にあります。</p>
+
+    <h2 id="shuten">出典（総務省・自治体の資料）</h2>
+    <ul>
+      <li>総務省「やさしい地方税：都市計画税」（https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/150790_16.html ／2026年12月14日に確認。目的・課税団体639団体・納税義務者・制限税率0.3％）</li>
+      <li>東京都主税局「固定資産税・都市計画税（土地・家屋）」（https://www.tax.metro.tokyo.lg.jp/kazei/real_estate/kotei_tosi ／2026年12月14日に確認。都市計画税の概要・23区内の1/2軽減・計算例・免税点・納期）</li>
+      <li>和歌山県「都市計画税」（https://www.pref.wakayama.lg.jp/prefg/010500/shichousonzei/toshikeikaku.html ／2026年12月14日に確認。納める人・納める額・負担調整・免税点）</li>
+      <li>横浜市「新築住宅に係る固定資産税の減額制度」（https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/zeikin/y-shizei/koteishisan-toshikeikakuzei/koteishisan-toshikeikakuzei-shosai/kaoku-genmen/shinchikugengaku.html ／最終更新日2026年12月3日・2026年12月14日に確認。税額計算例・都市計画税は減額されない）</li>
+      <li>横浜市「新築高断熱住宅に係る都市計画税の減額」（https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/zeikin/y-shizei/koteishisan-toshikeikakuzei/koteishisan-toshikeikakuzei-shosai/kaoku-genmen/koudannetsu.html ／最終更新日2026年10月21日・2026年12月14日に確認。要件・減額期間・申告）</li>
+      <li>名古屋市「都市計画税」（https://www.city.nagoya.jp/kurashi/zeikin/1037356/1011931/1011964.html ／更新日2026年4月1日・2026年12月14日に確認。納税義務者・住宅用地特例率・併用住宅の率）</li>
+      <li>藤沢市「令和8年度 市税のあらまし」の固定資産税・都市計画税（https://www.city.fujisawa.kanagawa.jp/documents/16423/20260611113239.pdf ／2026年12月14日に確認。都市計画税の税率0.25％）</li>
+    </ul>
+    <p>制度の細部は変わることがあります。詳しくは、物件がある市町村（東京23区は都税事務所）の最新の案内で確かめてください。</p>
+
+    <nav class="related-posts" aria-label="関連記事">
+      <h2>ほかの読みもの</h2>
+    <ul class="post-list">
+      <li><a class="rl" href="/read/toshikeikakuzei-jogen-0-3percent-shigaikuiki-jutakuyochi-1-3-2-3-menzeiten-kazu-ichiran-guide"><img class="rt" src="/read/img/toshikeikakuzei-jogen-0-3percent-shigaikuiki-jutakuyochi-1-3-2-3-menzeiten-kazu-ichiran-guide/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">都市計画税の数字まとめ：税率は0.3％まで、原則市街化区域内、住宅用地は1/3と2/3</span><span class="m">2026年12月14日</span></a></li>
+      <li><a class="rl" href="/read/toshikeikakuzei-kuiki-shigaikuiki-chosei-kuiki-hikazei-zeiritsu-0-3-0-25-639dantai-hyo"><img class="rt" src="/read/img/toshikeikakuzei-kuiki-shigaikuiki-chosei-kuiki-hikazei-zeiritsu-0-3-0-25-639dantai-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">都市計画税がかかる場所：原則市街化区域内。税率は0.3％まで、藤沢市は0.25％</span><span class="m">2026年12月14日</span></a></li>
+      <li><a class="rl" href="/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo"><img class="rt" src="/read/img/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額</span><span class="m">2026年12月14日</span></a></li>
+      <li><a class="rl" href="/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo"><img class="rt" src="/read/img/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月</span><span class="m">2026年12月14日</span></a></li>
+      <li><a class="rl" href="/read/koteishisanzei-keisan-jutakuyochi-tokurei-1-6-1-3-toshikeikakuzei-0-3percent-zeigaku-reidai-hyo"><img class="rt" src="/read/img/koteishisanzei-keisan-jutakuyochi-tokurei-1-6-1-3-toshikeikakuzei-0-3percent-zeigaku-reidai-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">固定資産税の計算式：住宅用地の特例は1/6と1/3、都市計画税も表で</span><span class="m">2026年12月14日</span></a></li>
+    </ul>
+    </nav>
+
+    
+
+    <p class="updated">2026年12月14日公開</p>
+    <a class="back" href="/read/">← 読みもの一覧へ</a>
+  </div>
+</main>
+
+<!-- trust:v1 --><aside class="trust-box" aria-label="このページの確かめ方と運営者" style="max-width:720px;width:calc(100% - 32px);margin:28px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.4);border-radius:12px;font-size:15px;line-height:1.8;text-align:left;box-sizing:border-box;color:inherit"><p style="margin:0 0 6px;font-weight:700">このページの確かめ方と運営者</p><p style="margin:0 0 6px"><b>確かめ方：</b>制度・法令・料金・ルールなどの事実は、公的機関や公式の資料で確かめ、確かめた日付と出典を本文または記事末尾に載せています。運営者が計算・集計・測定した数字は、そう分かるように書いています。確認できなかった点は断定しません。</p><p style="margin:0 0 4px"><b>運営者：</b>フジケン（個人事業主）</p><p style="margin:0"><a href="/about#policy" style="display:inline-block;min-height:48px;line-height:48px;color:inherit;text-decoration:underline">制作・検証ポリシーを見る</a></p></aside><!-- /trust:v1 -->
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-12-14">2026年12月14日</time>　最終更新：<time datetime="2026-12-14">2026年12月14日</time></p>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/disclaimer">免責事項</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+    <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
+  </div>
+</footer>
+<!-- wp7:v1 --><script src="/table-num.js?v=20261204" data-tabular="0" defer></script><!-- /wp7:v1 --></body>
+</html>

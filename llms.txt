@@ -283,6 +283,14 @@
 - [固定資産税の納期と納税通知書：第1期は東京23区が6月、横浜市・大阪市が4月](https://mainichi-lab.com/read/koteishisanzei-nouki-tsuchisho-tokyo23ku-6gatsu-yokohama-osaka-4gatsu-todokanai-baibai-hiwari-calendar)
 - [固定資産税の評価額と課税標準額の違い：評価替え、縦覧、不服の申出](https://mainichi-lab.com/read/koteishisanzei-hyokagaku-kazeihyojungaku-chigai-hyokagae-juran-fufuku-moushide-menzeiten-hyo)
 
+## 都市計画税（課税される場所・税率・計算式・住宅用地と新築の軽減・免税点と納め方を総務省・自治体の案内で整理）
+
+- [都市計画税の数字まとめ：税率は0.3％まで、原則市街化区域内、住宅用地は1/3と2/3](https://mainichi-lab.com/read/toshikeikakuzei-jogen-0-3percent-shigaikuiki-jutakuyochi-1-3-2-3-menzeiten-kazu-ichiran-guide)
+- [都市計画税がかかる場所：原則市街化区域内。税率は0.3％まで、藤沢市は0.25％](https://mainichi-lab.com/read/toshikeikakuzei-kuiki-shigaikuiki-chosei-kuiki-hikazei-zeiritsu-0-3-0-25-639dantai-hyo)
+- [都市計画税の計算式：土地は課税標準額×税率、家屋は価格×税率（東京都・横浜市の例）](https://mainichi-lab.com/read/toshikeikakuzei-keisan-tochi-kazeihyojungaku-kaoku-kakaku-0-3percent-tokyo-yokohama-reidai-hyo)
+- [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
+- [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
+
 ## 登録免許税（売買・住宅用家屋の軽減・抵当権・相続と贈与の税率と免税を国税庁・法務局の案内で整理）
 
 - [登録免許税の数字まとめ：売買2％（土地は1.5％）、住宅用の建物は0.3％に軽減、相続は0.4％](https://mainichi-lab.com/read/toroku-menkyozei-baibai-2percent-tochi-1-5percent-jutaku-keigen-sozoku-0-4percent-kazu-ichiran-guide)
