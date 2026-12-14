@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 子どもの医療費の国の助成（小児慢性特定疾病と育成医療の自己負担・上限額・所得区分・手続きを、児童福祉法・厚生労働省・自治体の案内で整理）
+
+- [小児慢性特定疾病と育成医療のちがい：負担は2割と1割、月の上限は0円〜20,000円](https://mainichi-lab.com/read/shoman-ikusei-kodomo-iryohi-josei-2seido-hikaku-2wari-1wari-jogen-0en-20000en-taisho-shotoku-tetsuzuki-ichiran-guide)
+- [小児慢性特定疾病の医療費助成：2割負担で月の上限は1,250円〜15,000円、重症は最大10,000円](https://mainichi-lab.com/read/shoman-ikusei-shoni-manseitokutei-shippei-jikofutan-2wari-jogen-1250en-15000en-jusho-10000en-jinko-kokyuki-500en-hyo)
+- [育成医療は18歳未満の手術などが1割負担。月の上限2,500円〜10,000円、所得割23.5万円以上は対象外](https://mainichi-lab.com/read/shoman-ikusei-ikusei-iryo-18sai-miman-jikofutan-1wari-jogen-2500en-20000en-shotokuwari-23man5000en-taisho-hyo)
+- [小児慢性特定疾病と育成医療の所得区分：所得割は7.1万・25.1万円と3.3万・23.5万円で分かれる](https://mainichi-lab.com/read/shoman-ikusei-shotoku-kubun-hantei-shotokuwari-33000en-71000en-235000en-251000en-nenshu-82man6500en-setai-hoken-hyo)
+- [小児慢性特定疾病と育成医療の手続き：医療意見書は指定医、育成医療は治療の前に申請。受給者証の期限は自治体で違う](https://mainichi-lab.com/read/shoman-ikusei-tetsuzuki-iryo-ikensho-shiteii-ikusei-chiryo-mae-shinsei-juryosha-sho-yuko-kigen-jichitai-hyo)
+
 ## 障害のある子や人への国の手当（特別児童扶養手当・障害児福祉手当・特別障害者手当の月額・所得制限・対象・手続きを、法律・厚生労働省・市区町村の案内で整理）
 
 - [障害のある子や人への国の手当3つ：月58,450円・16,560円・30,450円と、年齢・所得制限・支払月](https://mainichi-lab.com/read/shogai-teate-3shurui-tokubetsu-jido-fuyo-shogaiji-fukushi-tokubetsu-shogaisha-r8-58450en-16560en-30450en-ichiran-guide)
