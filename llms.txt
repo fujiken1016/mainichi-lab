@@ -165,6 +165,15 @@
 - [親を扶養控除に入れる条件：別居・仕送り・兄弟で分担・同居老親等・年金収入・老人ホームの判定表（令和8年分）](https://mainichi-lab.com/read/fuyo-koujo-oya-bekkyo-kyodai-doukyo-rojin-nenkin-hantei-hyo)
 - [扶養控除の手続きはいつ何を出す？扶養控除等申告書・異動申告・確定申告の日付表（令和8年分）](https://mainichi-lab.com/read/fuyo-koujo-nenmatsu-chosei-kakutei-shinkoku-ijo-shinkokusho-calendar)
 
+## ひとり親控除・寡婦控除（35万円と27万円・所得制限・節税額・事実婚の扱い・手続きを国税庁の一次資料で整理）
+
+- [ひとり親控除35万円・寡婦控除27万円の数字まとめ：対象・所得500万円・子の所得（令和8年分）](https://mainichi-lab.com/read/hitorioya-kafu-koujo-r8-35man-27man-kingaku-taisho-tetsuzuki-kazu-ichiran-guide)
+- [ひとり親控除・寡婦控除でいくら税金が減る？課税所得の帯別の節税額の表（令和8年分）](https://mainichi-lab.com/read/hitorioya-kafu-koujo-setsuzei-ikura-modoru-kazei-shotoku-betsu-hyo)
+- [ひとり親控除と寡婦控除はどちらに当たる？離婚・死別・未婚・子の有無の判定表（令和8年分）](https://mainichi-lab.com/read/hitorioya-kafu-koujo-dochira-hantei-rikon-shibetsu-mikon-ko-no-umu-hayami-hyo)
+- [ひとり親控除の所得制限：本人は給与の年収677万7,778円・子は136万円までの判定表（令和8年分）](https://mainichi-lab.com/read/hitorioya-kafu-koujo-shotoku-seigen-honnin-500man-ko-62man-kyuyo-nenshu-hyo)
+- [ひとり親控除の事実婚・住民票の未届・元夫が扶養に入れた子・別居の判定表（令和8年分）](https://mainichi-lab.com/read/hitorioya-kafu-koujo-jijitsukon-mitodoke-juminhyo-motootto-fuyo-bekkyo-hantei-hyo)
+- [ひとり親控除・寡婦控除の手続きの日付表：年末調整・確定申告・出し忘れ・令和9年分の38万円](https://mainichi-lab.com/read/hitorioya-kafu-koujo-nenmatsu-chosei-kakutei-shinkoku-wasureta-r9-38man-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
