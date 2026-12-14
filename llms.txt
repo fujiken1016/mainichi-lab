@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 高額療養費の使い方（世帯合算・70歳以上の外来と世帯・認定証とマイナ保険証・申請の時期と対象外を協会けんぽ・厚労省・新宿区の案内で整理）
+
+- [高額療養費の手続きまとめ：世帯合算21,000円・70歳以上（一般）の外来22,000円・申請は2年（新宿区）](https://mainichi-lab.com/read/kogaku-ryoyohi-tetsuzuki-setai-gassan-21000en-70sai-gairai-22000en-ninteisho-maina-hokensho-shinsei-2nen-kazu-ichiran-guide)
+- [高額療養費の世帯合算：70歳未満は21,000円以上だけ。医療機関ごとの数え方と、多数回該当の数え方](https://mainichi-lab.com/read/kogaku-ryoyohi-setai-gassan-70sai-miman-21000en-iryokikan-betsu-tasukai-kazoekata-reidai-hyo)
+- [70歳以上の高額療養費（一般）：外来は月22,000円・年216,000円、世帯は61,500円](https://mainichi-lab.com/read/kogaku-ryoyohi-70sai-ijo-gairai-22000en-nenkan-216000en-setai-61500en-ippan-gaira-a-b-keisan-reidai-hyo)
+- [限度額適用認定証とマイナ保険証：事前申請が要らない場合と、まだ要る場合](https://mainichi-lab.com/read/kogaku-ryoyohi-gendogaku-tekiyo-ninteisho-maina-hokensho-fuyo-teishotoku-genkai-90nichi-hantei-hyo)
+- [高額療養費の申請：期限は翌月1日から2年（新宿区の案内）。入金の時期と対象外の費用](https://mainichi-lab.com/read/kogaku-ryoyohi-shinsei-2nen-3kagetsu-jido-furikomi-taishogai-shokuji-sagaku-bed-sentin-iryo-reidai-hyo)
+
 ## 後期高齢者の窓口負担（1割・2割・3割の判定・3割の対象外・外来の上限・金融所得と見直しの動きを国と広域連合の案内で整理）
 
 - [後期高齢者の窓口負担の数字まとめ：1割・2割・3割、70〜74歳、外来の上限（令和8年）](https://mainichi-lab.com/read/madoguchi-futan-koki-1wari-2wari-3wari-70-74sai-2wari-haryo-shuryo-22000en-kazu-ichiran-guide)
