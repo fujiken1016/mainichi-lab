@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 労災保険の休業補償（休業4日目から給付基礎日額の80%、対象、請求の手続き、健康保険・傷病手当金との違いを、厚生労働省と協会けんぽの案内で整理）
+
+- [労災保険の休業補償とは：休業4日目から給付基礎日額の80%。対象・金額・手続き・健康保険との違い](https://mainichi-lab.com/read/rosai-kyugyo-hosho-4nichime-80pasento-gyomu-tsukin-saigai-kingaku-taisho-tetsuzuki-kenko-hoken-chigai-ichiran-guide)
+- [労災の休業補償の金額：給付基礎日額の60%に特別支給金20%、休業の最初の3日は会社が6割](https://mainichi-lab.com/read/rosai-kyugyo-hosho-kyufu-kingaku-kyufu-kiso-nichigaku-60pasento-tokubetsu-shikyukin-20pasento-taiki-3nichi-jigyonushi-6wari-keisan-reidai-hyo)
+- [労災保険の休業補償の対象：仕事中と通勤中のけが、パート・アルバイトも、会社が未加入でも](https://mainichi-lab.com/read/rosai-kyugyo-hosho-kyufu-taisho-gyomu-saigai-tsukin-saigai-itsudatsu-chudan-part-arubaito-kaisha-minyukai-hantei-hyo)
+- [労災の休業補償の手続き：請求書は様式第8号、会社と医師の証明、時効は賃金を受けない日の翌日から2年](https://mainichi-lab.com/read/rosai-kyugyo-hosho-kyufu-tetsuzuki-yoshiki-8go-16go-6-jigyonushi-shomei-ishi-shomei-jiko-2nen-daisansha-koi-todokede-ichiran-hyo)
+- [労災と傷病手当金・健康保険の違い：仕事中・通勤中のけがに健康保険は使えず、傷病手当金も対象外](https://mainichi-lab.com/read/rosai-kyugyo-hosho-kyufu-kenko-hoken-tsukaenai-shobyo-teatekin-taishogai-sagaku-henno-jibaiseki-chosei-hikaku-hyo)
+
 ## ひとり親家庭等の医療費助成（窓口の払い方の5つの型、対象、所得制限、申請と更新を、東京都と8つの自治体の案内で整理）
 
 - [ひとり親家庭等医療費助成とは：払い方は自治体ごとに5つの型。対象・所得制限・手続きも](https://mainichi-lab.com/read/hitorioya-iryohi-josei-maruoya-jichitai-betsu-5gata-hikaku-1wari-500en-3bunno2-zengaku-shotoku-seigen-18sai-tetsuzuki-ichiran-guide)
