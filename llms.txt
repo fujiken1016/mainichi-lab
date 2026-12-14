@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 寡婦年金と死亡一時金（国民年金の第1号被保険者だけの給付。寡婦年金の要件と金額、死亡一時金の月数別の額、どちらか一方を選ぶ考え方、請求手続きと時効を、日本年金機構の案内と国民年金法で整理）
+
+- [寡婦年金と死亡一時金のまとめ：国民年金だけの給付、2026年度の額と選び方](https://mainichi-lab.com/read/kafu-nenkin-shibo-ichijikin-kokumin-nenkin-dokuji-kyufu-yoken-gaku-sentaku-ichiran-guide)
+- [寡婦年金の要件と金額：婚姻10年・保険料10年、60歳から65歳まで](https://mainichi-lab.com/read/kafu-nenkin-10nen-konin-60sai-65sai-3bun-no-4-kingaku-yoken-hantei-hyo)
+- [死亡一時金の金額早見表：36月以上、12万円から32万円、付加の加算](https://mainichi-lab.com/read/shibo-ichijikin-36tsuki-120000en-320000en-fuka-8500en-kingaku-hayami-hyo)
+- [寡婦年金と死亡一時金の選び方：どちらか一方、遺族基礎年金との関係](https://mainichi-lab.com/read/kafu-nenkin-shibo-ichijikin-sentaku-iji-kiso-nenkin-heikyu-hantei-hyo)
+- [寡婦年金・死亡一時金の請求手続き：市区町村の窓口、必要書類、時効](https://mainichi-lab.com/read/kafu-nenkin-shibo-ichijikin-seikyu-shiyakusho-shorui-jiko-2nen-5nen-calendar)
+
 ## 育児時短就業給付金（2歳未満の子を育てるため所定労働時間を短縮して働いたとき、賃金の10%を目安に出る雇用保険の給付。対象・支給額の計算・申請手続き・支給期間と終了を、厚生労働省のパンフレットとQ＆Aで整理）
 
 - [育児時短就業給付金のまとめ：2026年8月時点の要件、支給額、申請の流れ](https://mainichi-lab.com/read/ikuji-tanjikan-shugyo-kyufukin-r8-gaku-yoken-shinsei-ichiran-guide)
