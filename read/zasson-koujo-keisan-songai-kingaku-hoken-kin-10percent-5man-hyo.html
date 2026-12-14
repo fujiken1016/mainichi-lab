@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>雑損控除の計算表：損害額・保険金・総所得金額等の10%から控除額を出す（令和8年分） | 毎日ラボ</title>
+<meta name="description" content="雑損控除の控除額は、（損害金額＋災害等関連支出−保険金等）−総所得金額等の10%と、（災害関連支出−保険金等）−5万円のうち多いほう（国税庁）。5つの例で式を動かし、保険金の引き方まで令和8年分の表で確かめる。">
+<link rel="canonical" href="https://mainichi-lab.com/read/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo">
+<meta property="og:site_name" content="毎日ラボ">
+<meta property="og:title" content="雑損控除の計算表：損害額・保険金・総所得金額等の10%から控除額を出す（令和8年分）">
+<meta property="og:description" content="雑損控除の計算を表で整理。式①と式②、足切り10%、保険金の引き順（令和8年分）。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mainichi-lab.com/read/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo">
+<meta property="og:image" content="https://mainichi-lab.com/read/img/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo/og_own.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mainichi-lab.com/read/img/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo/og_own.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style id="read-visual">
+.tscroll::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
+@media(min-width:640px){.tscroll::before{display:none}}
+.prose .tscroll td,.prose .tscroll th[scope=col]{white-space:nowrap}
+.prose .tscroll th[scope=row]{min-width:12em}
+:root{--shadow-sm:0 1px 2px rgba(23,23,34,.06),0 1px 3px rgba(23,23,34,.10)}
+.prose h1{font-size:1.875rem;line-height:1.4;margin:22px 0 12px}
+.prose>h2{font-size:1.375rem;line-height:1.4;margin:52px 0 12px;padding-top:0}
+.prose>h2::before{content:"";display:block;width:32px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:12px}
+.prose>p{margin-top:1.25rem}
+.prose>h3{font-size:1.1875rem;line-height:1.4;margin:32px 0 8px}
+.prose figure.pic{margin:20px 0 24px}
+.prose figure.pic.top{margin:16px 0 24px}
+.prose figure.pic img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-sm);background:var(--accent-soft)}
+.prose figure.pic figcaption{font-size:.9375rem;line-height:1.85;color:var(--sub);margin-top:8px}
+.prose nav[aria-label="目次"]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 10px;margin:28px 0 8px}
+.prose nav[aria-label="目次"] h2{font-size:1.375rem;line-height:1.4;margin:12px 0 0}
+.prose nav.related-posts ul.post-list{padding-left:0}
+.prose nav.related-posts li a.rl{position:relative;min-height:79px;padding:15px 0 15px 128px}
+.prose nav.related-posts .rt{position:absolute;left:0;top:15px;width:112px;height:63px;border-radius:8px;object-fit:cover}
+@media(prefers-color-scheme:dark){.prose figure.pic img,.prose nav.related-posts .rt{filter:brightness(.88)}}
+.prose h1,.prose h2,.prose h3,.prose p,.prose li,.prose a,.prose figcaption{word-break:auto-phrase}
+.prose h1,.prose h2,.prose h3{text-wrap:balance}
+.prose p,.prose li,.prose td,.prose th,.prose figcaption{text-wrap:pretty}
+.prose th,.prose nav li a{text-wrap:balance}
+@media(min-width:1024px){.prose td{text-wrap:balance}}
+.prose td{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
+.prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
+.prose .tscroll.fit::before{display:none}
+.prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
+/* J1187(K96): 3列以上の文章表は375pxで列が約100pxに潰れ6行に割れる＝1行を1枚のカードにする（手本：マイベストの比較は1商品1カード） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+</style>
+<script type="text/plain" async data-sl-ads="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script src="/consent.js" data-ga="G-XRJ40EFR6C" data-host="(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo/hero_own.webp", "headline": "雑損控除の計算表：損害額・保険金・総所得金額等の10%から控除額を出す（令和8年分）", "description": "雑損控除の控除額は、（損害金額＋災害等関連支出−保険金等）−総所得金額等の10%と、（災害関連支出−保険金等）−5万円のうち多いほう（国税庁）。5つの例で式を動かし、保険金の引き方まで令和8年分の表で確かめる。", "inLanguage": "ja", "datePublished": "2026-12-14T10:00:00+09:00", "dateModified": "2026-12-14", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about"}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo"}, "url": "https://mainichi-lab.com/read/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo"}</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "雑損控除の計算表：損害額・保険金・総所得金額等の10%から控除額を出す（令和8年分）", "item": "https://mainichi-lab.com/read/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo"}]}
+</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><a href="/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-right:8px"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 19l-5-10V3"/><path d="M7.5 15h9"/></svg>毎日ラボ</a></div>
+    <nav class="gnav">
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/" aria-current="page">読みもの</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap prose">
+    <p class="crumb"><a href="/">ホーム</a><span>›</span><a href="/read/">読みもの</a><span>›</span>雑損控除の計算表</p>
+
+    <h1>雑損控除の計算表：損害額・保険金・総所得金額等の10%から控除額を出す（令和8年分）</h1>
+    <p class="meta">2026年12月14日 ／ フジケン</p>
+    <script src="/readmeta.js"></script>
+
+<figure class="pic top">
+      <img src="/read/img/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo/hero_own.webp" width="1440" height="1207" alt="雑損控除の控除額は、式1（損害金額＋災害等関連支出−保険金等−総所得金額等の10%）と式2（災害関連支出−保険金等−5万円）のうち多いほう" fetchpriority="high">
+      <figcaption>図1：雑損控除の2つの式</figcaption>
+    </figure>
+    <p>災害や盗難で損害を受けたとき、確定申告で使える雑損控除は、式が2つあって、多いほうが控除額になります。足切りのように「総所得金額等の10%」を引く式と、撤去費用から5万円を引く式です。</p>
+    <p>ここでは、5つの例で式を動かして、保険金の引き方まで表で確かめます。数字は令和8年分の国税庁の案内で、筆者が計算しました。</p>
+
+    <nav class="related-posts" aria-label="目次">
+      <details><summary><h2>目次</h2><span class="cnt">9項目</span></summary>
+      <ul>
+        <li><a href="#ketsuron">1. 先に結論</a></li>
+        <li><a href="#ashikiri">2. 式①の足切り</a></li>
+        <li><a href="#rei">3. 5つの例で動かす</a></li>
+        <li><a href="#hoken">4. 保険金は先に損害から引く</a></li>
+        <li><a href="#songai">5. 損害金額の出し方</a></li>
+        <li><a href="#gimon">6. よくある疑問</a></li>
+        <li><a href="#mae">前提と確認できなかったこと</a></li>
+        <li><a href="#matome">まとめ</a></li>
+        <li><a href="#shuten">出典</a></li>
+      </ul></details>
+    </nav>
+
+
+    <h2 id="ketsuron">1. 先に結論：式①と式②の大きいほうが控除額</h2>
+    <p><strong>雑損控除の金額は、（損害金額＋災害等関連支出−保険金等）−（総所得金額等×10%）と、（災害関連支出−保険金等）−5万円のうち、多いほうです（国税庁 No.1110）。</strong></p>
+    <p>式①は、損害全体から、所得の10%を足切りとして引きます。式②は、取壊し・除去などの災害関連支出だけで、5万円を引きます。損害は小さいのに撤去費がかさんだ人は、式②のほうが大きくなることがあります（例Eの750,000円）。</p>
+    <ul>
+      <li>総所得金額等が高い人ほど、式①の足切りが大きくなる（表1）</li>
+      <li>保険金は、まず損害金額から引く。損害を超えた分は、災害関連支出から引く（表3）</li>
+      <li>控除額が所得より大きいときは、残りを翌年以後3年間に繰り越せる。損失が出た年から連続して申告する（<a href="/read/zasson-koujo-juminzei-kurikoshi-3nen-saigai-genmen-sentaku-shinkoku-hyo">繰越の表</a>）</li>
+    </ul>
+
+    <h2 id="ashikiri">2. 式①の足切り：総所得金額等の10%</h2>
+    <p>式①の「総所得金額等×10%」は、損害がこの額を超えないと、式①では控除が出ないという意味です。</p>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：総所得金額等ごとの、式①で引かれる額（総所得金額等の10%）（※＝筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">総所得金額等</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">引かれる額（10%）</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">式①の見方</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">200万円<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="引かれる額（10%）" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">200,000円</td><td data-label="式①の見方" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">（損害＋災害関連支出−保険金等）がこの額を超えた分</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">300万円<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="引かれる額（10%）" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">300,000円</td><td data-label="式①の見方" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">（損害＋災害関連支出−保険金等）がこの額を超えた分</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">400万円<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="引かれる額（10%）" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">400,000円</td><td data-label="式①の見方" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">（損害＋災害関連支出−保険金等）がこの額を超えた分</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">500万円<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="引かれる額（10%）" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">500,000円</td><td data-label="式①の見方" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">（損害＋災害関連支出−保険金等）がこの額を超えた分</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">700万円<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="引かれる額（10%）" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">700,000円</td><td data-label="式①の見方" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">（損害＋災害関連支出−保険金等）がこの額を超えた分</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">1,000万円<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="引かれる額（10%）" style="padding:8px 8px 8px 0;;vertical-align:top">1,000,000円</td><td data-label="式①の見方" style="padding:8px 0 8px 8px;;vertical-align:top">（損害＋災害関連支出−保険金等）がこの額を超えた分</td></tr></tbody></table></div>
+    <p>総所得金額等が500万円の人は、50万円までの損害は式①では控除になりません。1,000万円の人なら、100万円です。医療費控除の足切りは、10万円と所得の5%の小さいほうです。雑損控除の10%は、それより重い足切りです。<a href="/read/iryohi-koujo-modoru-kingaku-hayami">医療費控除の早見表</a>と並べて見てください。</p>
+    <p>総所得金額等は、給与なら収入そのものでなく、給与所得控除のあとの金額です。確定申告の手引きの計算欄では、第一表の⑫欄に退職所得金額と山林所得金額を足します。申告分離課税の所得があるときは、それも加えます（手引き38ページ）。</p>
+
+    <h2 id="rei">3. 5つの例で動かす</h2>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表2：5つの例の控除額（式①と式②のうち大きいほう）（※＝筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">例</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">前提</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">式①</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">式②</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">控除額</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">A 水害（床上浸水）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="前提" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">損害400万円、土砂の撤去30万円、保険金150万円（総所得金額等450万円）</td><td data-label="式①" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2,350,000円</td><td data-label="式②" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">250,000円</td><td data-label="控除額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">2,350,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">B 火災（全焼）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="前提" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">損害1,500万円、解体・撤去100万円、保険金1,200万円（総所得金額等450万円）</td><td data-label="式①" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3,550,000円</td><td data-label="式②" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">950,000円</td><td data-label="控除額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">3,550,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">C 盗難<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="前提" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">損害20万円、保険金なし（総所得金額等500万円）</td><td data-label="式①" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0円（マイナス）</td><td data-label="式②" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0円（マイナス）</td><td data-label="控除額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">0円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">D 保険金が損害を上回る<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="前提" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">損害100万円、撤去40万円、保険金120万円（総所得金額等300万円）</td><td data-label="式①" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">0円（マイナス）</td><td data-label="式②" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">150,000円</td><td data-label="控除額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">150,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">E 撤去費が大きい<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="前提" style="padding:8px 8px 8px 0;;vertical-align:top">損害30万円、撤去80万円、保険金なし（総所得金額等600万円）</td><td data-label="式①" style="padding:8px 8px 8px 0;;vertical-align:top">500,000円</td><td data-label="式②" style="padding:8px 8px 8px 0;;vertical-align:top">750,000円</td><td data-label="控除額" style="padding:8px 0 8px 8px;;vertical-align:top">750,000円</td></tr></tbody></table></div>
+    <figure class="pic">
+      <img src="/read/img/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo/f2.webp" width="1440" height="979" alt="5つの例の雑損控除額。水害の例で2,350,000円、火災の例で3,550,000円、盗難の例は0円" loading="lazy">
+      <figcaption>図2：例ごとの控除額</figcaption>
+    </figure>
+    <p>例Aは、床上浸水で家財と住宅の一部に損害が出て、土砂の撤去に30万円かかったケースです。式①は、損害400万円＋撤去30万円−保険金150万円−総所得金額等の10%（45万円）＝2,350,000円。式②は撤去30万円−5万円＝250,000円。大きいほうの2,350,000円が控除額です。</p>
+    <p>例Cの盗難は、損害20万円が足切りの50万円に届かず、式①はマイナスです。式②の災害関連支出もないので、控除額は0円です。損害が足切りに届かない小さな被害は、雑損控除では取り戻せません。</p>
+    <p>例Dは、保険金が損害を上回ったケースです。損害100万円から保険金100万円を引くと0円。残りの保険金20万円は、災害関連支出の40万円から引いて20万円です。式②で20万円−5万円＝15万円が控除額になります。</p>
+
+    <h2 id="hoken">4. 保険金は先に損害から引く</h2>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：保険金等の引き順（国税庁 No.1110 注3）（※＝国税庁の説明の要約）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">順番</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">何から引くか</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">引ききれないとき</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">1番目<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="何から引くか" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">損害金額（資産の損害の額）</td><td data-label="引ききれないとき" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">残りがあれば2番目へ</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">2番目<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="何から引くか" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">災害関連支出の金額（取壊し・除去など）</td><td data-label="引ききれないとき" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">ここで0円になれば、保険金の残りは無視できる</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">式①へ<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="何から引くか" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">（損害金額＋災害関連支出−保険金等）−総所得金額等×10%</td><td data-label="引ききれないとき" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">総所得金額等には、手引きのとおり退職所得・山林所得を足す</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">式②へ<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="何から引くか" style="padding:8px 8px 8px 0;;vertical-align:top">（災害関連支出−保険金等の残り）−5万円</td><td data-label="引ききれないとき" style="padding:8px 0 8px 8px;;vertical-align:top">保険金が損害金額を超えたときに、ここが効く</td></tr></tbody></table></div>
+    <figure class="pic">
+      <img src="/read/img/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo/f3.webp" width="1440" height="1264" alt="保険金等の引き順。まず損害金額から引き、超えた分を災害関連支出から引き、2つの式で比べて大きいほうが控除額" loading="lazy">
+      <figcaption>図3：保険金等の引き順</figcaption>
+    </figure>
+    <p>「保険金等」には、保険金のほか、損害賠償金などが入ります（国税庁 No.1110 注3）。小松市の案内では、未払いの補てん金は見積額で申告するとされています（1市の案内で、ほかの自治体は未確認）。被災者生活再建支援法に基づくものは差し引かない、と国税庁の「合理的な計算方法」の注に書かれています。後で金額が違ったときの直し方は、今回開いたページには書かれていません。</p>
+    <p>地震保険や火災保険の保険金は、受け取る額が分かった時点で差し引きます。<a href="/read/jishin-hoken-koujo-r8-5man-2man5sen-kingaku-taisho-tetsuzuki-kazu-ichiran-guide">地震保険料控除の記事</a>は保険料の控除の話で、受け取る保険金の扱いとは別です。</p>
+
+    <h2 id="songai">5. 損害金額の出し方：時価を基にする</h2>
+    <p>「損害金額」は、損害を受けたときの直前の時価を基に計算した額です（国税庁 No.1110 注1）。買い替えにかかる新品の値段や、建て直しの見積もりをそのまま入れると、過大になります。</p>
+    <p>住宅の主要構造部に損壊があって、資産ごとに損失額を出すのが難しいときは、国税庁が示す「合理的な計算方法」を使えます。取得価額から減価償却費を引き、被害割合をかける計算です（国税庁の災害に関する取扱い）。</p>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：住宅の損失額の「合理的な計算方法」の算術例（取得価額が明らかな場合）（※＝筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">金額</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">住宅の取得価額<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">2,000万円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">減価償却費（例として仮置き）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">600万円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">被害割合（例として仮置き）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">30%</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">（取得価額−減価償却費）×被害割合<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">4,200,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">災害関連支出（例）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">50万円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">損失額（保険金などを引く前）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;;vertical-align:top">4,700,000円</td></tr></tbody></table></div>
+    <p>表4の減価償却費と被害割合は、算術を見せるための仮の数字です。被害割合の決め方は、今回開いたページには書かれていなかったので、り災証明書の区分や税務署で確かめてください（<a href="/read/zasson-koujo-kakutei-shinkoku-risai-shomeisho-ryoshusho-kigen-calendar">手続きの日付表</a>）。</p>
+
+    <h2 id="gimon">6. よくある疑問</h2>
+    <ul>
+      <li><strong>損害が小さいと使えないか</strong>：式①の足切りに届かなくても、式②（撤去費用などの災害関連支出−5万円）で控除が出ることがあります</li>
+      <li><strong>何が災害関連支出か</strong>：災害で壊れた住宅や家財の取壊し・除去の費用などです。盗難・横領では、原状回復のための支出です（国税庁 No.1110 注2）。対象の細かい線引きは<a href="/read/zasson-koujo-taisho-shisan-saigai-tonan-sagi-shiroari-kuruma-hantei-hyo">判定表</a>にあります</li>
+      <li><strong>控除額はそのまま戻るか</strong>：戻りません。控除額に税率をかけた額が、減る所得税です。税率別の例は<a href="/read/zasson-koujo-saigai-genmen-ho-dochira-ga-tokuka-shotoku-songai-betsu-hyo">比較表</a>にあります</li>
+    </ul>
+        <h2 id="mae">前提と、確認できなかったこと</h2>
+    <ul>
+      <li>制度は国税庁のタックスアンサー（令和8年4月1日現在法令等）・質疑応答事例・災害に関する取扱いのページで確かめました。申告書の書き方は令和7年分の確定申告の手引き（令和8年2月の申告用）を読み、令和8年分用が出たら差が出ないかを見直す前提です</li>
+      <li>減る税額は、所得税に復興特別所得税2.1%を足した筆者の計算です。他の所得控除の合計を150万円と置き、ほかの税額控除（住宅ローン控除など）は入れていません。住民税は所得割10%で、調整控除は入れていません</li>
+      <li>確認できなかったこと：令和8年分の確定申告書の様式（未公表）。住民税で雑損控除の対象になる親族の所得の上限が、令和9年度から62万円になるか（台東区の案内は58万円まで。所得税は令和8年分から62万円）。被害割合の決め方、再調達価額と時価の線引きの実務</li>
+    </ul>
+
+    <h2 id="matome">まとめ</h2>
+    <ul>
+      <li>控除額は、式①（損害全体から所得の10%を引く）と式②（災害関連支出から5万円を引く）の大きいほう</li>
+      <li>保険金は、損害金額から先に引き、超えた分を災害関連支出から引く</li>
+      <li>損害金額は、被災直前の時価が基本。新品の買い替え額は入れない</li>
+    </ul>
+    <p>次の1アクションは、損害の一覧に「時価」「保険金」「撤去費」の3列を作ることです。式に入れる数字は、この3つで足ります。</p>
+
+    <h2 id="shuten">出典（国税庁・自治体）</h2>
+    <ul>
+      <li>国税庁タックスアンサー No.1110「災害や盗難などで資産に損害を受けたとき(雑損控除)」（https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1110.htm ／2026年12月14日に確認。令和8年4月1日現在法令等）</li>
+      <li>国税庁「災害に関する所得税の取扱い（個人の方）」Ⅲ-2「損失額の合理的な計算方法」（https://www.nta.go.jp/taxes/shiraberu/saigai/h30/0018008-045/01-2.htm ／2026年12月14日に確認）</li>
+      <li>国税庁「令和7年分 確定申告の手引き」（https://www.nta.go.jp/taxes/shiraberu/shinkoku/tebiki/2025/pdf/060.pdf ／2026年12月14日に確認。令和8年2月の申告用。12・38・47・60・69ページ。令和8年分用の手引きは未公表のため、同じ仕組みが続く前提で読む）</li>
+      <li>小松市「雑損控除」（https://www.city.komatsu.lg.jp/soshiki/1013/shikenminzei/14620.html ／2026年12月14日に確認。1つの市の案内で、ほかの自治体は未確認）</li>
+    </ul>
+    <p>制度の細部は変わることがあります。詳しくは、国税庁のページで確かめてください。</p>
+
+    <nav class="related-posts" aria-label="関連記事">
+      <h2>ほかの読みもの</h2>
+    <ul class="post-list">
+      <li><a class="rl" href="/read/zasson-koujo-r8-songai-kojo-gendo-saigai-genmen-kazu-ichiran-guide"><img class="rt" src="/read/img/zasson-koujo-r8-songai-kojo-gendo-saigai-genmen-kazu-ichiran-guide/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">雑損控除の数字まとめ：控除額の式・10%・5万円・災害減免法・繰越（令和8年分）</span></a></li>
+      <li><a class="rl" href="/read/zasson-koujo-saigai-genmen-ho-dochira-ga-tokuka-shotoku-songai-betsu-hyo"><img class="rt" src="/read/img/zasson-koujo-saigai-genmen-ho-dochira-ga-tokuka-shotoku-songai-betsu-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">雑損控除と災害減免法はどっちが得？所得別・損失額別の所得税の比較表（令和8年分）</span></a></li>
+      <li><a class="rl" href="/read/zasson-koujo-taisho-shisan-saigai-tonan-sagi-shiroari-kuruma-hantei-hyo"><img class="rt" src="/read/img/zasson-koujo-taisho-shisan-saigai-tonan-sagi-shiroari-kuruma-hantei-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">雑損控除の対象になる損害・ならない損害：災害・盗難・詐欺・シロアリ・車の判定表</span></a></li>
+      <li><a class="rl" href="/read/zasson-koujo-juminzei-kurikoshi-3nen-saigai-genmen-sentaku-shinkoku-hyo"><img class="rt" src="/read/img/zasson-koujo-juminzei-kurikoshi-3nen-saigai-genmen-sentaku-shinkoku-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">雑損控除は住民税にも効く？繰越3年と、災害減免法を選んだときの扱いの表</span></a></li>
+      <li><a class="rl" href="/read/zasson-koujo-kakutei-shinkoku-risai-shomeisho-ryoshusho-kigen-calendar"><img class="rt" src="/read/img/zasson-koujo-kakutei-shinkoku-risai-shomeisho-ryoshusho-kigen-calendar/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">雑損控除の確定申告：り災証明書・領収書・期限と、出し忘れたときの手順（令和8年分）</span></a></li>
+      <li><a class="rl" href="/read/iryohi-koujo-modoru-kingaku-hayami"><img class="rt" src="/read/img/iryohi-koujo-modoru-kingaku-hayami/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">医療費控除でいくら戻る？控除額と戻る額の早見表（令和8年分・年末までにやること）</span></a></li>
+    </ul>
+    </nav>
+
+    
+
+    <p class="updated">2026年12月14日公開</p>
+    <a class="back" href="/read/">← 読みもの一覧へ</a>
+  </div>
+</main>
+
+<!-- trust:v1 --><aside class="trust-box" aria-label="このページの確かめ方と運営者" style="max-width:720px;width:calc(100% - 32px);margin:28px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.4);border-radius:12px;font-size:15px;line-height:1.8;text-align:left;box-sizing:border-box;color:inherit"><p style="margin:0 0 6px;font-weight:700">このページの確かめ方と運営者</p><p style="margin:0 0 6px"><b>確かめ方：</b>制度・法令・料金・ルールなどの事実は、公的機関や公式の資料で確かめ、確かめた日付と出典を本文または記事末尾に載せています。運営者が計算・集計・測定した数字は、そう分かるように書いています。確認できなかった点は断定しません。</p><p style="margin:0 0 4px"><b>運営者：</b>フジケン（個人事業主）</p><p style="margin:0"><a href="/about#policy" style="display:inline-block;min-height:48px;line-height:48px;color:inherit;text-decoration:underline">制作・検証ポリシーを見る</a></p></aside><!-- /trust:v1 -->
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-12-14">2026年12月14日</time>　最終更新：<time datetime="2026-12-14">2026年12月14日</time></p>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/disclaimer">免責事項</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+    <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
+  </div>
+</footer>
+<!-- wp7:v1 --><script src="/table-num.js?v=20261204" data-tabular="0" defer></script><!-- /wp7:v1 --></body>
+</html>

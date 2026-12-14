@@ -201,6 +201,15 @@
 - [住民税の寄附金税額控除：日赤・共同募金・条例指定の控除率と政党が対象外の表（令和8年分）](https://mainichi-lab.com/read/kifukin-koujo-juminzei-nisseki-kyodobokin-jorei-shitei-seito-taishogai-hyo)
 - [寄附金控除の確定申告：ふるさと納税との併用・ワンストップ無効・必要書類の表（令和8年分）](https://mainichi-lab.com/read/kifukin-koujo-kakutei-shinkoku-furusato-heiyo-onestop-mukou-shorui-calendar)
 
+## 雑損控除（災害・盗難の損害の式の計算・災害減免法との比較・対象・住民税と繰越・確定申告を国税庁の一次資料で整理）
+
+- [雑損控除の数字まとめ：控除額の式・10%・5万円・災害減免法・繰越（令和8年分）](https://mainichi-lab.com/read/zasson-koujo-r8-songai-kojo-gendo-saigai-genmen-kazu-ichiran-guide)
+- [雑損控除の計算表：損害額・保険金・総所得金額等の10%から控除額を出す（令和8年分）](https://mainichi-lab.com/read/zasson-koujo-keisan-songai-kingaku-hoken-kin-10percent-5man-hyo)
+- [雑損控除と災害減免法はどっちが得？所得別・損失額別の所得税の比較表（令和8年分）](https://mainichi-lab.com/read/zasson-koujo-saigai-genmen-ho-dochira-ga-tokuka-shotoku-songai-betsu-hyo)
+- [雑損控除の対象になる損害・ならない損害：災害・盗難・詐欺・シロアリ・車の判定表](https://mainichi-lab.com/read/zasson-koujo-taisho-shisan-saigai-tonan-sagi-shiroari-kuruma-hantei-hyo)
+- [雑損控除は住民税にも効く？繰越3年と、災害減免法を選んだときの扱いの表](https://mainichi-lab.com/read/zasson-koujo-juminzei-kurikoshi-3nen-saigai-genmen-sentaku-shinkoku-hyo)
+- [雑損控除の確定申告：り災証明書・領収書・期限と、出し忘れたときの手順（令和8年分）](https://mainichi-lab.com/read/zasson-koujo-kakutei-shinkoku-risai-shomeisho-ryoshusho-kigen-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
