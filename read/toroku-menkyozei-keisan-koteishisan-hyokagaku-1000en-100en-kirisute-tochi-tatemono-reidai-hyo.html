@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>登録免許税の計算式：評価額×税率。端数は価額1,000円・税額100円で切り捨て | 毎日ラボ</title>
+<meta name="description" content="登録免許税の税額は課税標準×税率。売買の課税標準は固定資産課税台帳の価格で購入価格ではない。端数は価額を1,000円、税額を100円で切り捨て。土地と建物を同時に申請する例を法務局の案内で整理。">
+<link rel="canonical" href="https://mainichi-lab.com/read/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo">
+<meta property="og:site_name" content="毎日ラボ">
+<meta property="og:title" content="登録免許税の計算式：評価額×税率。端数は価額1,000円・税額100円で切り捨て">
+<meta property="og:description" content="登録免許税の計算式。評価額×税率、端数の切り捨て、土地と建物を同時に申請する例。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mainichi-lab.com/read/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo">
+<meta property="og:image" content="https://mainichi-lab.com/read/img/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo/og_own.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mainichi-lab.com/read/img/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo/og_own.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style id="read-visual">
+.tscroll::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
+@media(min-width:640px){.tscroll::before{display:none}}
+.prose .tscroll td,.prose .tscroll th[scope=col]{white-space:nowrap}
+.prose .tscroll th[scope=row]{min-width:12em}
+:root{--shadow-sm:0 1px 2px rgba(23,23,34,.06),0 1px 3px rgba(23,23,34,.10)}
+.prose h1{font-size:1.875rem;line-height:1.4;margin:22px 0 12px}
+.prose>h2{font-size:1.375rem;line-height:1.4;margin:52px 0 12px;padding-top:0}
+.prose>h2::before{content:"";display:block;width:32px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:12px}
+.prose>p{margin-top:1.25rem}
+.prose>h3{font-size:1.1875rem;line-height:1.4;margin:32px 0 8px}
+.prose figure.pic{margin:20px 0 24px}
+.prose figure.pic.top{margin:16px 0 24px}
+.prose figure.pic img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-sm);background:var(--accent-soft)}
+.prose figure.pic figcaption{font-size:.9375rem;line-height:1.85;color:var(--sub);margin-top:8px}
+.prose nav[aria-label="目次"]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 10px;margin:28px 0 8px}
+.prose nav[aria-label="目次"] h2{font-size:1.375rem;line-height:1.4;margin:12px 0 0}
+.prose nav.related-posts ul.post-list{padding-left:0}
+.prose nav.related-posts li a.rl{position:relative;min-height:79px;padding:15px 0 15px 128px}
+.prose nav.related-posts .rt{position:absolute;left:0;top:15px;width:112px;height:63px;border-radius:8px;object-fit:cover}
+@media(prefers-color-scheme:dark){.prose figure.pic img,.prose nav.related-posts .rt{filter:brightness(.88)}}
+.prose h1,.prose h2,.prose h3,.prose p,.prose li,.prose a,.prose figcaption{word-break:auto-phrase}
+.prose h1,.prose h2,.prose h3{text-wrap:balance}
+.prose p,.prose li,.prose td,.prose th,.prose figcaption{text-wrap:pretty}
+.prose th,.prose nav li a{text-wrap:balance}
+@media(min-width:1024px){.prose td{text-wrap:balance}}
+.prose td{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
+.prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
+.prose .tscroll.fit::before{display:none}
+.prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
+/* J1187(K96): 3列以上の文章表は375pxで列が約100pxに潰れ6行に割れる＝1行を1枚のカードにする（手本：マイベストの比較は1商品1カード） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+</style>
+<script type="text/plain" async data-sl-ads="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script src="/consent.js" data-ga="G-XRJ40EFR6C" data-host="(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo/hero_own.webp", "headline": "登録免許税の計算式：評価額×税率。端数は価額1,000円・税額100円で切り捨て", "description": "登録免許税の税額は課税標準×税率。売買の課税標準は固定資産課税台帳の価格で購入価格ではない。端数は価額を1,000円、税額を100円で切り捨て。土地と建物を同時に申請する例を法務局の案内で整理。", "inLanguage": "ja", "datePublished": "2026-12-14T10:00:00+09:00", "dateModified": "2026-12-14", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about"}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo"}, "url": "https://mainichi-lab.com/read/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo"}</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "登録免許税の計算式：評価額×税率。端数は価額1,000円・税額100円で切り捨て", "item": "https://mainichi-lab.com/read/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo"}]}
+</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><a href="/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-right:8px"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 19l-5-10V3"/><path d="M7.5 15h9"/></svg>毎日ラボ</a></div>
+    <nav class="gnav">
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/" aria-current="page">読みもの</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap prose">
+    <p class="crumb"><a href="/">ホーム</a><span>›</span><a href="/read/">読みもの</a><span>›</span>登録免許税の計算式</p>
+
+    <h1>登録免許税の計算式：評価額×税率。端数は価額1,000円・税額100円で切り捨て</h1>
+    <p class="meta">2026年12月14日 ／ フジケン</p>
+    <script src="/readmeta.js"></script>
+
+<figure class="pic top">
+      <img src="/read/img/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo/hero_own.webp" width="1440" height="520" alt="登録免許税の計算式。固定資産課税台帳の価格に税率をかけて税額を出す" fetchpriority="high">
+      <figcaption>図1：登録免許税の計算式</figcaption>
+    </figure>
+    <p>登録免許税の税額は、「課税標準×税率」で出します。売買による所有権の移転なら、課税標準は不動産の価額、つまり固定資産課税台帳の価格です。購入価格ではありません（法務局の案内）。</p>
+    <p>この記事は、登録免許税の計算式、評価額の調べ方、端数の切り捨て、法務局の計算例、土地と建物を同時に申請するときの数え方を、国税庁と法務局の案内で整理します。住宅用家屋の軽減は<a href="/read/toroku-menkyozei-jutaku-yoka-keigen-hozon-1-5-ido-3-teito-1-shomeisho-50m2-1nen-yoken-hyo">住宅用家屋の軽減の記事</a>、住宅ローンの抵当権は<a href="/read/toroku-menkyozei-teito-ken-setei-saikenkingaku-0-4percent-jutaku-loan-keigen-massho-1000en-reidai-hyo">抵当権の記事</a>にあります。</p>
+
+    <nav class="related-posts" aria-label="目次">
+      <details><summary><h2>目次</h2><span class="cnt">10項目</span></summary>
+      <ul>
+        <li><a href="#ketsuron">1. 先に結論</a></li>
+        <li><a href="#shiki">2. 式と課税標準</a></li>
+        <li><a href="#hyokagaku">3. 評価額の調べ方</a></li>
+        <li><a href="#hasu">4. 端数の切り捨て</a></li>
+        <li><a href="#reidai">5. 売買の税率と計算例</a></li>
+        <li><a href="#doji">6. 土地と建物を同時に</a></li>
+        <li><a href="#jirei">7. 筆者の例</a></li>
+        <li><a href="#mae">前提と確認できなかったこと</a></li>
+        <li><a href="#matome">まとめ</a></li>
+        <li><a href="#shuten">出典</a></li>
+      </ul></details>
+    </nav>
+
+
+    <h2 id="ketsuron">1. 先に結論：評価額×税率。端数は1,000円と100円で切り捨てる</h2>
+    <p><strong>登録免許税の税額は、課税標準に税率をかけた額です。売買の所有権移転の課税標準は、固定資産課税台帳に登録された価格（固定資産課税明細書の「価格」または「評価額」）で、購入価格ではありません。価額は1,000円未満、税額は100円未満を切り捨てます（法務局）。</strong></p>
+    <ul>
+      <li>売買の税率は、土地が1,000分の15（令和11年3月31日までの登記）、建物が1,000分の20です（国税庁の税額表、令和8年4月1日現在法令等）</li>
+      <li>課税明細書に載っている「固定資産税課税標準額」は使いません。使うのは、「価格」「評価額」と書かれた額です（法務局）</li>
+      <li>計算した税額が1,000円未満なら、1,000円になります（法務局）</li>
+    </ul>
+
+    <h2 id="shiki">2. 式と、課税標準の3種類</h2>
+    <p>登録免許税額は、原則として「課税標準×税率」です。課税標準は、登記の種類によって、不動産の価額・債権金額・不動産の個数の3つに分かれます（法務局）。</p>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：課税標準は3種類（登記の種類で決まる）（※＝法務局の案内の要約）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">課税標準</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">主な登記</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">計算</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">不動産の価額<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="主な登記" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">所有権の保存・移転（売買・相続・贈与）、配偶者居住権の設定</td><td data-label="計算" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">価額×税率</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">債権金額（根抵当権は極度額）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="主な登記" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">抵当権・根抵当権の設定</td><td data-label="計算" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">債権金額×税率</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">不動産の個数<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="主な登記" style="padding:8px 8px 8px 0;;vertical-align:top">抵当権の抹消、所有者の住所・氏名の変更など</td><td data-label="計算" style="padding:8px 0 8px 8px;;vertical-align:top">1個につき1,000円</td></tr></tbody></table></div>
+    <p>この記事は、不動産の価額で決まる登記（売買・相続・贈与）を扱います。債権金額で決まる抵当権は<a href="/read/toroku-menkyozei-teito-ken-setei-saikenkingaku-0-4percent-jutaku-loan-keigen-massho-1000en-reidai-hyo">抵当権の記事</a>、相続と贈与は<a href="/read/toroku-menkyozei-sozoku-zoyo-0-4percent-2percent-100man-menzei-nofu-inshi-3man-hyo">相続・贈与の記事</a>にあります。</p>
+
+    <h2 id="hyokagaku">3. 課税標準の「評価額」の調べ方</h2>
+    <p>市町村役場で管理している固定資産課税台帳に価格があるときは、その価格が課税標準です。毎年市町村から届く固定資産課税明細書に「価格」または「評価額」として載っています。同じ明細書にある「固定資産税課税標準額」ではありません（法務局）。</p>
+    <ul>
+      <li>明細書をなくしたときは、市町村役場で発行する証明書で確認できます（法務局）</li>
+      <li>固定資産課税台帳に価格がない不動産は、登記官が認定した価額になります。管轄の登記所に問い合わせるよう、国税庁と法務局が案内しています</li>
+      <li>評価額の見方は、<a href="/read/koteishisanzei-r8-hyojun-zeiritsu-1-4percent-menzeiten-30man-20man-hyokagae-3nen-kazu-ichiran-guide">固定資産税の数字まとめ</a>の評価替え（3年ごと）の説明も参考になります</li>
+    </ul>
+    <p>評価額は固定資産税や不動産取得税の計算にも使います。不動産取得税は、宅地の評価額を1/2にして計算しますが、国税庁の税額表には、その1/2の特例は載っていません（不動産取得税は<a href="/read/fudosanshutokuzei-r8-zeiritsu-3percent-tochi-1-2-menzeiten-r8-4gatsu-hikiage-shinchiku-chuko-kazu-ichiran-guide">不動産取得税の数字まとめ</a>）。</p>
+
+    <h2 id="hasu">4. 端数は2回切り捨てる</h2>
+    <figure class="pic">
+      <img src="/read/img/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo/f2.webp" width="1440" height="1141" alt="端数の切り捨ては2回。価額の1,000円未満、税額の100円未満" loading="lazy">
+      <figcaption>図2：端数の切り捨ての順番</figcaption>
+    </figure>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表2：端数のルール（法務局の案内）（※＝法務局の計算例そのまま）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">順番</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">やること</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">例（土地の価格5,125,300円・税率1.5％）</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">1<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="やること" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">価額の1,000円未満を切り捨てる（1,000円未満の価額は1,000円）</td><td data-label="例（土地の価格5,125,300円・税率1.5％）" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">5,125,300円→5,125,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">2<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="やること" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">税率をかける</td><td data-label="例（土地の価格5,125,300円・税率1.5％）" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">5,125,000円×15/1000＝76,875円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">3<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="やること" style="padding:8px 8px 8px 0;;vertical-align:top">税額の100円未満を切り捨てる（1,000円未満の税額は1,000円）</td><td data-label="例（土地の価格5,125,300円・税率1.5％）" style="padding:8px 0 8px 8px;;vertical-align:top">76,875円→76,800円</td></tr></tbody></table></div>
+    <p>順番は、価額の切り捨て、税率をかける、税額の切り捨てです。計算した税額が1,000円未満のときは、1,000円になります（法務局）。</p>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：評価額と税額の関係（筆者の例・建物を売買・2％）（※＝筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">固定資産課税台帳の価格</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">課税標準</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">税額</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">3,456,789円<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="課税標準" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3,456,000円</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">69,100円（69,120円の100円未満を切り捨て）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">40,000円<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="課税標準" style="padding:8px 8px 8px 0;;vertical-align:top">40,000円</td><td data-label="税額" style="padding:8px 0 8px 8px;;vertical-align:top">1,000円（計算した800円が1,000円未満なので、1,000円）</td></tr></tbody></table></div>
+    <p>表3の2つの例は、筆者の計算です。評価額が4万円の建物の売買でも、計算上は800円ですが、納める額は1,000円になります。</p>
+
+    <h2 id="reidai">5. 売買の税率と、法務局の計算例</h2>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：売買の税率（令和8年4月1日現在法令等）（※＝国税庁・法務局の案内の要約）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">登記の対象</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">税率</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">期限</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">土地<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="税率" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1,000分の20が本則。軽減して1,000分の15</td><td data-label="期限" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">令和11年3月31日までの登記</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">建物など土地以外<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="税率" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1,000分の20</td><td data-label="期限" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">─</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">個人が自分で住む住宅用家屋（建物）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="税率" style="padding:8px 8px 8px 0;;vertical-align:top">軽減（1,000分の3〜）。別記事</td><td data-label="期限" style="padding:8px 0 8px 8px;;vertical-align:top">令和9年3月31日まで（基準日の書き方は出典で違う）</td></tr></tbody></table></div>
+    <p>土地の売買の1,000分の15は、平成31年4月1日から令和11年3月31日までの登記が対象です（法務局）。住宅用家屋の軽減は、令和9年3月31日までと、期限が違います。国土交通省の令和9年度の税制改正要望など、期限の先の扱いは前提の欄にまとめました。</p>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表5：法務局の計算例4つ（そのまま）（※＝法務局の計算例そのまま）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">例</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">価格</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">課税標準</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">税額</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">例1：土地の売買<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="価格" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">5,125,300円</td><td data-label="課税標準" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">5,125,000円</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">76,800円（15/1000）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">例2：建物の売買<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="価格" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3,246,600円</td><td data-label="課税標準" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">3,246,000円</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">64,900円（20/1000）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">例3：土地2筆を同じ申請書で<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="価格" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">4,478,400円＋3,489,100円＝7,967,500円</td><td data-label="課税標準" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">7,967,000円（合計してから切り捨て）</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">119,500円（15/1000）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">例4：土地と建物を同じ申請書で<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="価格" style="padding:8px 8px 8px 0;;vertical-align:top">土地5,125,300円・建物3,246,600円</td><td data-label="課税標準" style="padding:8px 8px 8px 0;;vertical-align:top">土地5,125,000円・建物3,246,000円</td><td data-label="税額" style="padding:8px 0 8px 8px;;vertical-align:top">141,700円（76,875円＋64,920円＝141,795円を切り捨て）</td></tr></tbody></table></div>
+
+    <h2 id="doji">6. 土地と建物を同じ申請書で出すとき</h2>
+    <figure class="pic">
+      <img src="/read/img/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo/f3.webp" width="1440" height="853" alt="土地と建物を同じ申請書で出す場合。税額を足してから100円未満を切り捨てる" loading="lazy">
+      <figcaption>図3：土地と建物を同時に申請する例</figcaption>
+    </figure>
+    <p>法務局の例3は、土地2筆を同じ申請書で出すときに、価格を合計してから1,000円未満を切り捨てています。例4は、土地と建物を同じ申請書で出すときに、それぞれ1,000円未満を切り捨てた課税標準に税率をかけ、税額を足してから100円未満を切り捨てています。別々の申請書で出すときの数え方は、確認できませんでした。</p>
+
+    <h2 id="jirei">7. 筆者の例：中古の戸建てを買ったとき</h2>
+    <div class="tw cards" style="overflow-x:auto;margin:18px 0"><table class="t-cards" style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表6：筆者の例（中古の戸建て・売買）（※＝筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">計算</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">税額</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">土地（評価額1,800万円）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1,800万円×15/1000</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">270,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">建物（評価額900万円）・軽減なし<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">900万円×20/1000</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">180,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">合計（軽減なし）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">270,000円＋180,000円</td><td data-label="税額" style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">450,000円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">建物に住宅用家屋の軽減（3/1000）を使うと<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td data-label="計算" style="padding:8px 8px 8px 0;;vertical-align:top">建物：900万円×3/1000＝27,000円。土地270,000円と合計</td><td data-label="税額" style="padding:8px 0 8px 8px;;vertical-align:top">297,000円</td></tr></tbody></table></div>
+    <p>表6は、法務局の計算例と同じ式で作った筆者の計算です。土地と建物の評価額は仮の数字で、実際は固定資産課税明細書で確かめます。建物の軽減は、個人が自分で住む住宅などの要件を満たし、市区町村の証明書を出した場合です（<a href="/read/toroku-menkyozei-jutaku-yoka-keigen-hozon-1-5-ido-3-teito-1-shomeisho-50m2-1nen-yoken-hyo">住宅用家屋の軽減</a>）。軽減が使えるかどうかは、この記事では判断できません。</p>
+
+        <h2 id="mae">前提と、確認できなかったこと</h2>
+    <ul>
+      <li>この記事の制度は、国税庁の登録免許税の税額表（令和8年4月1日現在法令等）と、法務局の案内（2026年12月14日時点）で、令和8年度（2026年度）を前提にしています。登録免許税は国税で、税率は国税庁の税額表のとおりです</li>
+      <li>計算例は、法務局の計算例を除いて筆者の計算です。課税標準になる不動産の価額は固定資産課税台帳の価格（評価額）で、購入価格ではありません。実際の税額は、登記を申請する法務局の案内や、司法書士に確かめてください。この記事が扱うのは不動産の登記だけで、商業登記・船舶・航空機などは扱いません</li>
+      <li>この記事は制度の整理で、軽減や免税が使えるかを判断するものではありません。判断は、市区町村（証明書）と登記官が行います。相続の免税は令和9年3月31日まで、土地の売買の1.5％は令和11年3月31日までです。住宅用家屋の軽減の期限は、国税庁の表と堺市の案内では「令和9年3月31日までの取得・新築」、法務局の案内では「令和9年3月31日までの間に登記を受けること」と、書き方が違います</li>
+      <li>国土交通省は、令和9年度の税制改正要望で、住宅用家屋の軽減を令和11年3月31日まで2年延長することと、床面積の下限を50㎡以上から40㎡以上に緩和することを要望しています。あわせて、令和10年1月1日以降に災害レッドゾーン内で新築された住宅を対象外にすることも要望しています。要望の段階で、決まった内容は確認できませんでした</li>
+      <li>確認できなかったこと：令和9年4月以降の住宅用家屋の軽減と相続の免税の扱い、令和9年3月末をまたぐ取得・登記の扱い、司法書士の報酬</li>
+      <li>このほか確認できなかったこと：新築直後の建物に台帳の価格がないときの認定額の目安</li>
+    </ul>
+
+    <h2 id="matome">まとめ</h2>
+    <ul>
+      <li>税額は、課税標準×税率。売買の課税標準は固定資産課税台帳の価格（評価額）で、購入価格ではない</li>
+      <li>端数は、価額を1,000円未満で、税額を100円未満で切り捨てる。計算した額が1,000円未満なら1,000円</li>
+      <li>売買の税率は、土地が1,000分の15（令和11年3月31日まで）、建物が1,000分の20</li>
+      <li>土地と建物を同じ申請書で出すときは、税額を足してから100円未満を切り捨てる</li>
+    </ul>
+    <p>次の1アクションは、固定資産課税明細書で土地と建物の「価格」を探し、表2の順番で計算してみることです。数字の入口は、<a href="/read/toroku-menkyozei-baibai-2percent-tochi-1-5percent-jutaku-keigen-sozoku-0-4percent-kazu-ichiran-guide">登録免許税の数字まとめ</a>にあります。</p>
+
+    <h2 id="shuten">出典（国税庁・法務局・自治体の資料）</h2>
+    <ul>
+      <li>国税庁 タックスアンサー No.7191「登録免許税の税額表」（https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm ／令和8年4月1日現在法令等・2026年12月14日に確認。不動産登記の税率・住宅用家屋の軽減・相続の免税）と No.7190「登録免許税のあらまし」（https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7190.htm ／納付方法）</li>
+      <li>法務局「登録免許税はどのように計算するのですか？」（https://houmukyoku.moj.go.jp/homu/content/001467400.pdf ／2026年12月14日に確認。課税標準・税率・端数処理・計算例・納付）</li>
+      <li>財務省「令和9年度税制改正要望」の国土交通省分（住宅用家屋の所有権の保存登記等に係る特例措置の拡充及び延長・https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/request/mlit/09y_mlit_k_05.pdf ／2026年12月14日に確認。延長と床面積の下限の要望）</li>
+    </ul>
+    <p>制度の細部は変わることがあります。詳しくは、登記を申請する法務局の最新の案内で確かめてください。</p>
+
+    <nav class="related-posts" aria-label="関連記事">
+      <h2>ほかの読みもの</h2>
+    <ul class="post-list">
+      <li><a class="rl" href="/read/toroku-menkyozei-baibai-2percent-tochi-1-5percent-jutaku-keigen-sozoku-0-4percent-kazu-ichiran-guide"><img class="rt" src="/read/img/toroku-menkyozei-baibai-2percent-tochi-1-5percent-jutaku-keigen-sozoku-0-4percent-kazu-ichiran-guide/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">登録免許税の数字まとめ：売買2％（土地は1.5％）、住宅用の建物は0.3％に軽減、相続は0.4％</span><span class="m">2026年12月14日</span></a></li>
+      <li><a class="rl" href="/read/toroku-menkyozei-jutaku-yoka-keigen-hozon-1-5-ido-3-teito-1-shomeisho-50m2-1nen-yoken-hyo"><img class="rt" src="/read/img/toroku-menkyozei-jutaku-yoka-keigen-hozon-1-5-ido-3-teito-1-shomeisho-50m2-1nen-yoken-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">住宅用家屋の登録免許税の軽減：保存0.15％・移転0.3％・抵当権0.1％。要件と証明書</span><span class="m">2026年12月14日</span></a></li>
+      <li><a class="rl" href="/read/toroku-menkyozei-teito-ken-setei-saikenkingaku-0-4percent-jutaku-loan-keigen-massho-1000en-reidai-hyo"><img class="rt" src="/read/img/toroku-menkyozei-teito-ken-setei-saikenkingaku-0-4percent-jutaku-loan-keigen-massho-1000en-reidai-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">住宅ローンの抵当権の登録免許税：債権額×0.4％。自分で住む家の購入資金は0.1％（令和9年3月まで）</span><span class="m">2026年12月14日</span></a></li>
+      <li><a class="rl" href="/read/toroku-menkyozei-sozoku-zoyo-0-4percent-2percent-100man-menzei-nofu-inshi-3man-hyo"><img class="rt" src="/read/img/toroku-menkyozei-sozoku-zoyo-0-4percent-2percent-100man-menzei-nofu-inshi-3man-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">相続・贈与の登録免許税：相続0.4％、贈与2％。相続した100万円以下の土地は免税（令和9年3月まで）</span><span class="m">2026年12月14日</span></a></li>
+      <li><a class="rl" href="/read/fudosanshutokuzei-r8-zeiritsu-3percent-tochi-1-2-menzeiten-r8-4gatsu-hikiage-shinchiku-chuko-kazu-ichiran-guide"><img class="rt" src="/read/img/fudosanshutokuzei-r8-zeiritsu-3percent-tochi-1-2-menzeiten-r8-4gatsu-hikiage-shinchiku-chuko-kazu-ichiran-guide/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">不動産取得税の数字まとめ：税率3%、宅地は評価額の1/2、免税点は令和8年4月に引上げ</span><span class="m">2026年12月14日</span></a></li>
+    </ul>
+    </nav>
+
+    
+
+    <p class="updated">2026年12月14日公開</p>
+    <a class="back" href="/read/">← 読みもの一覧へ</a>
+  </div>
+</main>
+
+<!-- trust:v1 --><aside class="trust-box" aria-label="このページの確かめ方と運営者" style="max-width:720px;width:calc(100% - 32px);margin:28px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.4);border-radius:12px;font-size:15px;line-height:1.8;text-align:left;box-sizing:border-box;color:inherit"><p style="margin:0 0 6px;font-weight:700">このページの確かめ方と運営者</p><p style="margin:0 0 6px"><b>確かめ方：</b>制度・法令・料金・ルールなどの事実は、公的機関や公式の資料で確かめ、確かめた日付と出典を本文または記事末尾に載せています。運営者が計算・集計・測定した数字は、そう分かるように書いています。確認できなかった点は断定しません。</p><p style="margin:0 0 4px"><b>運営者：</b>フジケン（個人事業主）</p><p style="margin:0"><a href="/about#policy" style="display:inline-block;min-height:48px;line-height:48px;color:inherit;text-decoration:underline">制作・検証ポリシーを見る</a></p></aside><!-- /trust:v1 -->
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-12-14">2026年12月14日</time>　最終更新：<time datetime="2026-12-14">2026年12月14日</time></p>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/disclaimer">免責事項</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+    <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
+  </div>
+</footer>
+<!-- wp7:v1 --><script src="/table-num.js?v=20261204" data-tabular="0" defer></script><!-- /wp7:v1 --></body>
+</html>

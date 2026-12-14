@@ -283,6 +283,14 @@
 - [固定資産税の納期と納税通知書：第1期は東京23区が6月、横浜市・大阪市が4月](https://mainichi-lab.com/read/koteishisanzei-nouki-tsuchisho-tokyo23ku-6gatsu-yokohama-osaka-4gatsu-todokanai-baibai-hiwari-calendar)
 - [固定資産税の評価額と課税標準額の違い：評価替え、縦覧、不服の申出](https://mainichi-lab.com/read/koteishisanzei-hyokagaku-kazeihyojungaku-chigai-hyokagae-juran-fufuku-moushide-menzeiten-hyo)
 
+## 登録免許税（売買・住宅用家屋の軽減・抵当権・相続と贈与の税率と免税を国税庁・法務局の案内で整理）
+
+- [登録免許税の数字まとめ：売買2％（土地は1.5％）、住宅用の建物は0.3％に軽減、相続は0.4％](https://mainichi-lab.com/read/toroku-menkyozei-baibai-2percent-tochi-1-5percent-jutaku-keigen-sozoku-0-4percent-kazu-ichiran-guide)
+- [登録免許税の計算式：評価額×税率。端数は価額1,000円・税額100円で切り捨て](https://mainichi-lab.com/read/toroku-menkyozei-keisan-koteishisan-hyokagaku-1000en-100en-kirisute-tochi-tatemono-reidai-hyo)
+- [住宅用家屋の登録免許税の軽減：保存0.15％・移転0.3％・抵当権0.1％。要件と証明書](https://mainichi-lab.com/read/toroku-menkyozei-jutaku-yoka-keigen-hozon-1-5-ido-3-teito-1-shomeisho-50m2-1nen-yoken-hyo)
+- [住宅ローンの抵当権の登録免許税：債権額×0.4％。自分で住む家の購入資金は0.1％（令和9年3月まで）](https://mainichi-lab.com/read/toroku-menkyozei-teito-ken-setei-saikenkingaku-0-4percent-jutaku-loan-keigen-massho-1000en-reidai-hyo)
+- [相続・贈与の登録免許税：相続0.4％、贈与2％。相続した100万円以下の土地は免税（令和9年3月まで）](https://mainichi-lab.com/read/toroku-menkyozei-sozoku-zoyo-0-4percent-2percent-100man-menzei-nofu-inshi-3man-hyo)
+
 ## 不動産取得税（税率3%・宅地の1/2・免税点・新築と中古の控除・申告を総務省と自治体の案内で整理）
 
 - [不動産取得税の数字まとめ：税率3%、宅地は評価額の1/2、免税点は令和8年4月に引上げ](https://mainichi-lab.com/read/fudosanshutokuzei-r8-zeiritsu-3percent-tochi-1-2-menzeiten-r8-4gatsu-hikiage-shinchiku-chuko-kazu-ichiran-guide)
