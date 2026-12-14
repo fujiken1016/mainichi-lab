@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 印紙税（領収書・契約書の税額と記載金額・不動産と建設工事の軽減・電子契約と過怠税を国税庁の案内で整理）
+
+- [印紙税の数字まとめ：領収書は5万円未満が非課税、契約書は号ごと、不動産の軽減は令和9年3月まで](https://mainichi-lab.com/read/inshizei-ichiran-r8-ryoshusho-5man-mimon-hikazei-keiyakusho-1go-2go-7go-fudosan-keigen-kazu-ichiran-guide)
+- [領収書の印紙税：5万円未満は非課税、5万円以上は200円から。消費税の区分記載で変わる](https://mainichi-lab.com/read/inshizei-ryoshusho-5man-mimon-hikazei-uriage-daikin-shohizei-kubun-kisai-hyo)
+- [契約書の印紙税：第1号・第2号・第7号の税額と記載金額。建物の賃貸借は課税されない](https://mainichi-lab.com/read/inshizei-keiyakusho-1go-2go-7go-kisai-kingaku-chintai-hikazei-henko-keiyaku-hyo)
+- [不動産売買・建築請負の印紙税の軽減：令和9年3月31日まで。1,000万円超5,000万円以下は1万円](https://mainichi-lab.com/read/inshizei-keigen-fudosan-baibai-kenchiku-ukeoi-r9-3-31-1man-3man-hyo)
+- [電子契約と印紙税：電磁的記録は課税されない（政府答弁）。貼り忘れは過怠税3倍、還付は5年](https://mainichi-lab.com/read/inshizei-denshi-keiyaku-mail-denjiteki-kiroku-hikazei-kaitaizei-3bai-kanpu-5nen)
+
 ## 登録免許税（売買・住宅用家屋の軽減・抵当権・相続と贈与の税率と免税を国税庁・法務局の案内で整理）
 
 - [登録免許税の数字まとめ：売買2％（土地は1.5％）、住宅用の建物は0.3％に軽減、相続は0.4％](https://mainichi-lab.com/read/toroku-menkyozei-baibai-2percent-tochi-1-5percent-jutaku-keigen-sozoku-0-4percent-kazu-ichiran-guide)
