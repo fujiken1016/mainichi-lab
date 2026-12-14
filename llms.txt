@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 求職者支援制度（雇用保険を受けられない人が無料の職業訓練を受け、条件を満たせば月10万円の給付金をもらえる国の制度。金額・要件・手続き・欠席の扱いを、厚生労働省・ハローワークの案内と条文で整理）
+
+- [求職者支援制度とは：無料の職業訓練と月10万円の給付金。対象・金額・手続き・欠席の扱いの案内](https://mainichi-lab.com/read/kyushokusha-shien-seido-kunren-jukokyufukin-10man-musho-kunren-gaku-yoken-tetsuzuki-kesseki-ichiran-guide)
+- [職業訓練受講給付金の額：月10万円。通所手当は月4万2,500円まで、寄宿手当は月1万700円](https://mainichi-lab.com/read/kyushokusha-shien-seido-kunren-jukokyufukin-gaku-10man-tsusho-teate-kishuku-10700en-yushi-keisan-reidai-hyo)
+- [職業訓練受講給付金の要件：本人収入が月8万円以下、世帯が月30万円以下、金融資産300万円以下](https://mainichi-lab.com/read/kyushokusha-shien-seido-kyufukin-yoken-honnin-shunyu-8man-setai-30man-kinyu-shisan-300man-6nen-hantei-hyo)
+- [求職者支援制度の手続き：事前審査と、毎月の指定来所日の支給申請。支援指示は訓練開始日の前日までに受ける](https://mainichi-lab.com/read/kyushokusha-shien-seido-tetsuzuki-jizen-shinsa-shien-shiji-shitei-raisho-bi-maitsuki-shorui-calendar)
+- [求職者支援制度の欠席：やむを得ない理由のない欠席は原則1回でも、その月の給付金は出ない](https://mainichi-lab.com/read/kyushokusha-shien-seido-kesseki-yamuwoenai-riyu-8wari-1-2nichi-fushikyu-henkan-hantei-hyo)
+
 ## 教育訓練給付金（指定講座の修了後に払った費用の20〜80%が戻る雇用保険の給付。一般・特定一般・専門実践の金額・対象・手続きと教育訓練支援給付金を、厚生労働省・ハローワークの案内と条文で整理）
 
 - [教育訓練給付金とは：一般20%・特定一般40〜50%・専門実践50〜80%。金額・対象・手続きの案内](https://mainichi-lab.com/read/kyoiku-kunren-kyufukin-ippan-20pasento-tokutei-ippan-40pasento-senmon-jissen-50pasento-80pasento-kingaku-taisho-tetsuzuki-shien-kyufukin-ichiran-guide)
