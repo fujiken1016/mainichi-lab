@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://mainichi-lab.com/read/kaigo-futan-r8-8-wariai-1-2-3wari-kogaku-jogen-44400en-hokyu-kyufu-kazu-ichiran-guide</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mainichi-lab.com/read/kaigo-futan-wariai-1wari-2wari-3wari-hantei-gokei-shotoku-160man-220man-nenkin-280man-340man-hyo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mainichi-lab.com/read/kaigo-futan-kogaku-kaigo-service-hi-jogengaku-44400en-kubun-shinsei-2nen-hyo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mainichi-lab.com/read/kaigo-futan-hokyu-kyufu-shokuhi-kyojuhi-gendogaku-r8-8-dankai-yochokin-hyo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mainichi-lab.com/read/kaigo-futan-niwari-futan-kakudai-ichiteiijo-shotoku-kijun-minaoshi-bukai-r8-12-genjo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mainichi-lab.com/read/koki-koreisha-hokenryo-r8-9-zenkoku-heikin-7989en-kintowari-56083en-shotokuwari-10-17-kazu-ichiran-guide</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -897,12 +922,12 @@
   </url>
   <url>
     <loc>https://mainichi-lab.com/read/kogaku-ryoyohi-r8-r9-gendogaku-hikaku</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mainichi-lab.com/read/kogaku-ryoyohi-nenkan-jogen-simulation</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
