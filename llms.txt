@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 障害年金（障害基礎年金と障害厚生年金。受給の3要件、令和8年度の金額、請求手続きと更新、等級と障害手当金を、日本年金機構の案内と条文で整理）
+
+- [障害年金のまとめ：受給の3要件、障害基礎年金と障害厚生年金の違い、金額と手続き](https://mainichi-lab.com/read/shogai-nenkin-kiso-kosei-1kyu-2kyu-3kyu-jukyu-yoken-kingaku-tetsuzuki-kazu-ichiran-guide)
+- [障害年金の受給要件：初診日、保険料の納付要件、障害認定日。もらえない人の判断表](https://mainichi-lab.com/read/shogai-nenkin-jukyu-yoken-shoshinbi-noufu-3bun-no-2-shogai-nintei-bi-20sai-mae-hantei-hyo)
+- [障害年金の金額（令和8年度）：1級1,059,125円・2級847,300円、子の加算、3級の最低保障](https://mainichi-lab.com/read/shogai-nenkin-kingaku-r8-1kyu-2kyu-ko-no-kasan-3kyu-saitei-hosho-keisan-reidai-hyo)
+- [障害年金の請求手続き：診断書と申立書、認定日請求と事後重症、5年の遡及、更新の届出](https://mainichi-lab.com/read/shogai-nenkin-seikyu-tetsuzuki-shindansho-byoreki-shuro-moushitatesho-jigo-jusho-5nen-sakanobori-calendar)
+- [障害年金の等級と障害手当金：3級は厚生年金だけ、障害手当金は一時金](https://mainichi-lab.com/read/shogai-nenkin-tokyu-3kyu-kosei-nomi-shogai-teatekin-ichijikin-nintei-kijun-hayami-hyo)
+
 ## 65歳以上と季節雇用の失業給付（65歳以上の高年齢求職者給付金と、季節的に働く人の特例一時金。対象、30日分・50日分、基本手当日額の上限下限、手続きと期限、40日分の暫定措置を、厚生労働省・ハローワークの案内と条文で整理）
 
 - [65歳以上の失業給付：高年齢求職者給付金は30日分か50日分、特例一時金は当分の間40日分。手続きと期限](https://mainichi-lab.com/read/koureisha-shitsugyo-kyufu-kourei-kyushokusha-kyufukin-tokurei-ichijikin-30nichi-50nichi-40nichi-tetsuzuki-kazu-ichiran-guide)
