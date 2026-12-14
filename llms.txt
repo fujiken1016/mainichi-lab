@@ -251,6 +251,14 @@
 - [住民税はいつから・いつまで：1月1日の住所と前年の所得で決まる](https://mainichi-lab.com/read/juminzei-itsukara-1gatsu1nichi-zennen-shotoku-shinshakaijin-taishoku-tenkyo-calendar)
 - [住民税の納め方と納期：給与天引きは6月〜翌5月・普通徴収は年4回・年金天引きの月](https://mainichi-lab.com/read/juminzei-nofu-tokubetsu-choshu-futsu-choshu-nenkin-tenbiki-6gatsu-nouki-calendar)
 
+## 自動車税（令和8年度の税額・月割・廃車の還付・13年超の重課・軽自動車税を都道府県・市区町村の案内で整理）
+
+- [自動車税の数字まとめ：令和8年度は名称が変わり、環境性能割は廃止](https://mainichi-lab.com/read/jidoshazei-r8-meisho-hensei-kankyo-seino-wari-haishi-zeigaku-gessho-ichiran-guide)
+- [自動車税の排気量別の税額表：令和元年10月以降の登録は自家用乗用車で25,000円から](https://mainichi-lab.com/read/jidoshazei-haikiryo-betsu-zeigaku-r8-nendo-2019-10-ijo-izen-eigyoyo-hikaku-hyo)
+- [自動車税の月割と廃車の還付：新規登録は翌月から、4月1日の所有者に1年分](https://mainichi-lab.com/read/jidoshazei-tsukiwari-shinki-haisha-kanpu-meigi-henko-4gatsu1nichi-hayami-hyo)
+- [自動車税の13年超の重課とグリーン化特例：ガソリン車13年・ディーゼル車11年](https://mainichi-lab.com/read/jidoshazei-13nen-ijo-juka-green-ka-gasoline-diesel-11nen-hybrid-taisho-gai-hyo)
+- [軽自動車税の税額と重課：月割りがなく、4月1日の所有者に全額かかる](https://mainichi-lab.com/read/jidoshazei-kei-nenji-zeigaku-tsukiwari-nashi-haisha-kanpu-juka-13nen-hyo)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
