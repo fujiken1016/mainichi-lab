@@ -235,6 +235,14 @@
 - [NISAの税金の表：非課税になるもの・通算できない損失・配当の受取方法](https://mainichi-lab.com/read/shin-nisa-hikazei-sonshitsu-tsusan-kurikoshi-haito-uketori-hikaku-hyo)
 - [NISAの手続き：口座開設・金融機関の変更・住所変更の届出と期限](https://mainichi-lab.com/read/shin-nisa-kouza-kaisetsu-kinyu-kikan-henko-todokede-kigen-calendar)
 
+## 国民健康保険（令和8年度の上限113万円・保険料の計算式・軽減の判定・加入と脱退の手続きを自治体・国税庁の案内で整理）
+
+- [国民健康保険の数字まとめ：令和8年度の上限113万円・軽減・手続き14日](https://mainichi-lab.com/read/kokuho-r8-jogen-113man-keigen-tetsuzuki-14nichi-kazu-ichiran-guide)
+- [国民健康保険料の計算式：所得別の年額表（令和8年度・西宮市の料率の例）](https://mainichi-lab.com/read/kokuho-hokenryo-keisanshiki-shotoku-betsu-nishinomiya-r8-hyo)
+- [国民健康保険料の上限113万円：4つの区分と、上限に届く所得の目安](https://mainichi-lab.com/read/kokuho-jogen-113man-shotoku-ikura-4kubun-hayami-hyo)
+- [国民健康保険料の7割・5割・2割軽減：世帯人数別の判定表と給与収入の目安](https://mainichi-lab.com/read/kokuho-keigen-7wari-5wari-2wari-setai-ninzu-betsu-hantei-hyo)
+- [国民健康保険の加入・脱退の手続き：14日以内の期限と、失業時の軽減・減免](https://mainichi-lab.com/read/kokuho-kanyu-dattai-14nichi-shitsugyo-keigen-genmen-tetsuzuki-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
