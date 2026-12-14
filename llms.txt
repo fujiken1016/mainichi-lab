@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 介護保険料（65歳以上の保険料・所得段階・年金天引き・40〜64歳・滞納を厚生労働省と市区町村・協会けんぽの案内で整理）
+
+- [介護保険料（65歳以上）の数字まとめ：全国平均は月6,225円、年額18万円以上の年金は天引き](https://mainichi-lab.com/read/kaigo-hokenryo-65sai-ijo-r8-zenkoku-heikin-6225en-13dankai-nenkin-tenbiki-18man-taino-kazu-ichiran-guide)
+- [介護保険料の所得段階：国の標準は13段階。基準額×乗率で決まる（令和8年度）](https://mainichi-lab.com/read/kaigo-hokenryo-shotoku-dankai-13dankai-kokuhyojun-kijungaku-joritsu-82man6500-r8-hyo)
+- [介護保険料の年金天引き：年額18万円以上が対象。4・6・8月は仮徴収](https://mainichi-lab.com/read/kaigo-hokenryo-nenkin-tenbiki-18man-karichoshu-honchoshu-futsuchoshu-nenmatsu-chosei-hyo)
+- [40〜64歳の介護保険料：協会けんぽは1.62%を労使折半。40歳の誕生日の前日の月から](https://mainichi-lab.com/read/kaigo-hokenryo-40sai-64sai-dai2go-kyokai-kenpo-1-62-roshi-origan-itsukara-itsumade-hyo)
+- [介護保険料を滞納すると：1年で償還払い、1年6か月で差止め、2年で負担3割](https://mainichi-lab.com/read/kaigo-hokenryo-taino-1nen-1nen6kagetsu-2nen-kyufu-seigen-3wari-genmen-sodan-hyo)
+
 ## 国民年金の免除・猶予（令和8年度の保険料・所得基準・学生納付特例・追納・育児免除を日本年金機構の案内で整理）
 
 - [国民年金保険料の免除・猶予の数字まとめ：令和8年度は月17,920円。育児免除も始まった](https://mainichi-lab.com/read/kokunen-nenkin-menjo-nofu-yuyo-r8-hokenryo-17920en-zengaku-gakusei-tsuino-ikuji-menjo-kazu-ichiran-guide)
