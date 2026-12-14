@@ -183,6 +183,15 @@
 - [同居特別障害者の75万円はどんなとき？親・子・配偶者・入院・施設・16歳未満の判定表](https://mainichi-lab.com/read/shogaisha-koujo-doukyo-tokubetsu-75man-oya-ko-16sai-miman-hantei-hyo)
 - [障害者控除の手続きの日付表：年末調整・確定申告・出し忘れ・さかのぼりの期限（令和8年分）](https://mainichi-lab.com/read/shogaisha-koujo-nenmatsu-chosei-kakutei-shinkoku-wasureta-sakanobori-calendar)
 
+## 地震保険料控除（所得税5万円・住民税2.5万円・旧長期損害保険料・節税額・対象の保険・5年一括払い・手続きを国税庁の一次資料で整理）
+
+- [地震保険料控除は所得税5万円・住民税2.5万円まで：対象・節税額・手続きの数字まとめ（令和8年分）](https://mainichi-lab.com/read/jishin-hoken-koujo-r8-5man-2man5sen-kingaku-taisho-tetsuzuki-kazu-ichiran-guide)
+- [地震保険料控除の計算表：支払保険料別の控除額と旧長期損害保険料の併用（令和8年分）](https://mainichi-lab.com/read/jishin-hoken-koujo-keisan-shiharai-hokenryo-betsu-kojogaku-kyu-chokisonpo-heiyo-hyo)
+- [地震保険料控除でいくら戻る？税率の帯別・保険料別の節税額の表（令和8年分）](https://mainichi-lab.com/read/jishin-hoken-koujo-ikura-modoru-zeiritsu-shotoku-betsu-hyo)
+- [地震保険料控除の対象になる保険・ならない保険：火災保険・賃貸・共済・別居の親の判定表](https://mainichi-lab.com/read/jishin-hoken-koujo-taisho-kasai-hoken-chintai-kyosai-hantei-hyo)
+- [地震保険の5年一括払い・月払い・解約・更新で控除はどうなる？年別の判定表](https://mainichi-lab.com/read/jishin-hoken-koujo-5nen-ichijibarai-tsukibarai-kaiyaku-koushin-nenbetsu-hyo)
+- [地震保険料控除の手続きの日付表：控除証明書・年末調整・確定申告・出し忘れ（令和8年分）](https://mainichi-lab.com/read/jishin-hoken-koujo-nenmatsu-chosei-kakutei-shinkoku-shomeisho-wasureta-calendar)
+
 ## 出産・育休のお金（出産手当金・育児休業給付金・一時金・保険料免除・児童手当を一次資料で整理）
 
 - [出産から育休までに受け取るお金の早見表：いつ・いくら・どこに申請か（月給30万円の例）](https://mainichi-lab.com/read/shussan-ikuji-okane-nagare-kingaku-hayami)
