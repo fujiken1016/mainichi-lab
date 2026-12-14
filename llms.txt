@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 指定難病の医療費助成（自己負担・上限額・所得区分・対象・手続きを、難病法・厚生労働省・自治体の案内で整理）
+
+- [指定難病の医療費助成：窓口は2割（もとが3割の人）、月の上限は0円〜30,000円、対象は348疾病](https://mainichi-lab.com/read/nanbyo-iryohi-josei-shitei-nanbyo-348shippei-2wari-jogen-0en-30000en-taisho-shotoku-tetsuzuki-ichiran-guide)
+- [指定難病の自己負担上限額：月0円〜30,000円、人工呼吸器等は1,000円](https://mainichi-lab.com/read/nanbyo-iryohi-jikofutan-jogen-gaku-2500en-10000en-20000en-30000en-koukaku-choki-jinko-kokyuki-1000en-hyo)
+- [指定難病の所得区分：市町村民税の所得割7.1万円・25.1万円と、本人の収入等82万6,500円で分かれる](https://mainichi-lab.com/read/nanbyo-iryohi-shotoku-kubun-hantei-shichosonzei-71000en-251000en-nenshu-826500en-setai-hoken-hyo)
+- [指定難病の医療費助成の対象：重症度分類を満たす人と、軽症でも医療費が月33,330円超の月が3回以上ある人](https://mainichi-lab.com/read/nanbyo-iryohi-taisho-shitei-nanbyo-348shippei-jushodo-bunrui-keisho-kogaku-33330en-3kai-hantei-hyo)
+- [指定難病の医療費助成の手続き：臨床調査個人票で申請し、開始日は申請日の原則1か月前まで](https://mainichi-lab.com/read/nanbyo-iryohi-tetsuzuki-rinsho-chosa-kojinhyo-shiteii-sakanoboru-1kagetsu-3kagetsu-juryosha-sho-koshin-hyo)
+
 ## 子どもの医療費の国の助成（小児慢性特定疾病と育成医療の自己負担・上限額・所得区分・手続きを、児童福祉法・厚生労働省・自治体の案内で整理）
 
 - [小児慢性特定疾病と育成医療のちがい：負担は2割と1割、月の上限は0円〜20,000円](https://mainichi-lab.com/read/shoman-ikusei-kodomo-iryohi-josei-2seido-hikaku-2wari-1wari-jogen-0en-20000en-taisho-shotoku-tetsuzuki-ichiran-guide)
