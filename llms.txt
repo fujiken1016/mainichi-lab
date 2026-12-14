@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 高額介護合算療養費（年額の限度額・計算の順番・合算できないもの・申請の時期と期限を国と自治体の案内で整理）
+
+- [高額介護合算療養費の数字まとめ：年額の上限、8月〜7月の計算、対象外、申請（令和8年）](https://mainichi-lab.com/read/gassan-ryoyohi-r8-nengaku-gendogaku-212man-34man-8gatsu-7gatsu-taishogai-shinsei-kazu-ichiran-guide)
+- [高額介護合算療養費の限度額（年額）：70歳未満は212万〜34万円、70歳以上は212万〜19万円](https://mainichi-lab.com/read/gassan-ryoyohi-gendogaku-nengaku-70sai-miman-212man-141man-67man-60man-34man-70sai-ijo-56man-31man-19man-hyo)
+- [高額介護合算療養費の計算：70〜74歳を先に引いて按分する順番と、杉並区の例の検算](https://mainichi-lab.com/read/gassan-ryoyohi-keisan-70sai-ijo-saki-anbun-suginami-rei-kensan-500en-hyo)
+- [高額介護合算療養費で合算できないもの：差額ベッド・食費居住費・21,000円未満・福祉用具](https://mainichi-lab.com/read/gassan-ryoyohi-taishogai-sagaku-bed-shokuhi-kyojuhi-21000en-miman-fukushi-yogu-jutaku-kaishu-hyo)
+- [高額介護合算療養費の申請：案内が届く時期、自己負担額証明書、期限は保険者で違う](https://mainichi-lab.com/read/gassan-ryoyohi-shinsei-tsuchi-jiki-jikohutangaku-shomeisho-kigen-jichitai-betsu-hyo)
+
 ## 介護サービスの自己負担（負担割合・高額介護サービス費・補足給付・2割負担の議論を厚生労働省と自治体の案内で整理）
 
 - [介護サービスの自己負担：1〜3割の判定、高額介護サービス費の上限、食費・居住費（令和8年8月〜）](https://mainichi-lab.com/read/kaigo-futan-r8-8-wariai-1-2-3wari-kogaku-jogen-44400en-hokyu-kyufu-kazu-ichiran-guide)
