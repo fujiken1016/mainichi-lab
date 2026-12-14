@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## ひとり親家庭等の医療費助成（窓口の払い方の5つの型、対象、所得制限、申請と更新を、東京都と8つの自治体の案内で整理）
+
+- [ひとり親家庭等医療費助成とは：払い方は自治体ごとに5つの型。対象・所得制限・手続きも](https://mainichi-lab.com/read/hitorioya-iryohi-josei-maruoya-jichitai-betsu-5gata-hikaku-1wari-500en-3bunno2-zengaku-shotoku-seigen-18sai-tetsuzuki-ichiran-guide)
+- [ひとり親家庭等医療費助成の払い方：東京は1割と月の上限、堺市は1日500円、千葉市は後で戻す](https://mainichi-lab.com/read/hitorioya-iryohi-josei-jissai-madoguchi-futan-1wari-18000en-500en-2nichi-3bunno2-zengaku-shokuji-taishogai-jichitai-betsu-hyo)
+- [ひとり親家庭等医療費助成の対象：離婚・死別などの8つの場合、子は18歳の年度末まで、生活保護は対象外](https://mainichi-lab.com/read/hitorioya-iryohi-josei-taisho-rikon-shibetsu-18sai-nendomatsu-20sai-jijitsukon-seikei-dokyo-seikatsuhogo-taishogai-hantei-hyo)
+- [ひとり親家庭等医療費助成の所得制限：本人208万円、1人増で38万円、養育費は8割加算](https://mainichi-lab.com/read/hitorioya-iryohi-josei-shotoku-seigen-208man-246man-yoikuhi-8wari-8man-10man-koujo-keisan-reidai-jido-fuyo-teate-junkyo-hyo)
+- [ひとり親家庭等医療費助成の手続き：助成は申請日から、毎年の現況届、結婚は届出](https://mainichi-lab.com/read/hitorioya-iryohi-josei-tetsuzuki-shinsei-bi-tsugi-tsuki-genkyotodoke-koshin-konin-hoken-henko-todokede-ichiran-hyo)
+
 ## 特定疾病療養受療証（人工透析・血友病・HIVの月1万円の上限、2万円になる人の判定、手続き、窓口の払い方を、健康保険法施行令・協会けんぽ・自治体の案内で整理）
 
 - [特定疾病療養受療証とは：対象は透析・血友病・HIV、上限は医療機関ごとに月1万円（透析の上位所得は2万円）](https://mainichi-lab.com/read/tokutei-shippei-ryoyo-jukyusho-3shippei-toseki-ketsuyubyo-hiv-10000en-20000en-shinsei-getsu-shonichi-tetsuzuki-ichiran-guide)
