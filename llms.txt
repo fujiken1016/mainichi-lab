@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 特定疾病療養受療証（人工透析・血友病・HIVの月1万円の上限、2万円になる人の判定、手続き、窓口の払い方を、健康保険法施行令・協会けんぽ・自治体の案内で整理）
+
+- [特定疾病療養受療証とは：対象は透析・血友病・HIV、上限は医療機関ごとに月1万円（透析の上位所得は2万円）](https://mainichi-lab.com/read/tokutei-shippei-ryoyo-jukyusho-3shippei-toseki-ketsuyubyo-hiv-10000en-20000en-shinsei-getsu-shonichi-tetsuzuki-ichiran-guide)
+- [特定疾病療養受療証の対象：人工透析・血友病・HIVの書き方の違いと、年齢・保険ごとの上限額の表](https://mainichi-lab.com/read/tokutei-shippei-ryoyo-taisho-3shippei-jogen-10000en-20000en-toseki-ketsuyubyo-hiv-70sai-hoken-betsu-hyo)
+- [透析の上限が2万円になる人：健保は標準報酬月額53万円以上、国保は世帯の所得が600万円超か不明](https://mainichi-lab.com/read/tokutei-shippei-ryoyo-toseki-20000en-hantei-hyoho-53man-83man-kokuho-600man-shotoku-fumei-kokiko-hoken-betsu-hyo)
+- [特定疾病療養受療証の手続き：医師の意見が要り、申請月の初日から使え、さかのぼれない](https://mainichi-lab.com/read/tokutei-shippei-ryoyo-tetsuzuki-shinsei-sho-ikensho-shinsei-getsu-shonichi-sakanoboru-nashi-maina-hokensho-kigen-hyo)
+- [特定疾病療養受療証の窓口の払い方：医療機関ごと・入院と外来ごとに上限、薬局は外来分と合算、食事代は対象外](https://mainichi-lab.com/read/tokutei-shippei-ryoyo-madoguchi-iryokikan-betsu-nyuin-gairai-yakkyoku-gassan-kogaku-ryoyohi-shokuji-taishogai-gendogaku-nintei-sho-chigai-hyo)
+
 ## 指定難病の医療費助成（自己負担・上限額・所得区分・対象・手続きを、難病法・厚生労働省・自治体の案内で整理）
 
 - [指定難病の医療費助成：窓口は2割（もとが3割の人）、月の上限は0円〜30,000円、対象は348疾病](https://mainichi-lab.com/read/nanbyo-iryohi-josei-shitei-nanbyo-348shippei-2wari-jogen-0en-30000en-taisho-shotoku-tetsuzuki-ichiran-guide)
