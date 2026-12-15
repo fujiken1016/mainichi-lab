@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 相続の民法のルール（相続放棄・遺留分・配偶者居住権・自筆証書遺言を、民法の条文と法務省・裁判所のページで整理）
+
+- [相続の民法のルールまとめ：法定相続人・相続放棄・遺留分・配偶者居住権・遺言書](https://mainichi-lab.com/read/sozoku-minpo-matome-hotei-sozokunin-sozokubun-hoki-iryubun-kyojuken-yuigon-kigen-ichiran-guide)
+- [相続放棄と限定承認：3か月の期限と家庭裁判所の手続](https://mainichi-lab.com/read/sozoku-hoki-genteishonin-3kagetsu-kumae-saikenshi-katei-saibansho-moshitate-tetsuzuki-hantei-hyo)
+- [遺留分侵害額請求のしくみ：請求できる期間と金額の目安](https://mainichi-lab.com/read/iryubun-shingai-gaku-seikyu-1nen-10nen-sozokunin-wariai-keisan-reidai-hantei-hyo)
+- [配偶者居住権と配偶者短期居住権：住んでいた家に住み続けるルール](https://mainichi-lab.com/read/haigusha-kyojuken-tanki-kyojuken-sozoku-jutaku-torokiyu-kikan-hantei-hyo)
+- [自筆証書遺言の書き方と法務局の保管制度：方式と手続](https://mainichi-lab.com/read/yuigon-jihitsu-shosho-hokan-seido-houmukyoku-hoshiki-kensa-fuyo-hantei-hyo)
+
 ## クーリング・オフと契約のルール（訪問販売・電話勧誘販売・特定継続的役務提供・通信販売の期間と通知を、消費者庁の特定商取引法ガイドと条文で整理）
 
 - [クーリング・オフのまとめ：訪問販売・通信販売・継続的役務の期間と通知の違い](https://mainichi-lab.com/read/cooling-off-seido-matome-houmon-tsuhan-keizoku-ekimu-renso-kikan-ichiran-guide)
