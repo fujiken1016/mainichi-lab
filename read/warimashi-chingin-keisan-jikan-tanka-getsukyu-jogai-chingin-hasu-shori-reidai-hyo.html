@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>割増賃金の計算の早見表：時間単価・月給の除外賃金・端数処理・計算例 | 毎日ラボ</title>
+<meta name="description" content="割増賃金の計算を、2026年12月15日に確認した労働基準法37条・施行規則19〜21条と、厚生労働省の案内でまとめました。賃金の決め方ごとの時間単価・基礎に入れない賃金・端数処理と、月給の仮の計算例です。">
+<link rel="canonical" href="https://mainichi-lab.com/read/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo">
+<meta property="og:site_name" content="毎日ラボ">
+<meta property="og:title" content="割増賃金の計算の早見表：時間単価・月給の除外賃金・端数処理・計算例">
+<meta property="og:description" content="割増賃金の式、賃金の決め方ごとの時間単価、基礎に入れない賃金、端数処理、月給の仮の計算例、全額払の原則をまとめました。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mainichi-lab.com/read/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo">
+<meta property="og:image" content="https://mainichi-lab.com/read/img/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo/og_own.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mainichi-lab.com/read/img/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo/og_own.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style id="read-visual">
+.tscroll::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
+@media(min-width:640px){.tscroll::before{display:none}}
+.prose .tscroll td,.prose .tscroll th[scope=col]{white-space:nowrap}
+.prose .tscroll th[scope=row]{min-width:12em}
+:root{--shadow-sm:0 1px 2px rgba(23,23,34,.06),0 1px 3px rgba(23,23,34,.10)}
+.prose h1{font-size:1.875rem;line-height:1.4;margin:22px 0 12px}
+.prose>h2{font-size:1.375rem;line-height:1.4;margin:52px 0 12px;padding-top:0}
+.prose>h2::before{content:"";display:block;width:32px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:12px}
+.prose>p{margin-top:1.25rem}
+.prose>h3{font-size:1.1875rem;line-height:1.4;margin:32px 0 8px}
+.prose figure.pic{margin:20px 0 24px}
+.prose figure.pic.top{margin:16px 0 24px}
+.prose figure.pic img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-sm);background:var(--accent-soft)}
+.prose figure.pic figcaption{font-size:.9375rem;line-height:1.85;color:var(--sub);margin-top:8px}
+.prose nav[aria-label="目次"]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 10px;margin:28px 0 8px}
+.prose nav[aria-label="目次"] h2{font-size:1.375rem;line-height:1.4;margin:12px 0 0}
+.prose nav.related-posts ul.post-list{padding-left:0}
+.prose nav.related-posts li a.rl{position:relative;min-height:79px;padding:15px 0 15px 128px}
+.prose nav.related-posts .rt{position:absolute;left:0;top:15px;width:112px;height:63px;border-radius:8px;object-fit:cover}
+@media(prefers-color-scheme:dark){.prose figure.pic img,.prose nav.related-posts .rt{filter:brightness(.88)}}
+.prose h1,.prose h2,.prose h3,.prose p,.prose li,.prose a,.prose figcaption{word-break:auto-phrase}
+.prose h1,.prose h2,.prose h3{text-wrap:balance}
+.prose p,.prose li,.prose td,.prose th,.prose figcaption{text-wrap:pretty}
+.prose th,.prose nav li a{text-wrap:balance}
+@media(min-width:1024px){.prose td{text-wrap:balance}}
+.prose td{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose .tscroll.rs th[scope=row]{min-width:0;white-space:nowrap}
+.prose .tscroll.fit th[scope=col]{white-space:normal;line-height:1.45;vertical-align:bottom}
+.prose .tscroll.fit::before{display:none}
+.prose .tscroll.fit th:not(:last-child),.prose .tscroll.fit td:not(:last-child){padding-right:4px!important}
+/* J1187(K96): 3列以上の文章表は375pxで列が約100pxに潰れ6行に割れる＝1行を1枚のカードにする（手本：マイベストの比較は1商品1カード） */
+@media(max-width:560px){
+.prose .tw.cards{overflow:visible!important}
+.prose table.t-cards,.prose table.t-cards tbody{display:block;width:100%;min-width:0}
+.prose table.t-cards caption{display:block}
+.prose table.t-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.prose table.t-cards tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+.prose table.t-cards th[scope=row],.prose table.t-cards td{display:block;border:0!important;padding:8px 0 0!important;white-space:normal!important;text-align:left;line-height:1.7}
+.prose table.t-cards th[scope=row]{padding-top:0!important;font-size:1rem;color:var(--ink)}
+.prose table.t-cards td::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
+}
+</style>
+<script type="text/plain" async data-sl-ads="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
+<script src="/consent.js" data-ga="G-XRJ40EFR6C" data-host="(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "image": "https://mainichi-lab.com/read/img/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo/hero_own.webp", "headline": "割増賃金の計算の早見表：時間単価・月給の除外賃金・端数処理・計算例", "description": "割増賃金の計算を、2026年12月15日に確認した労働基準法37条・施行規則19〜21条と、厚生労働省の案内でまとめました。賃金の決め方ごとの時間単価・基礎に入れない賃金・端数処理と、月給の仮の計算例です。", "inLanguage": "ja", "datePublished": "2026-12-15T10:00:00+09:00", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "フジケン", "url": "https://mainichi-lab.com/about"}, "publisher": {"@type": "Organization", "name": "毎日ラボ", "url": "https://mainichi-lab.com/"}, "isAccessibleForFree": true, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mainichi-lab.com/read/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo"}, "url": "https://mainichi-lab.com/read/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo"}</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "毎日ラボ", "item": "https://mainichi-lab.com/"}, {"@type": "ListItem", "position": 2, "name": "読みもの", "item": "https://mainichi-lab.com/read/"}, {"@type": "ListItem", "position": 3, "name": "割増賃金の計算の早見表：時間単価・月給の除外賃金・端数処理・計算例", "item": "https://mainichi-lab.com/read/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo"}]}
+</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><a href="/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-right:8px"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 19l-5-10V3"/><path d="M7.5 15h9"/></svg>毎日ラボ</a></div>
+    <nav class="gnav">
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/" aria-current="page">読みもの</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap prose">
+    <p class="crumb"><a href="/">ホーム</a><span>›</span><a href="/read/">読みもの</a><span>›</span>割増賃金の計算</p>
+
+    <h1>割増賃金の計算の早見表：時間単価・月給の除外賃金・端数処理・計算例</h1>
+    <p class="meta">2026年12月15日 ／ フジケン</p>
+    <script src="/readmeta.js"></script>
+
+<figure class="pic top">
+      <img src="/read/img/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo/hero_own.webp" width="1440" height="1483" alt="割増賃金の計算の全体像。時間単価、基礎賃金、率と時間、端数処理の四つ" fetchpriority="high">
+      <figcaption>図1：割増賃金の計算の全体像</figcaption>
+    </figure>
+    <p>割増賃金は、<strong>1時間当たりの賃金に、割増の率と時間数を掛けて</strong>出します。計算の式は労働基準法37条と施行規則19〜21条にあります。令和8年12月15日にe-Govで確認した版の条文と、厚生労働省・労働局の案内で整理しました。</p>
+    <p>全体像は<a href="/read/jikan-gai-rodo-warimashi-chingin-hayami-hyo-36-kyotei-joge-37jo-keisan-matome">時間外労働と割増賃金の早見表</a>、率の詳細は<a href="/read/warimashi-chingin-ritsu-25pasento-50pasento-35pasento-60jikan-shinya-kyujitsu-daikyu-hayami-hyo">割増率の記事</a>、上限は<a href="/read/rodo-jikan-joge-36-kyotei-tokubetsu-joko-45jikan-360jikan-720jikan-kyujitsu-rodo-hayami-hyo">労働時間の上限の記事</a>、出ない場合は<a href="/read/zangyo-dai-kanri-kantoku-sha-minashi-rodo-jikan-kotei-zangyo-dai-jikou-3nen-hayami-hyo">残業代が出ないと言われる場合の記事</a>にあります。</p>
+
+
+    <nav class="related-posts" aria-label="目次">
+      <details><summary><h2>目次</h2><span class="cnt">9項目</span></summary>
+      <ul>
+        <li><a href="#shiki">1. 計算の基本の形</a></li>
+        <li><a href="#tanka">2. 1時間当たりの賃金</a></li>
+        <li><a href="#jogai">3. 基礎に入れない賃金</a></li>
+        <li><a href="#rei">4. 月給の仮の例</a></li>
+        <li><a href="#hasu">5. 端数の処理</a></li>
+        <li><a href="#zengaku">6. 全額払の原則</a></li>
+        <li><a href="#mae">前提と確認できなかったこと</a></li>
+        <li><a href="#matome">まとめ</a></li>
+        <li><a href="#shuten">出典</a></li>
+      </ul></details>
+    </nav>
+
+
+    <h2 id="shiki">1. 計算の基本の形</h2>
+    <p>労働基準法37条1項は、法定の時間を超えて働かせたときと法定休日に働かせたときに、<strong>通常の労働時間の賃金の計算額に一定の率を掛けた割増賃金</strong>を払うよう定めています。施行規則19条は、その「通常の賃金の計算額」を、時間数にかける1時間当たりの金額として定めています。</p>
+    <figure class="pic">
+      <img src="/read/img/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo/f2.webp" width="1440" height="1321" alt="割増賃金を出す手順。基礎賃金を決める、1時間当たりの賃金を出す、時間数と率を当てる、端数を処理する" loading="lazy">
+      <figcaption>図2：割増賃金を出す手順</figcaption>
+    </figure>
+    <p>率は、法定時間外が<strong>25％以上</strong>、月60時間を超えた時間外が<strong>50％以上</strong>、法定休日が<strong>35％以上</strong>、深夜（午後10時〜午前5時）が<strong>25％以上</strong>です。時間外が深夜に及べば50％以上、休日が深夜に及べば60％以上、60時間超の時間外が深夜に及べば75％以上です（公式ページの記載の要約。率の細かい条件は<a href="/read/warimashi-chingin-ritsu-25pasento-50pasento-35pasento-60jikan-shinya-kyujitsu-daikyu-hayami-hyo">割増率の記事</a>）。</p>
+    <p>法定休日に8時間を超えて働いても、時間外の25％は足しません（厚生労働省のQ&amp;A）。深夜が重なれば35％＋25％で60％以上です。割増の対象は、法定の時間を超えた分です（兵庫労働局の案内）。</p>
+
+    <h2 id="tanka">2. 1時間当たりの賃金は決め方で変わる</h2>
+    <p>1時間当たりの賃金は、賃金の決め方ごとに表1のように出します。<strong>割る数は、法定の時間ではなく所定労働時間</strong>です。所定労働時間が7時間なら、日給は7時間で割ります。</p>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：賃金の決め方ごとの1時間当たりの賃金（施行規則19条1項）（※＝条文の要旨）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">賃金の決め方</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">1時間当たりの賃金の出し方</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">時間給<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">その金額</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">日給<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">日給額÷1日の所定労働時間数（日によって違うときは1週間の1日平均）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">週給<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">週給額÷週の所定労働時間数（週によって違うときは4週間の1週平均）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">月給<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">月給額÷月の所定労働時間数（月によって違うときは1年間の1か月平均）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">年俸など月・週以外<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">前の各号に準じて算定</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">出来高払制その他の請負制<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">賃金総額÷その期間の総労働時間数（割増の部分だけなら×0.25・×0.35）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">二つ以上の組み合わせ<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;;vertical-align:top">部分ごとに算定した額の合計</td></tr></tbody></table></div>
+    <p>仮の例で、日給10,500円・所定7時間なら、10,500円÷7で1,500円です。法定の8時間で割る1,312.5円ではありません（筆者の計算）。同じ1,500円は、日給12,000円・所定8時間でも、週給60,000円・所定40時間でも出ます。時給1,200円なら、時間外は1,200円×1.25で1,500円です（仮の例・筆者の計算）。</p>
+    <p>月給は、月によって所定労働時間が違うのが普通なので、<strong>1年間の1か月平均</strong>で割ります。兵庫労働局は、その出し方を「(365−年間の所定休日)×1日の所定労働時間÷12」と示しています。</p>
+    <figure class="pic">
+      <img src="/read/img/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo/f3.webp" width="1440" height="650" alt="月給の対象260,000円を月平均所定労働時間約163.33時間で割ると、1時間当たりの賃金は約1,592円" loading="lazy">
+      <figcaption>図3：月給から時間単価を出す仮の例</figcaption>
+    </figure>
+    <p>仮の例で、年間所定休日が120日・1日8時間なら、(365−120)×8÷12で約163.33時間です。割増賃金の基礎になる月給が260,000円なら、260,000円÷約163.33時間で約1,591.84円です。円未満は50銭以上を切り上げるので、<strong>1,592円</strong>です（仮の例・筆者の計算）。</p>
+    <p>出来高払制は、基礎となる賃金の総額を総労働時間で割ります。仮の例で、出来高給300,000円・総労働時間200時間なら、1時間当たり1,500円です。時間外が10時間あれば、この金額に<strong>0.25だけ</strong>掛けて375円、10時間で3,750円です（仮の例・筆者の計算）。通常の賃金部分はすでに出来高で払われているためです（兵庫労働局の案内）。</p>
+
+    <h2 id="jogai">3. 基礎に入れない賃金</h2>
+    <p>割増賃金の基礎から外す賃金は、37条5項と施行規則21条に決まっています。<strong>家族手当・通勤手当・別居手当・子女教育手当・住宅手当・臨時に支払われた賃金・1か月を超える期間ごとに支払われる賃金</strong>の七つです。</p>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表2：割増賃金の基礎に入れない賃金（37条5項・施行規則21条）（※＝公式ページの記載の要約）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">基礎に入れないもの</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">注意</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">家族手当<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">名称でなく実質で判断。家族数に関係なく一律に払うものは基礎に入れる（厚生労働省の解説）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">通勤手当<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">距離に関係なく一律に払うものは基礎に入れる（同上）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">別居手当・子女教育手当・住宅手当<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">施行規則21条に限って列挙されている</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">臨時に支払われた賃金<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">結婚祝金など。毎月決まって払うものは含まれない</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">1か月を超える期間ごとに支払われる賃金<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;;vertical-align:top">賞与など。ただし年俸で賞与の額があらかじめ確定している部分は基礎に入れる</td></tr></tbody></table></div>
+    <p>名称で決まるのではなく、実質で判断すると、厚生労働省の解説は説明しています。家族数に関係なく一律に払う家族手当や、距離に関係なく一律の通勤手当は、基礎に入れます。このため、手当の名前だけでは判断できません。仮の例では、基本給240,000円と職務手当20,000円の合計260,000円を基礎にして、通勤・住宅・家族の手当52,000円は外しました。外さなければ312,000円を基礎にすることになります（筆者の計算）。</p>
+    <p>年俸制でも、時間外・休日・深夜に働けば割増賃金が必要です。ただし、管理監督者などは別の扱いです（<a href="/read/zangyo-dai-kanri-kantoku-sha-minashi-rodo-jikan-kotei-zangyo-dai-jikou-3nen-hayami-hyo">適用除外の記事</a>）。</p>
+
+    <h2 id="rei">4. 月給の仮の例で計算する</h2>
+    <p>時間単価1,592円の仮の例で、表3に率ごとの金額を並べます。計算は、月給制でも日給制でも同じ形です。</p>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：月給の仮の例（月給の対象260,000円・年間所定休日120日・1日8時間。仮の例）（※＝筆者の計算）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">金額・時間</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">式</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">月平均所定労働時間<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">約163.33時間</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">(365−120)×8÷12</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">1時間当たりの賃金（円未満処理後）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1,592円</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">260,000円÷163.33時間＝約1,591.84円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">時間外1時間（25％）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">1,990円</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">1,592円×1.25</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">時間外が深夜に及ぶ1時間（50％）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">2,388円</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">1,592円×1.5</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">法定休日1時間（35％）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">約2,149円</td><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">1,592円×1.35＝2,149.2円</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">月60時間超の時間外1時間（50％）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 8px 8px 0;;vertical-align:top">2,388円</td><td style="padding:8px 0 8px 8px;;vertical-align:top">1,592円×1.5</td></tr></tbody></table></div>
+    <figure class="pic">
+      <img src="/read/img/warimashi-chingin-keisan-jikan-tanka-getsukyu-jogai-chingin-hasu-shori-reidai-hyo/f4.webp" width="1440" height="1143" alt="時間単価1,592円の仮の例で、時間外は1,990円、休日は約2,149円、時間外と深夜が重なると2,388円、60時間超と深夜が重なると2,786円" loading="lazy">
+      <figcaption>図4：率ごとの1時間当たりの金額（仮の例）</figcaption>
+    </figure>
+    <p><strong>例A：時間外40時間（うち5時間が深夜に及ぶ）</strong>。深夜に及ばない35時間は1,592円×1.25×35時間で69,650円です。深夜に及ぶ5時間は1,592円×1.5×5時間で11,940円です。合計は81,590円です（仮の例・筆者の計算）。</p>
+    <p><strong>例B：法定休日8時間（深夜なし）</strong>。1,592円×1.35×8時間で17,193.6円です。1か月の割増賃金の総額の円未満は50銭以上を切り上げるので、17,194円です。例Aと合わせて98,784円です（仮の例・筆者の計算）。</p>
+    <p><strong>例C：時間外75時間</strong>。月60時間までは25％、超えた15時間は50％です。1,592円×1.25×60時間で119,400円、1,592円×1.5×15時間で35,820円、合計155,220円です（仮の例・筆者の計算）。60時間は、1か月の起算日から時間外労働を足し上げて数えます。60時間を超えた分の割増賃金の代わりに休暇を与える代替休暇の換算率は、50％−25％で25％です。</p>
+
+    <h2 id="hasu">5. 端数の処理</h2>
+    <p>割増賃金の端数は、昭和63年3月14日基発第150号が処理の方法を示しています。表4の方法は、労働者の不利になるとは限らず事務を簡単にするためのものなので、24条と37条の違反としては扱わないと書かれています。</p>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表4：端数処理の場面（昭和63年3月14日基発第150号。公式ページの要旨）（※＝公式ページの記載の要約）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">場面</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">処理</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">1か月の時間外・休日・深夜の各時間数の合計<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">30分未満切捨て・30分以上1時間に切上げ（1日ごとの処理は認められず、1分単位が原則）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">1時間当たりの賃金額・割増賃金額の円未満<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">50銭未満切捨て・50銭以上1円に切上げ</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">1か月の割増賃金の各総額の円未満<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">同上（50銭未満切捨て・以上切上げ）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">1か月の賃金支払額（就業規則の定めが前提）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;;vertical-align:top">100円未満は50円未満切捨て・以上切上げ。1,000円未満は翌月に繰り越し可</td></tr></tbody></table></div>
+    <p>時間数の端数は、<strong>1か月の区分ごとの合計</strong>で処理します。仮の例で、1か月の時間外の合計が40時間20分なら40時間、40時間40分なら41時間です（筆者の計算）。<strong>1日ごとに30分未満を切り捨てる処理はできない</strong>と、厚生労働省は説明しています。</p>
+    <p>遅刻の5分を30分として賃金を差し引くような処理は、全額払の原則に反すると同じ文書に書かれています。表4の最後の行は、割増賃金の話ではなく賃金全体の支払額の端数です。</p>
+
+    <h2 id="zengaku">6. 全額払の原則と払われないとき</h2>
+    <p>24条1項は、賃金を<strong>通貨で、直接、その全額を</strong>払うよう定めています。法令や労使協定に基づく控除は例外です。割増賃金を払わないことは、37条の違反として119条の罰則（6か月以下の拘禁刑または30万円以下の罰金）の対象です。</p>
+    <p>請求できる期間や記録の保存期間は、本則は5年ですが、<strong>当分の間は3年</strong>です。表5に並べました。時効や付加金は<a href="/read/zangyo-dai-kanri-kantoku-sha-minashi-rodo-jikan-kotei-zangyo-dai-jikou-3nen-hayami-hyo">残業代が出ないと言われる場合の記事</a>にもあります。</p>
+    <div class="tw" style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表5：払われないときに関わる期間・罰則（条文の要旨）（※＝条文の要旨）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 0 8px 8px;border-bottom:2px solid var(--line);vertical-align:top">内容</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">賃金の請求権の時効<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">本則5年・当分の間3年（115条・附則143条3項）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">賃金台帳などの記録の保存<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">本則5年・当分の間3年（109条・附則143条1項）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">付加金（114条）<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">未払金と同額。請求は違反の時から本則5年・当分の間3年（附則143条2項）</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;;vertical-align:top;font-weight:700">37条違反の罰則<span style="color:var(--sub);font-size:.875rem;font-weight:400">※</span></th><td style="padding:8px 0 8px 8px;;vertical-align:top">6か月以下の拘禁刑または30万円以下の罰金（119条1号）</td></tr></tbody></table></div>
+    <p>金額の計算が合っているか確認するとき、厚生労働省は、労働契約書・出退勤や残業の記録・給与明細を持参すると話が早いと案内しています。賃金の不払いなどは、<strong>労働基準監督署</strong>に申告できます。どの窓口か分からないときは、<strong>総合労働相談コーナー</strong>が案内しています。2026年の労働基準法の改正は、審議会で議論されている段階で、法案は出ていません。割増賃金の計算のルールは、現時点で変わっていません。</p>
+
+        <h2 id="mae">前提と、確認できなかったこと</h2>
+    <ul>
+      <li>この記事は、2026年12月15日時点の情報です。厚生労働省の「確かめよう労働条件」・スタートアップ労働条件・兵庫労働局の割増賃金の案内・愛知労働局掲載の端数処理の通達の抜粋と、e-Govの労働基準法・同施行規則・割増賃金令に合わせました。</li>
+      <li>「筆者の計算」「筆者の例」と書いた部分は、条文や公的な案内の式・日数を、仮の数字に当てはめた計算です。条文や案内そのものの内容とは分けています</li>
+      <li>確認できなかったこと<ul><li>昭和63年3月14日基発第150号の原文（労働局のPDFと厚生労働省の解説の引用で確認しました。厚生労働省の解説には「昭62・3・14基発150号」と書いたページもあります）</li><li>家族手当や通勤手当が基礎に入る場合を分ける通達（昭22・11・5基発231号など）の原文</li><li>年俸制の賞与部分や出来高払制の個別の扱いの細部</li><li>中小企業の月60時間超の猶予に古い記載が残る公的ページがあること（現行は2023年4月1日から猶予なしで、条文と厚生労働省のリーフレットに合わせました）</li><li>公布前の法案の検討状況（e-Govは公布済みの法令だけです。割増賃金の計算に関わる改正は見当たりません）</li><li>個別の職場でどの手当が基礎賃金に入るかの判断</li></ul></li>
+    </ul>
+
+    <h2 id="matome">まとめ</h2>
+    <ul>
+      <li>割増賃金は、<strong>1時間当たりの賃金×率×時間</strong>です。1時間当たりの賃金は、賃金の決め方ごとに所定労働時間で割ります（施行規則19条）</li>
+      <li>家族・通勤・別居・子女教育・住宅の各手当と、臨時・1か月超の賃金は基礎に入れません。名称でなく実質で判断します（21条）</li>
+      <li>時間は1か月の区分ごとの合計で30分、円は50銭を境に処理します。1日ごとの切り捨てはできません</li>
+    </ul>
+    <p><strong>次にやること：</strong>計算の根拠は、<a href="https://www.check-roudou.mhlw.go.jp/qa/roudousya/chingin/q3.html" rel="noopener">厚生労働省の「確かめよう労働条件」の割増賃金のチェック方法のページ</a>で確認できます。迷ったときは、<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/kijyungaiyou/kijyungaiyou06.html" rel="noopener">厚生労働省の労働基準行政の相談窓口の案内</a>から、都道府県労働局・労働基準監督署の総合労働相談コーナーを探してください。</p>
+
+    <h2 id="shuten">出典（厚生労働省など）</h2>
+    <ul>
+      <li>厚生労働省「残業、早出や休日出勤による割増賃金のチェック方法を教えてください。｜確かめよう労働条件」。URL：https://www.check-roudou.mhlw.go.jp/qa/roudousya/chingin/q3.html。版・更新日の表示を確認できず。2026年12月15日に確認。</li>
+      <li>厚生労働省「スタートアップ労働条件 事業者のためのQ&A（割増賃金の計算）」。URL：https://www.startup-roudou.mhlw.go.jp/qa/zigyonushi/chingin/q2.html。版・更新日の表示を確認できず。2026年12月15日に確認。</li>
+      <li>厚生労働省 兵庫労働局「割増賃金について」。URL：https://jsite.mhlw.go.jp/hyogo-roudoukyoku/hourei_seido_tetsuzuki/roudoukijun_keiyaku/_79870/warimashi_chingin.html。版・更新日の表示を確認できず。2026年12月15日に確認。</li>
+      <li>厚生労働省 愛知労働局「賃金計算の端数の取扱い（昭和63年3月14日基発第150号）」。URL：https://jsite.mhlw.go.jp/aichi-roudoukyoku/var/rev0/0119/6636/hasuutoriatukai.pdf。版・更新日の表示を確認できず。2026年12月15日に確認。</li>
+      <li>厚生労働省「月60時間を超える時間外労働に対する割増賃金率の引上げ（中小企業の事業主向けリーフレット）」。URL：https://www.mhlw.go.jp/content/001317968.pdf。版・更新日の表示を確認できず。2026年12月15日に確認。</li>
+      <li>厚生労働省「労働基準行政の相談窓口」。URL：https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/kijyungaiyou/kijyungaiyou06.html。版・更新日の表示を確認できず。2026年12月15日に確認。</li>
+    </ul>
+    <h2 id="shuten2">出典（法令・その他）</h2>
+    <ul>
+      <li>e-Gov法令検索「労働基準法」（第24条・第37条・第109条・第115条・第119条・附則第143条）。URL：https://laws.e-gov.go.jp/law/322AC0000000049。令和8年12月15日にe-Govで確認した版。2026年12月15日に確認。</li>
+      <li>e-Gov法令検索「労働基準法施行規則」（第19条・第19条の2・第20条・第21条）。URL：https://laws.e-gov.go.jp/law/322M40000100023。令和8年12月15日にe-Govで確認した版。2026年12月15日に確認。</li>
+      <li>e-Gov法令検索「労働基準法第三十七条第一項の時間外及び休日の割増賃金に係る率の最低限度を定める政令」。URL：https://laws.e-gov.go.jp/law/406CO0000000005。令和8年12月15日にe-Govで確認した版。2026年12月15日に確認。</li>
+    </ul>
+    <p>労働時間の上限や割増賃金の扱いは、事業の種類・規模、働き方、会社の就業規則や労使協定の内容などによって変わります。この記事は一般的な仕組みの説明で、個別の判断ではありません。迷ったときは、厚生労働省の時間外労働・割増賃金の案内ページや、都道府県労働局・労働基準監督署の総合労働相談コーナーの案内で確認してください。</p>
+
+
+
+    <nav class="related-posts" aria-label="関連記事">
+      <h2>ほかの読みもの</h2>
+    <ul class="post-list">
+      <li><a class="rl" href="/read/jikan-gai-rodo-warimashi-chingin-hayami-hyo-36-kyotei-joge-37jo-keisan-matome"><img class="rt" src="/read/img/jikan-gai-rodo-warimashi-chingin-hayami-hyo-36-kyotei-joge-37jo-keisan-matome/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">時間外労働と割増賃金の早見表：36協定・上限規制・割増率・計算・時効</span><span class="m">2026年12月15日</span></a></li>
+      <li><a class="rl" href="/read/rodo-jikan-joge-36-kyotei-tokubetsu-joko-45jikan-360jikan-720jikan-kyujitsu-rodo-hayami-hyo"><img class="rt" src="/read/img/rodo-jikan-joge-36-kyotei-tokubetsu-joko-45jikan-360jikan-720jikan-kyujitsu-rodo-hayami-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">労働時間の上限と36協定の早見表：月45時間・年360時間・特別条項・休日労働</span><span class="m">2026年12月15日</span></a></li>
+      <li><a class="rl" href="/read/warimashi-chingin-ritsu-25pasento-50pasento-35pasento-60jikan-shinya-kyujitsu-daikyu-hayami-hyo"><img class="rt" src="/read/img/warimashi-chingin-ritsu-25pasento-50pasento-35pasento-60jikan-shinya-kyujitsu-daikyu-hayami-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">割増賃金の率の早見表：時間外25％・60時間超50％・休日35％・深夜25％</span><span class="m">2026年12月15日</span></a></li>
+      <li><a class="rl" href="/read/zangyo-dai-kanri-kantoku-sha-minashi-rodo-jikan-kotei-zangyo-dai-jikou-3nen-hayami-hyo"><img class="rt" src="/read/img/zangyo-dai-kanri-kantoku-sha-minashi-rodo-jikan-kotei-zangyo-dai-jikou-3nen-hayami-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">残業代が出ないと言われる場合の早見表</span><span class="m">2026年12月15日</span></a></li>
+      <li><a class="rl" href="/read/nenji-yukyu-chingin-heikin-chingin-tsujo-chingin-hyojun-hoshu-pato-keisan-reidai-hyo"><img class="rt" src="/read/img/nenji-yukyu-chingin-heikin-chingin-tsujo-chingin-hyojun-hoshu-pato-keisan-reidai-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">年次有給休暇の賃金の早見表：平均賃金・通常の賃金・標準報酬日額・パートの計算例</span><span class="m">2026年12月15日</span></a></li>
+      <li><a class="rl" href="/read/shuu20jikan-shakai-hoken-tedori-jikyu-betsu"><img class="rt" src="/read/img/shuu20jikan-shakai-hoken-tedori-jikyu-betsu/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">週20時間で社会保険に入ると手取りはいくら減る？時給別の試算（2026年）</span><span class="m">2026年11月29日</span></a></li>
+      <li><a class="rl" href="/read/rosai-kyugyo-hosho-kyufu-kingaku-kyufu-kiso-nichigaku-60pasento-tokubetsu-shikyukin-20pasento-taiki-3nichi-jigyonushi-6wari-keisan-reidai-hyo"><img class="rt" src="/read/img/rosai-kyugyo-hosho-kyufu-kingaku-kyufu-kiso-nichigaku-60pasento-tokubetsu-shikyukin-20pasento-taiki-3nichi-jigyonushi-6wari-keisan-reidai-hyo/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">労災の休業補償の金額（別制度：労災保険の休業補償）</span><span class="m">2026年12月15日</span></a></li>
+    </ul>
+    </nav>
+
+    
+
+    <p class="updated">2026年12月15日公開</p>
+    <a class="back" href="/read/">← 読みもの一覧へ</a>
+  </div>
+</main>
+
+<!-- trust:v1 --><aside class="trust-box" aria-label="このページの確かめ方と運営者" style="max-width:720px;width:calc(100% - 32px);margin:28px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.4);border-radius:12px;font-size:15px;line-height:1.8;text-align:left;box-sizing:border-box;color:inherit"><p style="margin:0 0 6px;font-weight:700">このページの確かめ方と運営者</p><p style="margin:0 0 6px"><b>確かめ方：</b>制度・法令・料金・ルールなどの事実は、公的機関や公式の資料で確かめ、確かめた日付と出典を本文または記事末尾に載せています。運営者が計算・集計・測定した数字は、そう分かるように書いています。確認できなかった点は断定しません。</p><p style="margin:0 0 4px"><b>運営者：</b>フジケン（個人事業主）</p><p style="margin:0"><a href="/about#policy" style="display:inline-block;min-height:48px;line-height:48px;color:inherit;text-decoration:underline">制作・検証ポリシーを見る</a></p></aside><!-- /trust:v1 -->
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-12-15">2026年12月15日</time>　最終更新：<time datetime="2026-12-15">2026年12月15日</time></p>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/disclaimer">免責事項</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+    <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
+  </div>
+</footer>
+<!-- wp7:v1 --><script src="/table-num.js?v=20261204" data-tabular="0" defer></script><!-- /wp7:v1 --></body>
+</html>
