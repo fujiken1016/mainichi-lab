@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 賃貸の民法・借地借家法のルール（敷金・原状回復・更新と解約・修繕と保証を、条文と法務省・国土交通省・裁判所の資料で整理）
+
+- [賃貸の民法・借地借家法のルールまとめ：敷金・原状回復・更新・解約・修繕・保証](https://mainichi-lab.com/read/chintai-minpo-matome-shikikin-genjo-kaifuku-koshin-kaiyaku-shuzen-hosho-kigen-ichiran-guide)
+- [敷金の返還のルール：いつ、いくら戻るのか（民法622条の2）](https://mainichi-lab.com/read/shikikin-henkan-622jo2-taikyo-seisan-hikazu-kigen-chintai-hantei-hyo)
+- [原状回復の範囲：通常損耗・経年変化と国土交通省ガイドラインの考え方](https://mainichi-lab.com/read/genjo-kaifuku-tsujo-sonmo-keinen-henka-guideline-keika-nensu-futan-wariai-hantei-hyo)
+- [賃貸の更新と解約：通知の期間と、定期借家のちがい](https://mainichi-lab.com/read/chintai-koshin-kaiyaku-moshiire-6kagetsu-seitoujiyu-teiki-shakuya-hantei-hyo)
+- [賃貸の修繕・家賃の減額・連帯保証人の極度額のルール](https://mainichi-lab.com/read/chintai-shuzen-chinryo-gengaku-kyokudogaku-rentai-hoshonin-hantei-hyo)
+
 ## 相続の民法のルール（相続放棄・遺留分・配偶者居住権・自筆証書遺言を、民法の条文と法務省・裁判所のページで整理）
 
 - [相続の民法のルールまとめ：法定相続人・相続放棄・遺留分・配偶者居住権・遺言書](https://mainichi-lab.com/read/sozoku-minpo-matome-hotei-sozokunin-sozokubun-hoki-iryubun-kyojuken-yuigon-kigen-ichiran-guide)
