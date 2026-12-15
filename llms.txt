@@ -299,6 +299,14 @@
 - [消費者契約法の取消権の期間と手続の早見表：1年・5年・返還の範囲](https://mainichi-lab.com/read/shohisha-keiyaku-ho-torikeshi-kikan-7jo-1nen-5nen-genzon-rieki-6jo-no2-tetsuzuki-hayami-hyo)
 - [消費者契約法の不当条項の早見表：免責・キャンセル料・一方的に害する条項](https://mainichi-lab.com/read/shohisha-keiyaku-ho-fuo-joko-8jo-9jo-10jo-cancel-ryo-heikin-songai-14-6percent-hayami-hyo)
 
+## 火災保険の水災補償（支払い基準・水災等地・ハザードマップ・保険金請求を、公的機関・業界団体の公表資料で整理）
+
+- [火災保険の水災補償の早見表：支払いの基準・水災等地・ハザードマップ・請求の流れ](https://mainichi-lab.com/read/kasai-hoken-suisai-hosho-hayami-hyo-shiharai-kijun-suisai-tokyu-hazard-map-seikyu-matome)
+- [火災保険の水災補償の支払い基準の早見表：床上浸水・地盤面45cm・損害割合30％](https://mainichi-lab.com/read/kasai-hoken-suisai-hosho-shiharai-kijun-yukashita-yukaue-45cm-songaigaku-30pasento-hayami-hyo)
+- [火災保険の水災等地の早見表：5区分・保険料との関係・市区町村ごとの確認](https://mainichi-lab.com/read/kasai-hoken-suisai-tokyu-5kubun-hokenryo-sanko-jun-ritsu-shichoson-betsu-hayami-hyo)
+- [水災補償とハザードマップの確認表：浸水想定・マンションの階数・家財](https://mainichi-lab.com/read/kasai-hoken-suisai-hazard-map-shinsui-souteikuiki-shinsuishin-mansion-kaisu-kakunin-hyo)
+- [火災保険の水災の保険金請求の早見表：写真・罹災証明書・手続の期限](https://mainichi-lab.com/read/kasai-hoken-suisai-hokenkin-seikyu-tetsuzuki-risai-shomeisho-shashin-kigen-3nen-hyo)
+
 ## 最低賃金（地域別・特定・時給への換算・下回るときの扱いを、厚生労働省・e-Gov法令で整理）
 
 - [最低賃金の早見表：地域別・特定・時給への換算・下回るとき](https://mainichi-lab.com/read/saitei-chingin-hayami-hyo-chiiki-betsu-tokutei-jikyu-kansan-gengaku-tokurei-matome)
