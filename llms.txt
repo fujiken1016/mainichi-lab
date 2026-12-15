@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 消費者契約法（誤認・困惑による取消し・取消権の期間と手続・不当条項を、消費者庁・e-Gov法令で整理）
+
+- [消費者契約法の早見表：取消権・不当条項・行使期間・相談先](https://mainichi-lab.com/read/shohisha-keiyaku-ho-hayami-hyo-torikeshi-ken-futo-joko-goninn-konwaku-kikan-1nen-5nen-matome)
+- [消費者契約法の取消しの早見表：不実告知・断定的判断・不利益事実の不告知](https://mainichi-lab.com/read/shohisha-keiyaku-ho-torikeshi-fujitsu-kokuchi-dantei-teki-handan-furieki-jijitsu-4jo-hayami-hyo)
+- [消費者契約法の困惑類型の早見表：退去しない・不安をあおる・好意の利用](https://mainichi-lab.com/read/shohisha-keiyaku-ho-torikeshi-konwaku-futaikyo-fuan-koi-handan-ryoku-4jo-3ko-hayami-hyo)
+- [消費者契約法の取消権の期間と手続の早見表：1年・5年・返還の範囲](https://mainichi-lab.com/read/shohisha-keiyaku-ho-torikeshi-kikan-7jo-1nen-5nen-genzon-rieki-6jo-no2-tetsuzuki-hayami-hyo)
+- [消費者契約法の不当条項の早見表：免責・キャンセル料・一方的に害する条項](https://mainichi-lab.com/read/shohisha-keiyaku-ho-fuo-joko-8jo-9jo-10jo-cancel-ryo-heikin-songai-14-6percent-hayami-hyo)
+
 ## マイナンバーとマイナンバーカード（カードの有効期間・健康保険証利用・番号を求められる場面・紛失と再交付を、デジタル庁・総務省・e-Gov法令で整理）
 
 - [マイナンバー制度の早見表：12桁の番号・カード・保険証利用・提供の場面・紛失](https://mainichi-lab.com/read/mynumber-seido-hayami-hyo-12keta-mynumber-card-hokensho-teiji-funshitsu-bangoho-matome)
