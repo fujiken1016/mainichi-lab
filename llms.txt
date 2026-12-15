@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 自転車の青切符と交通ルール（令和8年4月施行の青切符・通行ルール・禁止行為と罰則・事故の責任と保険を、警察庁・e-Gov法令で整理）
+
+- [自転車の青切符と交通ルールの早見表：対象・反則金・通行・禁止行為・事故の責任](https://mainichi-lab.com/read/jitensha-aokippu-hayami-hyo-2026-4gatsu-hansokukin-tsuko-kinshi-koi-jiko-sekinin-matome)
+- [自転車の青切符（交通反則通告制度）の早見表：16歳以上・反則金・納付と手続](https://mainichi-lab.com/read/jitensha-aokippu-hansokukin-16sai-ijo-kotsu-hansoku-tsuko-seido-nofu-kigen-hayami-hyo)
+- [自転車の通行ルールの早見表：車道・歩道・左側・一時停止・並進の条件](https://mainichi-lab.com/read/jitensha-tsuko-rule-shado-hodo-ikkaitsuko-hidari-sokuko-heishin-ichiji-teishi-hayami-hyo)
+- [自転車の禁止行為と罰則の早見表：ながらスマホ・酒気帯び・傘差し・イヤホン](https://mainichi-lab.com/read/jitensha-kinshi-koi-nagara-sumaho-shukiobi-kasa-sashi-earphone-light-bassoku-hayami-hyo)
+- [自転車事故の責任と備えの早見表：損害賠償・保険加入の条例・ヘルメット](https://mainichi-lab.com/read/jitensha-jiko-songai-baisho-hoken-kanyu-gimu-joorei-helmet-doryoku-gimu-ts-mark-hayami-hyo)
+
 ## 著作権のしくみ（著作権の発生と保護期間・例外・他人の著作物を使うときの許諾と裁定・侵害の責任を、文化庁・e-Gov法令で整理）
 
 - [著作権の早見表：発生・保護期間・例外・利用の許諾・侵害の責任まで](https://mainichi-lab.com/read/chosakuken-hayami-hyo-2026-hassei-hogo-kikan-rigai-inyo-shingai-bassoku-matome)
