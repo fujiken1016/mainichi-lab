@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 犬と猫を飼う人の公的な手続き（犬の登録・狂犬病予防注射・マイクロチップ登録・飼い主の責任・飼えなくなったときの届出を、環境省・厚生労働省・e-Gov法令で整理）
+
+- [犬と猫を飼うときの公的な手続きの早見表：登録・注射・マイクロチップ・届出まで](https://mainichi-lab.com/read/inu-neko-kainushi-koteki-tetsuzuki-toroku-chushajo-microchip-todokede-hayami-hyo-2026)
+- [犬の登録と狂犬病予防注射の早見表：鑑札・注射済票・転居・死亡の届出](https://mainichi-lab.com/read/inu-no-toroku-kyoken-yobo-chusha-kansatsu-chushazumi-hyo-tenkyo-shibo-todokede-hayami-hyo)
+- [犬猫のマイクロチップ登録の早見表：装着義務・変更登録・届出の期限](https://mainichi-lab.com/read/inu-neko-microchip-toroku-sochaku-gimu-henko-toroku-30nichi-todokede-hayami-hyo-kankyosho)
+- [犬猫の飼い主の責任の早見表：終生飼養・逸走防止・咬傷事故の届出と罰則](https://mainichi-lab.com/read/inu-neko-kainushi-sekinin-shushin-shiyo-itsuso-bokushi-kosho-jiko-todokede-batsusoku-hayami-hyo)
+- [飼えなくなった犬猫と迷子の届出の早見表：引取りの条件・拾得・遺棄の罰則](https://mainichi-lab.com/read/kaenaku-natta-inu-neko-hikitori-kotowari-maigo-shutoku-todokede-iki-ibutsu-batsusoku-hayami-hyo)
+
 ## 災害にあったあとの公的支援（罹災証明書・被災者生活再建支援金・災害弔慰金・応急修理を、内閣府・厚生労働省・e-Gov法令で整理）
 
 - [災害にあったあとの公的支援の早見表：罹災証明書から支援金・貸付・応急修理まで](https://mainichi-lab.com/read/saigai-ni-attaato-tsukaeru-koteki-shien-risai-shomeisho-kara-shienkin-karikae-made-no-hayami-hyo-2026)
