@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## マイナンバーとマイナンバーカード（カードの有効期間・健康保険証利用・番号を求められる場面・紛失と再交付を、デジタル庁・総務省・e-Gov法令で整理）
+
+- [マイナンバー制度の早見表：12桁の番号・カード・保険証利用・提供の場面・紛失](https://mainichi-lab.com/read/mynumber-seido-hayami-hyo-12keta-mynumber-card-hokensho-teiji-funshitsu-bangoho-matome)
+- [マイナンバーカードの早見表：申請・有効期限・電子証明書の更新・受け取り](https://mainichi-lab.com/read/mynumber-card-shinsei-yuko-kigen-10nen-5nen-denshi-shomeisho-koshin-3kagetsu-mae-hayami-hyo)
+- [マイナンバーカードの健康保険証利用の早見表：登録・資格確認書・資格情報](https://mainichi-lab.com/read/mynumber-card-hokensho-riyo-toroku-shikaku-kakunin-sho-shikaku-joho-hayami-hyo)
+- [マイナンバーを求められる場面の早見表：税・社会保険・番号法・本人確認](https://mainichi-lab.com/read/mynumber-teiji-motomerareru-bamen-zeimu-shakai-hoken-bangoho-honnin-kakunin-hayami-hyo)
+- [マイナンバーカードの紛失の早見表：一時停止・再交付・変更の届出](https://mainichi-lab.com/read/mynumber-card-funshitsu-ichiji-teishi-24jikan-saihakko-henko-todokede-bangoho-hayami-hyo)
+
 ## 介護保険の住宅改修（対象工事・事前申請と手続・支給限度額20万円と自己負担・対象外と他制度を、厚生労働省・e-Gov法令で整理）
 
 - [介護保険の住宅改修の早見表：支給限度額20万円・対象工事・事前申請・手続](https://mainichi-lab.com/read/kaigo-hoken-jutaku-kaishu-hayami-hyo-20man-yen-taisho-6shurui-jizen-shinsei-tetsuzuki-matome)
