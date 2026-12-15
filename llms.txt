@@ -299,6 +299,14 @@
 - [消費者契約法の取消権の期間と手続の早見表：1年・5年・返還の範囲](https://mainichi-lab.com/read/shohisha-keiyaku-ho-torikeshi-kikan-7jo-1nen-5nen-genzon-rieki-6jo-no2-tetsuzuki-hayami-hyo)
 - [消費者契約法の不当条項の早見表：免責・キャンセル料・一方的に害する条項](https://mainichi-lab.com/read/shohisha-keiyaku-ho-fuo-joko-8jo-9jo-10jo-cancel-ryo-heikin-songai-14-6percent-hayami-hyo)
 
+## 個人情報保護法（開示請求・第三者提供・漏えい等の報告・利用目的と取得を、個人情報保護委員会・e-Gov法令で整理）
+
+- [個人情報保護法の早見表：開示請求・第三者提供・漏えい報告・相談先](https://mainichi-lab.com/read/kojin-joho-hogo-ho-hayami-hyo-kaiji-seikyu-daisansha-teikyo-rouei-hokoku-sodan-saki-matome)
+- [個人情報の開示・訂正・利用停止請求の早見表：保有個人データ・手数料・2週間](https://mainichi-lab.com/read/kojin-joho-hogo-ho-hoyu-kojin-data-kaiji-seikyu-teisei-riyo-teishi-33jo-35jo-2shukan-hayami-hyo)
+- [個人情報の第三者提供の早見表：本人の同意・オプトアウト・委託・外国](https://mainichi-lab.com/read/kojin-joho-daisansha-teikyo-27jo-doi-opt-out-itaku-kyodo-riyo-gaikoku-kiroku-hayami-hyo)
+- [個人情報の漏えい等の報告と本人通知の早見表：速報・確報・30日・60日](https://mainichi-lab.com/read/kojin-joho-rouei-hokoku-26jo-sokuhou-kakuhou-30nichi-60nichi-honnin-tsuchi-hayami-hyo)
+- [個人情報の利用目的と取得の早見表：要配慮個人情報・不適正利用・安全管理](https://mainichi-lab.com/read/kojin-joho-riyo-mokuteki-yohairyo-kojin-joho-shutoku-17jo-20jo-anzen-kanri-hayami-hyo)
+
 ## マイナンバーとマイナンバーカード（カードの有効期間・健康保険証利用・番号を求められる場面・紛失と再交付を、デジタル庁・総務省・e-Gov法令で整理）
 
 - [マイナンバー制度の早見表：12桁の番号・カード・保険証利用・提供の場面・紛失](https://mainichi-lab.com/read/mynumber-seido-hayami-hyo-12keta-mynumber-card-hokensho-teiji-funshitsu-bangoho-matome)
