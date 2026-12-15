@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 介護保険の住宅改修（対象工事・事前申請と手続・支給限度額20万円と自己負担・対象外と他制度を、厚生労働省・e-Gov法令で整理）
+
+- [介護保険の住宅改修の早見表：支給限度額20万円・対象工事・事前申請・手続](https://mainichi-lab.com/read/kaigo-hoken-jutaku-kaishu-hayami-hyo-20man-yen-taisho-6shurui-jizen-shinsei-tetsuzuki-matome)
+- [介護保険の住宅改修の対象工事の早見表：手すり・段差・床材・扉・便器](https://mainichi-lab.com/read/kaigo-hoken-jutaku-kaishu-taisho-kojii-6shurui-tesuri-dansa-yuka-tobira-yoshiki-benki-hayami-hyo)
+- [介護保険の住宅改修の手続の早見表：事前申請・理由書・償還払い・受領委任払い](https://mainichi-lab.com/read/kaigo-hoken-jutaku-kaishu-tetsuzuki-jizen-shinsei-riyusho-care-manager-shokan-barai-ukeoi-hayami-hyo)
+- [介護保険の住宅改修の費用の早見表：支給限度額20万円・自己負担・再支給](https://mainichi-lab.com/read/kaigo-hoken-jutaku-kaishu-shikyu-gendo-20man-yen-jiko-futan-1wari-2wari-3wari-saishikyu-tenkyo-hyo)
+- [介護保険の住宅改修の対象外の早見表：福祉用具との線引き・自治体の助成・税の控除](https://mainichi-lab.com/read/kaigo-hoken-jutaku-kaishu-taishogai-fukushi-yogu-jichitai-joseikin-koujo-gensai-chigai-hantei-hyo)
+
 ## 自転車の青切符と交通ルール（令和8年4月施行の青切符・通行ルール・禁止行為と罰則・事故の責任と保険を、警察庁・e-Gov法令で整理）
 
 - [自転車の青切符と交通ルールの早見表：対象・反則金・通行・禁止行為・事故の責任](https://mainichi-lab.com/read/jitensha-aokippu-hayami-hyo-2026-4gatsu-hansokukin-tsuko-kinshi-koi-jiko-sekinin-matome)
