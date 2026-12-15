@@ -291,6 +291,14 @@
 - [都市計画税の軽減：住宅用地は1/3と2/3。東京23区は小規模住宅用地が1/2、横浜市は高断熱住宅も減額](https://mainichi-lab.com/read/toshikeikakuzei-gengaku-shinchiku-kotei-nomi-tokyo-1-2-keigen-yokohama-kodannetsu-hyo)
 - [都市計画税の免税点と納め方：納税義務者は1月1日の所有者。納期は東京都6月、京都市4月](https://mainichi-lab.com/read/toshikeikakuzei-menzeiten-nozei-gimusha-1gatsu-1nichi-tokyo-6-9-12-2gatsu-kyoto-4-7-12-2gatsu-hyo)
 
+## 成年後見制度のルール（法定後見・任意後見・申立て・後見人の仕事を、条文と法務省・裁判所・厚生労働省の公式ページで整理）
+
+- [成年後見制度のまとめ：法定後見（後見・保佐・補助）と任意後見、申立てと報酬](https://mainichi-lab.com/read/seinen-koken-matome-hotei-koken-hosa-hojo-nini-koken-moshitate-hiyo-hoshu-ichiran-guide)
+- [法定後見の3類型：後見・保佐・補助のちがいと、同意権・取消権・代理権](https://mainichi-lab.com/read/hotei-koken-koken-hosa-hojo-chigai-doi-ken-torikeshi-ken-dairi-ken-hantei-hyo)
+- [任意後見契約のしくみ：公正証書・登記・任意後見監督人](https://mainichi-lab.com/read/nini-koken-keiyaku-koseisho-sho-torokukan-jikko-kantoku-nin-sentaku-hantei-hyo)
+- [成年後見の申立て：申立人・費用・書類・審理の流れ](https://mainichi-lab.com/read/koken-moshitate-kateisaibansho-hiyo-800en-2600en-kantei-shorui-shinri-kikan-hantei-hyo)
+- [成年後見人の仕事とできないこと：報酬・報告・辞任と交代](https://mainichi-lab.com/read/koken-nin-shigoto-dekinai-koto-hoshu-fuyo-koken-jimu-hokoku-jinin-kotai-hantei-hyo)
+
 ## 賃貸の民法・借地借家法のルール（敷金・原状回復・更新と解約・修繕と保証を、条文と法務省・国土交通省・裁判所の資料で整理）
 
 - [賃貸の民法・借地借家法のルールまとめ：敷金・原状回復・更新・解約・修繕・保証](https://mainichi-lab.com/read/chintai-minpo-matome-shikikin-genjo-kaifuku-koshin-kaiyaku-shuzen-hosho-kigen-ichiran-guide)
