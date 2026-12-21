@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//mainichi-lab//kakutei-2027//JA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kakutei2027-0@mainichi-lab.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:確定申告の準備：源泉徴収票・保険料控除証明書を集める
+DESCRIPTION:年末調整済みの会社員でも、医療費・ふるさと納税・副業所得がある人は申告が必要。書類の所在を確認する。 詳細 https://mainichi-lab.com/zeikin/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kakutei2027-1@mainichi-lab.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:確定申告の準備：医療費の領収書を集計する
+DESCRIPTION:10万円（または所得の5%）を超えるか確認。 詳細 https://mainichi-lab.com/zeikin/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kakutei2027-2@mainichi-lab.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:確定申告の準備：マイナンバーカードと e-Tax 環境を確認
+DESCRIPTION:暗証番号（署名用・利用者証明用）の失念に注意。 詳細 https://mainichi-lab.com/zeikin/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kakutei2027-3@mainichi-lab.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270216
+SUMMARY:確定申告 受付開始（令和8年分）
+DESCRIPTION:国税庁の公式発表で期間を必ず確認。 詳細 https://mainichi-lab.com/zeikin/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kakutei2027-4@mainichi-lab.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270308
+SUMMARY:確定申告：期限1週間前
+DESCRIPTION:未提出なら今週中に。 詳細 https://mainichi-lab.com/zeikin/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kakutei2027-5@mainichi-lab.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:確定申告 期限（令和8年分・要公式確認）
+DESCRIPTION:所得税の期限は原則3月15日。年により土日で動くため国税庁で確認。 詳細 https://mainichi-lab.com/zeikin/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
