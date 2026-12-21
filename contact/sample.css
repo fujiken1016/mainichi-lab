@@ -64,3 +64,10 @@ body .smp.legal h1{font-size:1.75rem;line-height:1.45}
 .smp .hint{display:none}
 .smp table.t-cards td[data-label]::before{content:attr(data-label);display:block;font-size:.875rem;font-weight:700;color:var(--sub);margin-bottom:2px}
 }
+
+/* J1791(K96 第15回): 手本＝マイベスト5956(h2 balance・本文は折り返しを整える)／コナラ カテゴリ(行の値が短く収まる)。値のみ・構造不変 */
+.smp .btn{text-align:center;text-wrap:balance;word-break:auto-phrase}
+.smp .spec>div{grid-template-columns:6.4em minmax(0,1fr)}
+.smp .spec dd{word-break:auto-phrase;text-wrap:pretty}
+.smp h2{text-wrap:balance;word-break:auto-phrase}
+@media(max-width:559px){.smp table.t-cards td,.smp table.t-cards th{text-wrap:pretty;word-break:auto-phrase}}
