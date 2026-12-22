@@ -4,6 +4,14 @@
 
 運営者表記は「フジケン（個人事業主）」。連絡先は https://mainichi-lab.com/contact 。このファイルは実験的に置いたもので、AI検索での引用への効果は確認できていません。
 
+## マンションの管理（管理費・修繕積立金・総会・大規模修繕・滞納を、公的機関の公表資料で整理）
+
+- [マンション管理の早見表：管理費・修繕積立金・管理組合の総会・大規模修繕・滞納](https://mainichi-lab.com/read/mansion-kanri-hayami-hyo-kanrihi-shuzen-tsumitatekin-kanri-kumiai-sokai-daikibo-shuzen-tainou-matome)
+- [マンションの管理費と修繕積立金の早見表：内訳・国のガイドラインの目安・値上げ](https://mainichi-lab.com/read/mansion-kanrihi-shuzen-tsumitatekin-guideline-kingaku-hayami-hyo)
+- [マンションの管理組合と総会の早見表：決議の要件・議決権・区分所有法](https://mainichi-lab.com/read/mansion-kanri-kumiai-sokai-ketsugi-yoken-kubun-shoyuho-giketsuken-hayami-hyo)
+- [マンションの大規模修繕と長期修繕計画の早見表：周期・工事の内容・一時金](https://mainichi-lab.com/read/mansion-daikibo-shuzen-choki-shuzen-keikaku-kosu-ichijikin-hayami-hyo)
+- [マンションの管理費の滞納と中古購入の早見表：先取特権・承継・重要事項説明](https://mainichi-lab.com/read/mansion-kanrihi-tainou-sakidori-tokken-chuko-kounyu-juyo-jiko-kakunin-hayami-hyo)
+
 ## 実測・検証の記録（サイト運営・計測・SEO）
 
 - [自作の方言変換ツールを全部の組み合わせで数えたら、432通り中417通りで文が壊れていた](https://mainichi-lab.com/read/dialect-converter-417-of-432-broken)
