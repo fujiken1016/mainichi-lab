@@ -255,6 +255,7 @@
 - [国民健康保険料の上限113万円：4つの区分と、上限に届く所得の目安](https://mainichi-lab.com/read/kokuho-jogen-113man-shotoku-ikura-4kubun-hayami-hyo)
 - [国民健康保険料の7割・5割・2割軽減：世帯人数別の判定表と給与収入の目安](https://mainichi-lab.com/read/kokuho-keigen-7wari-5wari-2wari-setai-ninzu-betsu-hantei-hyo)
 - [国民健康保険の加入・脱退の手続き：14日以内の期限と、失業時の軽減・減免](https://mainichi-lab.com/read/kokuho-kanyu-dattai-14nichi-shitsugyo-keigen-genmen-tetsuzuki-calendar)
+- [自己都合で辞めても国保が軽くなる？非自発的失業者の対象と、離職日別の軽減月数](https://mainichi-lab.com/read/hijihatsu-shitsugyo-kokuho-keigen-jiko-tsugo-tokutei-riyu-rishokusha-rishokubi-betsu-keigen-tsukisu-hantei-hyo)
 
 ## 住民税（令和8年度の所得割・均等割・非課税の線・いつから・納め方と納期を自治体・国税庁の案内で整理）
 
@@ -295,6 +296,7 @@
 - [新築住宅の固定資産税は3年度分が半額：120平方メートルまで、床面積の要件の変更例も](https://mainichi-lab.com/read/koteishisanzei-shinchiku-jutaku-genpaku-3nendo-5nendo-120m2-yukamenseki-yoken-r8-4gatsu-henko-hyo)
 - [固定資産税の納期と納税通知書：第1期は東京23区が6月、横浜市・大阪市が4月](https://mainichi-lab.com/read/koteishisanzei-nouki-tsuchisho-tokyo23ku-6gatsu-yokohama-osaka-4gatsu-todokanai-baibai-hiwari-calendar)
 - [固定資産税の評価額と課税標準額の違い：評価替え、縦覧、不服の申出](https://mainichi-lab.com/read/koteishisanzei-hyokagaku-kazeihyojungaku-chigai-hyokagae-juran-fufuku-moushide-menzeiten-hyo)
+- [固定資産税の督促状と延滞金：令和9年は年3.2%・9.5%。35,000円は何日で延滞金が出るか](https://mainichi-lab.com/read/koteishisanzei-tokusokujo-entaikin-r8-2-8percent-r9-3-2percent-9-5percent-2000en-miman-keisan-hyo)
 
 ## 都市計画税（課税される場所・税率・計算式・住宅用地と新築の軽減・免税点と納め方を総務省・自治体の案内で整理）
 
@@ -463,6 +465,7 @@
 - [遺留分侵害額請求のしくみ：請求できる期間と金額の目安](https://mainichi-lab.com/read/iryubun-shingai-gaku-seikyu-1nen-10nen-sozokunin-wariai-keisan-reidai-hantei-hyo)
 - [配偶者居住権と配偶者短期居住権：住んでいた家に住み続けるルール](https://mainichi-lab.com/read/haigusha-kyojuken-tanki-kyojuken-sozoku-jutaku-torokiyu-kikan-hantei-hyo)
 - [自筆証書遺言の書き方と法務局の保管制度：方式と手続](https://mainichi-lab.com/read/yuigon-jihitsu-shosho-hokan-seido-houmukyoku-hoshiki-kensa-fuyo-hantei-hyo)
+- [相続人申告登記は令和9年3月31日に間に合うか：期限の数え方、戸籍の集め方、遺産分割後の3年](https://mainichi-lab.com/read/sozokunin-shinkoku-touki-r9-3-31-keika-sochi-koseki-zokugara-betsu-isan-bunkatsu-go-3nen-hantei-hyo)
 
 ## クーリング・オフと契約のルール（訪問販売・電話勧誘販売・特定継続的役務提供・通信販売の期間と通知を、消費者庁の特定商取引法ガイドと条文で整理）
 
