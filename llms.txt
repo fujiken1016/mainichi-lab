@@ -84,6 +84,7 @@
 - [任意継続と国民健康保険はどちらが安いか、月給別の保険料の比較表](https://mainichi-lab.com/read/ninikeizoku-kokuho-nenshu-betsu-hoken-ryo-hikaku)
 - [退職後の住民税はいつ・いくら払うか、退職月ごとの一括徴収と普通徴収](https://mainichi-lab.com/read/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu)
 - [年の途中で退職して再就職しないとき、確定申告でいくら戻るか（令和8年分の目安）](https://mainichi-lab.com/read/chuto-taishoku-kakutei-shinkoku-kanpu-gensen-hyo)
+- [失業保険の受給期間延長：病気・出産で働けないときの申請期限と、延長後の最終日の計算表](https://mainichi-lab.com/read/shitsugyo-hoken-jukyu-kikan-encho-byoki-shussan-shinsei-kigen-saishubi-keisan-hyo)
 
 ## 病気・けがで休んだときのお金（傷病手当金・高額療養費・退職後の継続給付を一次資料で整理）
 
@@ -93,6 +94,7 @@
 - [高額療養費の上限は令和8年8月と9年8月でいくら変わる？標準報酬月額別の比較表](https://mainichi-lab.com/read/kogaku-ryoyohi-r8-r9-gendogaku-hikaku)
 - [高額療養費の年間上限でいくら得か：毎月の医療費別に、12か月の自己負担を比べる](https://mainichi-lab.com/read/kogaku-ryoyohi-nenkan-jogen-simulation)
 - [退職後も傷病手当金をもらい続けられる？退職日の出勤・加入期間・任意継続を日付で判定](https://mainichi-lab.com/read/shobyo-teatekin-taishoku-keizoku-kyufu-hantei)
+- [傷病手当金は住民税・国保料・扶養の計算に入る？休職中に払うお金の早見表](https://mainichi-lab.com/read/shobyo-teatekin-juminzei-kokuho-ryo-fuyo-kyushoku-chu-haraumono-hayami-hyo)
 
 ## ふるさと納税の計算と手続き（上限額・控除の内訳・ワンストップ・確定申告を一次資料で整理）
 
@@ -120,6 +122,7 @@
 - [暦年贈与の110万円と贈与税の早見表：生前贈与加算が3年から7年に延びていく年（令和9年〜13年）別の表](https://mainichi-lab.com/read/rekinen-zouyo-110man-zouyozei-7nen-kasan-hayami-hyo)
 - [相続時精算課税と暦年課税のどちらが得か：110万円・2,500万円・20%を金額別の表で](https://mainichi-lab.com/read/sozokuji-seisan-kazei-rekinen-hikaku-kikan-hyo)
 - [小規模宅地等の特例で土地の評価はいくら下がる？330㎡80%減・200㎡50%減の減額表と要件](https://mainichi-lab.com/read/shokibo-takuchi-tokurei-gengaku-gaku-yoken-hantei-hyo)
+- [親が亡くなったあとの固定資産税は誰が払う？亡くなった日別の判定と、相続人ごとの割り振り計算](https://mainichi-lab.com/read/koteishisanzei-sozoku-shibo-hi-betsu-dare-ga-harau-sozokunin-anbun-keisan-hyo)
 
 ## 住宅ローン控除（令和8年入居の借入限度額・年ごとの控除額・中古住宅・初年度の確定申告・共働きの借り方・住民税の枠を国税庁と財務省の資料で整理）
 
