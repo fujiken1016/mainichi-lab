@@ -365,4 +365,4 @@ main:focus{outline:none}
 .prose nav.related-posts[aria-label="関連記事"] .rt{top:14px;width:96px;height:54px;border-radius:6px}
 .prose nav.related-posts[aria-label="関連記事"] .t{font-size:1rem;font-weight:600;line-height:1.5;text-wrap:pretty}
 /* J1818：「ほかの読みもの」の題名下に公開日（手本＝東洋経済「筆者 2026/12/14 06:00」・Yahoo!ニュース「媒体 12/14(月) 11:23」は各行に日付）。構造不変・1行足すだけ。サムネ54pxに収まる高さ */
-.prose nav.related-posts[aria-label="関連記事"] .m{display:block;margin-top:4px;font-size:.8125rem;line-height:1.4;color:var(--sub)}
+.prose nav.related-posts[aria-label="関連記事"] .m{display:block;margin-top:4px;font-size:.875rem;line-height:1.4;color:var(--sub)}
