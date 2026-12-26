@@ -85,6 +85,8 @@
 - [退職後の住民税はいつ・いくら払うか、退職月ごとの一括徴収と普通徴収](https://mainichi-lab.com/read/taishoku-juminzei-ikkatsu-futsu-chosyu-tsuki-betsu)
 - [年の途中で退職して再就職しないとき、確定申告でいくら戻るか（令和8年分の目安）](https://mainichi-lab.com/read/chuto-taishoku-kakutei-shinkoku-kanpu-gensen-hyo)
 - [失業保険の受給期間延長：病気・出産で働けないときの申請期限と、延長後の最終日の計算表](https://mainichi-lab.com/read/shitsugyo-hoken-jukyu-kikan-encho-byoki-shussan-shinsei-kigen-saishubi-keisan-hyo)
+- [失業保険の受給中に病気になったら？傷病手当の条件（15日以上）と、給付日数・日額の計算](https://mainichi-lab.com/read/shitsugyo-hoken-shobyo-teate-37jo-15nichi-ijo-14nichi-inai-kyufu-nissu-shohi-kenpo-shobyo-teatekin-heikyu-hantei-hyo)
+- [失業保険をもらうと配偶者の扶養から外れる？日額3,612円の線と、月給別の判定表](https://mainichi-lab.com/read/shitsugyo-hoken-fuyo-hazureru-kihon-teate-nichigaku-3612en-4167en-getsukyu-betsu-hantei-hyo)
 
 ## 病気・けがで休んだときのお金（傷病手当金・高額療養費・退職後の継続給付を一次資料で整理）
 
@@ -711,6 +713,7 @@
 
 - [国民年金保険料の免除・猶予の数字まとめ：令和8年度は月17,920円。育児免除も始まった](https://mainichi-lab.com/read/kokunen-nenkin-menjo-nofu-yuyo-r8-hokenryo-17920en-zengaku-gakusei-tsuino-ikuji-menjo-kazu-ichiran-guide)
 - [国民年金保険料の免除の所得基準：全額免除は（扶養親族等の数＋1）×35万円＋32万円](https://mainichi-lab.com/read/kokunen-nenkin-menjo-shotoku-kijun-zengaku-35man-32man-gakusei-128man-38man-nenshu-mokan-hyo)
+- [失業したら国民年金は特例免除に。離職日別の、さかのぼれる月と免除される金額（令和8年度）](https://mainichi-lab.com/read/kokumin-nenkin-menjo-shitsugyo-tokurei-rishokubi-betsu-taisho-kikan-mae-getsu-menjo-gaku-shinsei-hyo)
 - [学生納付特例とは：親の所得は審査されない。追納しないと年金額は増えない](https://mainichi-lab.com/read/kokunen-nenkin-gakusei-nofu-tokurei-oya-no-shotoku-fumon-tsuino-shinai-to-nenkingaku-merit-demerit-hyo)
 - [国民年金保険料の追納：10年以内、3年度目から加算。1年分で年金は約1万〜2万円増](https://mainichi-lab.com/read/kokunen-nenkin-tsuino-10nen-3nendome-kasan-r8-nendochu-gaku-1nen-1man-2man-kaishu-nensu-hyo)
 - [国民年金の育児免除：令和8年10月から1歳まで保険料を免除。所得要件なし](https://mainichi-lab.com/read/kokunen-nenkin-ikuji-menjo-r8-10gatsu-kara-1sai-made-sanzen-sango-hotei-menjo-reidai-hyo)
