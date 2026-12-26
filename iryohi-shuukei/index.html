@@ -76,12 +76,16 @@
     </tbody></table>
     <p>貼ったあとは、フォームの合計と、手元の領収書の合計が合うかを必ず確かめてください。</p>
     <p>共働きなら、どちらが控除を受けるかで軽くなる額が変わります。どちらが得かは、税率と足切りで計算した<a href="/read/iryohi-koujo-fuufu-dochira-ga-tokuka">共働き夫婦の医療費控除の比較表</a>で確かめられます。</p>
+    <h2>集計したあと、領収書は出す？どれくらい持つ？</h2>
+    <div class="tw"><table class="cal"><thead><tr><th scope="col">疑問</th><th scope="col">答え</th></tr></thead><tbody><tr><th scope="row">領収書を申告書に添付する？</th><td>しない。領収書から「医療費控除の明細書」を作って添付する。集計フォームのデータは、確定申告書等作成コーナーの医療費控除の入力画面で読み込める（国税庁 No.1120）</td></tr><tr><th scope="row">領収書は捨ててよい？</th><td>申告期限から5年を経過する日までの間は、税務署から領収書を見せるよう求められることがある。その間は手元に残す</td></tr><tr><th scope="row">医療費通知があるとどうなる？</th><td>健康保険組合などが出す医療費通知を添付すると、明細書の記載を簡略にできる。通知を添付した分は、領収書を見せるよう求められる対象から外れる</td></tr></tbody></table></div>
+    <p>通知に載らない分（市販薬、通院の交通費など）は、領収書やメモから足します。足した分だけ、このツールで1行にまとめて貼り足せます。</p>
     <h2>関連するツール</h2>
     <p class="lk"><a href="/iryohi-selfmed/">医療費控除とセルフメディケーション税制、どちらが得か</a></p>
     <p class="lk"><a href="/zeikin-calendar/">税カレンダー（12月〜3月）を.icsで入れる</a></p>
     <p>読みもの：<a href="/read/iryohi-koujo-taishou-taishougai-ichiran">医療費控除で対象になるもの・ならないものの一覧</a>⁠／<a href="/read/iryohi-koujo-tsuuin-kotsuhi-hantei">通院の交通費の判定表</a></p>
     <h2 id="src">出典</h2>
     <ul class="srcs" style="list-style:none;padding-left:0">
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm">国税庁 No.1120</a>の、明細書・医療費通知・領収書の保存の部分（2026年12月27日に読み直しました）</li>
       <li><a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/keisubetsu/iryou-shuukei.htm">国税庁 医療費集計フォーム（Ver.3.1 のExcelの列・文字数・行数を読みました）</a></li>
       <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm">国税庁 タックスアンサー No.1120 医療費を支払ったとき（医療費控除）</a></li>
     </ul>
@@ -159,7 +163,7 @@
   el('cp').addEventListener('click',function(){var o=el('out');if(!o.value){fx.shake(el('cp'));fx.toast('先に「まとめる」を押してください。コピーする結果がありません',{err:true,long:true});return;}o.select();try{o.setSelectionRange(0,99999)}catch(e){}var ok=false;try{ok=document.execCommand('copy')}catch(e){}if(ok){el('cp').textContent='コピーしました';fx.toast('コピーしました。フォームの B9 に貼ってください');}else{fx.shake(el('cp'));fx.toast('コピーできませんでした。結果の欄を長押しで選んでコピーしてください',{err:true,long:true});}});
 })();
 </script>
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-26">2026年11月26日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-12-27">2026年12月27日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>

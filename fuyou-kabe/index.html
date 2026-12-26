@@ -77,9 +77,15 @@
     <p>合計所得が62万円以下（収入136万円以下）なら、扶養控除（特定扶養親族）で63万円です。年齢の数え方と、親側の所得の条件は国税庁の案内で確かめてください。</p>
     <h2>この表に入っていないもの</h2>
     <p>社会保険の扶養の基準（106万円・130万円など）と住民税は別の仕組みで、このページの数字では決まりません。勤め先や年金事務所、お住まいの市区町村の案内を見てください。収入と所得の換算は、給与所得控除の最低額74万円を引く形です（国税庁の案内では、収入が74万1,000円以上219万1,000円未満の範囲）。基礎控除104万円は合計所得489万円以下の区分です（132万円以下も同じ額）。令和10年分以後は基礎控除が変わると国税庁の案内にあります。</p>
+    <h2>配偶者の収入が136万円を超えたら、手取りは急に減る？</h2>
+    <p>所得税の配偶者控除は、配偶者の合計所得が62万円以下のときの話です。超えると「配偶者特別控除」に変わり、控除額は少しずつ小さくなって、133万円（給与だけなら207万円）で終わります。壁を越えた瞬間に控除がなくなるわけではありません。納税者本人（夫か妻のうち、控除を受ける側）の合計所得が900万円以下の場合の控除額は次のとおりです。</p>
+    <div class="tw"><table class="cal"><thead><tr><th scope="col">配偶者の合計所得金額</th><th scope="col">給与だけの場合の収入</th><th scope="col">配偶者特別控除額</th></tr></thead><tbody><tr><th scope="row">62万円超95万円以下</th><td>136万円超169万円以下</td><td>38万円</td></tr><tr><th scope="row">95万円超100万円以下</th><td>169万円超174万円以下</td><td>36万円</td></tr><tr><th scope="row">100万円超105万円以下</th><td>174万円超179万円以下</td><td>31万円</td></tr><tr><th scope="row">105万円超110万円以下</th><td>179万円超184万円以下</td><td>26万円</td></tr><tr><th scope="row">110万円超115万円以下</th><td>184万円超189万円以下</td><td>21万円</td></tr><tr><th scope="row">115万円超120万円以下</th><td>189万円超194万円以下</td><td>16万円</td></tr><tr><th scope="row">120万円超125万円以下</th><td>194万円超199万円以下</td><td>11万円</td></tr><tr><th scope="row">125万円超130万円以下</th><td>199万円超204万円以下</td><td>6万円</td></tr><tr><th scope="row">130万円超133万円以下</th><td>204万円超207万円以下</td><td>3万円</td></tr></tbody></table></div>
+    <p>本人の合計所得が900万円を超えると、同じ段でも金額が下がります（62万円超95万円以下の段で、900万円超950万円以下は26万円、950万円超1,000万円以下は13万円）。1,000万円を超えると配偶者特別控除は受けられません。夫婦のあいだで互いに受けることもできません（国税庁 No.1195）。</p>
+    <p>ここで見ているのは所得税の控除だけです。配偶者の勤め先の家族手当や、社会保険の扶養は別の基準なので、上の表では決まりません。</p>
     <h2>出所</h2>
     <ul class="srcs" style="list-style:none;padding-left:0">
       <li><a href="https://www.nta.go.jp/users/gensen/2026kiso/index.htm" rel="noopener">国税庁「令和８年度税制改正による所得税の基礎控除の引上げ等について」</a></li>
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1195.htm" rel="noopener">国税庁 タックスアンサー No.1195 配偶者特別控除</a>（配偶者特別控除の表。2026年12月27日に読みました）／<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm" rel="noopener">No.1191 配偶者控除</a></li>
       <li><a href="https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf" rel="noopener">国税庁「令和８年４月源泉所得税の改正のあらまし」</a>（基礎控除額の表・扶養親族等の所得要件・特定親族特別控除額）</li>
       <li><a href="https://www.nta.go.jp/users/gensen/2026kiso/pdf/0026005-024.pdf" rel="noopener">国税庁 令和８年度税制改正（基礎控除の引上げ等関係）Q&amp;A</a>（給与所得の金額の計算）</li>
       <li><a href="https://www.nta.go.jp/users/gensen/2025kiso/index.htm" rel="noopener">国税庁「令和７年度税制改正による所得税の基礎控除の見直し等について」</a>（2025年分の数字）</li>
@@ -136,7 +142,7 @@ st("",H)}
 i.addEventListener("input",r);r();/* J822: 欄を離れた時に、空・マイナス・219超を揺らして知らせる（入力途中は黙る） */i.addEventListener("change",function(){var v=parseFloat(i.value),m=null;if(isNaN(v))m="給与収入を万円で入れてください";else if(v<0)m="0以上の数字で入れてください";else if(v>219)m="219万円以下で入れてください（これを超えるとこの計算では扱いません）";if(m){fx.shake(i);fx.toast(m,{err:true})}})})();</script>
   </div>
 </main>
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-28">2026年11月28日</time>　最終確認：<time datetime="2026-12-13">2026年12月13日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-28">2026年11月28日</time>　最終確認：<time datetime="2026-12-27">2026年12月27日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
