@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>毎日ラボの無料ツール20本を実測：広告・同意バナー・保存先を数えた | 毎日ラボ</title>
+<meta name="description" content="毎日ラボの無料ツール20本を、登録の有無・広告タグ・同意バナー・端末内保存の4点で数えました。広告があるのは5本、同意バナーは19本。説明と食い違った1本の話も。">
+<link rel="canonical" href="https://mainichi-lab.com/read/mainichi-lab-20-tools-ads-tracking-consent-measured">
+<meta property="og:site_name" content="毎日ラボ">
+<meta property="og:title" content="毎日ラボの無料ツール20本は本当に無料？広告・同意バナー・保存先を数えた（実測）">
+<meta property="og:description" content="毎日ラボの無料ツール20本を、登録の有無・広告タグ・同意バナー・端末内保存の4点で数えました。広告があるのは5本、同意バナーは19本。説明と食い違った1本の話も。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mainichi-lab.com/read/mainichi-lab-20-tools-ads-tracking-consent-measured">
+<meta property="og:image" content="https://mainichi-lab.com/read/img/mainichi-lab-20-tools-ads-tracking-consent-measured/hero_own.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mainichi-lab.com/read/img/mainichi-lab-20-tools-ads-tracking-consent-measured/hero_own.webp">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style id="read-visual">
+:root{--shadow-sm:0 1px 2px rgba(23,23,34,.06),0 1px 3px rgba(23,23,34,.10)}
+.prose h1{font-size:1.875rem;line-height:1.4;margin:22px 0 12px}
+.prose>h2{font-size:1.375rem;line-height:1.4;margin:52px 0 12px;padding-top:0}
+.prose>h2::before{content:"";display:block;width:32px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:12px}
+.prose>p{margin-top:1.25rem}
+.prose>h3{font-size:1.1875rem;line-height:1.4;margin:32px 0 8px}
+.prose figure.pic{margin:20px 0 24px}
+.prose figure.pic.top{margin:16px 0 24px}
+.prose figure.pic img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-sm);background:var(--accent-soft)}
+.prose figure.pic figcaption{font-size:.9375rem;line-height:1.85;color:var(--sub);margin-top:8px}
+.prose nav[aria-label="目次"]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 10px;margin:28px 0 8px}
+.prose nav[aria-label="目次"] h2{font-size:1.375rem;line-height:1.4;margin:12px 0 0}
+.prose nav.related-posts ul.post-list{padding-left:0}
+.prose nav.related-posts li a.rl{position:relative;min-height:79px;padding:15px 0 15px 128px}
+.prose nav.related-posts .rt{position:absolute;left:0;top:15px;width:112px;height:63px;border-radius:8px;object-fit:cover}
+@media(prefers-color-scheme:dark){.prose figure.pic img,.prose nav.related-posts .rt{filter:brightness(.88)}}
+.prose h1,.prose h2,.prose h3,.prose p,.prose li,.prose a,.prose figcaption{word-break:auto-phrase}
+.prose h1,.prose h2,.prose h3{text-wrap:balance}
+.prose p,.prose li,.prose td,.prose th,.prose figcaption{text-wrap:pretty}
+.prose th,.prose nav li a{text-wrap:balance}
+@media(min-width:1024px){.prose td{text-wrap:balance}}
+.prose td{overflow-wrap:anywhere;word-break:auto-phrase}
+.prose th{overflow-wrap:anywhere;word-break:auto-phrase}
+/* J1743: 図を本文の組版(HTML)にした部品。字は本文と同じ16px以上 */
+.hb{margin:18px 0}.hb .r{margin:0 0 14px}.hb .k{display:block;font-weight:700;font-size:1rem;line-height:1.5;margin-bottom:4px}
+.hb .tr{display:flex;align-items:center;gap:8px;margin:3px 0}.hb .b{display:block;flex:none;height:22px;border-radius:6px;background:#1d5f40;width:calc((100% - 8.5em)*var(--w));min-width:6px}
+.hb .b.o{background:#d9a441}.hb .b.g{background:#9a9aa8}.hb .b.n2{background:#c8643c}.hb .n{font-size:1rem;font-weight:700;line-height:1.4}.hb .s{font-size:.9375rem;color:var(--sub);line-height:1.6;margin-top:2px}
+.hb .tag{font-size:.9375rem;font-weight:400;color:var(--sub)}.hb .seg{display:flex;height:40px;border-radius:8px;overflow:hidden;font-weight:700;font-size:1rem}.hb .seg span{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.hb .seg .a{background:#1d5f40;color:#fff}.hb .seg .c{background:#f0d673;color:#1c1c1e}.hb .lg{font-size:.9375rem;color:var(--sub);margin-top:6px}
+.hb .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+.hb .ref{position:relative}.hb .ref::after{content:"";position:absolute;top:-2px;bottom:-2px;left:calc((100% - 8.5em)*var(--ref));border-left:2px dashed #555;pointer-events:none}
+.hb .cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hb .cards div{border-radius:10px;padding:10px 12px;line-height:1.45;background:#e8f1ec;color:#1c1c1e}.hb .cards b{display:block;font-size:1.5rem;line-height:1.2;color:#1d5f40}.hb .cards span{font-size:1rem}
+.hb ol.st{list-style:none;margin:0;padding:0;counter-reset:s}.hb ol.st li{counter-increment:s;border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 48px;margin:0 0 20px;position:relative;line-height:1.5;background:var(--card)}
+.hb ol.st li::before{content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;background:#1d5f40;color:#fff;font-weight:700;text-align:center;line-height:26px}
+.hb ol.st li::after{content:"▼";position:absolute;left:50%;bottom:-19px;font-size:.875rem;color:#1d5f40}.hb ol.st li:last-child::after{content:none}.hb ol.st b{display:block;font-size:1.0625rem}.hb ol.st span{font-size:1rem;color:var(--sub)}
+@media (prefers-color-scheme: dark){.hb .cards div{background:#1f2e26;color:#f2f2f4}.hb .cards b{color:#7fd1a4}.hb .ref::after{border-color:#bbb}}
+</style>
+<script type="text/plain" async data-sl-ads="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
+<script src="/consent.js" data-ga="G-XRJ40EFR6C" data-host="(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/mainichi-lab-20-tools-ads-tracking-consent-measured/hero_own.webp","headline":"毎日ラボの無料ツール20本は本当に無料？広告・同意バナー・保存先を数えた（実測）","description":"毎日ラボの無料ツール20本を、登録の有無・広告タグ・同意バナー・端末内保存の4点で数えました。広告があるのは5本、同意バナーは19本。説明と食い違った1本の話も。","inLanguage":"ja","datePublished":"2026-12-26T10:00:00+09:00","dateModified":"2026-12-26","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about"},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/mainichi-lab-20-tools-ads-tracking-consent-measured"},"url":"https://mainichi-lab.com/read/mainichi-lab-20-tools-ads-tracking-consent-measured"}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"毎日ラボのツール20本の実測","item":"https://mainichi-lab.com/read/mainichi-lab-20-tools-ads-tracking-consent-measured"}]}
+</script>
+<script src="/oc.js" defer></script><script src="/ja-phrase.js" defer charset="utf-8"></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="site">
+  <div class="wrap">
+    <div class="logo"><a href="/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-right:8px"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 19l-5-10V3"/><path d="M7.5 15h9"/></svg>毎日ラボ</a></div>
+    <nav class="gnav">
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/" aria-current="page">読みもの</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap prose">
+    <p class="crumb"><a href="/">ホーム</a><span>›</span><a href="/read/">読みもの</a><span>›</span>毎日ラボのツール20本の実測</p>
+
+    <h1>毎日ラボの無料ツール20本は本当に無料？広告・同意バナー・保存先を数えた（実測）</h1>
+    <p class="meta">2026年12月26日 ／ フジケン</p>
+    <script src="/readmeta.js"></script>
+<nav class="related-posts" aria-label="目次">
+<details><summary><h2>目次</h2><span class="cnt">9項目</span></summary>
+<ul>
+<li><a href="#ketsuron">1. 先に結論：登録は要らず、広告があるのは5本だけ</a></li>
+<li><a href="#hoho">2. どう測ったか</a></li>
+<li><a href="#hyo">3. 20本の一覧表</a></li>
+<li><a href="#doui">4. 同意バナーが何をしているか</a></li>
+<li><a href="#hozon">5. 入力した数字はどこに行くか</a></li>
+<li><a href="#chip">6. ポケチップだけ、説明と食い違っていた</a></li>
+<li><a href="#erabu">7. 目的別に、どれを開くか</a></li>
+<li><a href="#matome">まとめ</a></li>
+<li><a href="#shuten">出典</a></li>
+</ul></details>
+</nav>
+
+    <figure class="pic top"><div class="hb" role="group" aria-label="20本の測定結果の要点"><div class="cards"><div><b>20本</b><span>測ったツール</span></div><div><b>0本</b><span>パスワード入力欄</span></div><div><b>5本</b><span>広告タグあり</span></div><div><b>19本</b><span>同意バナーあり</span></div></div></div><figcaption>図0：測定結果の要点（2026年12月26日・筆者の実測）</figcaption></figure>
+
+    <p>「無料」「登録不要」と書いてあるツールでも、広告が出るのか、入力した数字がどこかへ送られるのかは、書いてありません。使う側の気になる点はここだと思います。</p>
+    <p>毎日ラボには今、ツールが20本あります。僕が作って運営しているので、全部のページのHTMLと同じドメインのJavaScriptを開いて、広告・計測・同意バナー・パスワード欄を数えました。測ってみたら、1本だけ「プライバシーポリシーの説明と食い違うページ」が見つかったので、それも書きます。</p>
+
+    <h2 id="ketsuron">1. 先に結論：登録は要らず、広告があるのは5本だけ</h2>
+    <p><strong>20本とも、パスワード入力欄・会員登録の画面はありません。広告タグがあるのは5本で、残り15本には広告スクリプトの記述がありません。</strong></p>
+    <p>計測（Googleアナリティクス）は20本すべてに入っています。入っている本数が多いのは、どのツールが使われているかを数えるためです。同意バナーは19本にあり、押すまで計測も広告も読み込まない作りです。</p>
+    <ul><li>登録・ログイン：20本とも不要</li><li>広告：5本だけ（宅建GYM・方言ラボ・雀トレ・ポケチップ・トレ飯相棒）</li><li>同意バナー：19本。例外はポケチップ（6章）</li></ul>
+
+    <h2 id="hoho">2. どう測ったか</h2>
+    <p>ブラウザで開く前の状態を、curlでHTMLと同じドメインのJavaScriptを取って文字列で数えました。測った日は2026年12月26日です。</p>
+    <p>数えたのは次の4項目です。</p>
+    <ul><li>パスワード入力欄（type="password"）の数</li><li>広告スクリプト（pagead2.googlesyndication.com）の記述</li><li>同意バナー（consent.js）の読み込み</li><li>最初のHTMLの容量</li></ul>
+    <p>注意が1つあります。これは「ページのコードに何が書いてあるか」の数え上げで、実際に画面でバナーを押した後の通信ログまでは測っていません。同意前に何も送らないかどうかは、consent.js の中身を読んで判断しています。</p>
+    <figure class="pic"><div class="hb" role="group" aria-label="20本のうち広告タグがある本数・ない本数"><div class="r"><span class="k">広告タグなし</span><div class="tr"><span class="b o" style="--w:0.750"></span><span class="n">15本</span></div><div class="s">計算・判定ツール15本。広告スクリプトの記述がありません</div></div><div class="r"><span class="k">広告タグあり</span><div class="tr"><span class="b o" style="--w:0.250"></span><span class="n">5本</span></div><div class="s">宅建GYM・方言ラボ・雀トレ・ポケチップ・トレ飯相棒</div></div></div><figcaption>図1：広告タグの有無（20本中。2026年12月26日・筆者の実測）</figcaption></figure>
+
+    <h2 id="hyo">3. 20本の一覧表</h2>
+    <p>広告タグがあるのは、宅建GYM・方言ラボ・雀トレ・ポケチップ・トレ飯相棒の5本です。残りの15本は計算や判定のツールで、広告タグはありません。</p>
+    <p>HTML容量が大きい方言ラボ（996 KB）は、スマホの回線だと最初の表示が遅く感じるかもしれません（原因までは調べていません）。それ以外は161 KB以下です。</p>
+    <figure class="pic"><div class="hb" role="group" aria-label="最初のHTML容量が大きい5本"><div class="r"><span class="k">方言ラボ</span><div class="tr"><span class="b g" style="--w:1.000"></span><span class="n">996 KB</span></div></div><div class="r"><span class="k">宅建GYM</span><div class="tr"><span class="b g" style="--w:0.229"></span><span class="n">228 KB</span></div></div><div class="r"><span class="k">雀トレ</span><div class="tr"><span class="b g" style="--w:0.162"></span><span class="n">161 KB</span></div></div><div class="r"><span class="k">トレ飯相棒</span><div class="tr"><span class="b g" style="--w:0.079"></span><span class="n">79 KB</span></div></div><div class="r"><span class="k">お金のみかた</span><div class="tr"><span class="b g" style="--w:0.043"></span><span class="n">43 KB</span></div></div></div><figcaption>図1b：最初のHTML容量が大きい5本（2026年12月26日・筆者の実測）</figcaption></figure>
+    <div style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表1：20本の広告タグ・同意バナー・最初のHTML容量（2026年12月26日の実測・筆者）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ツール</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">広告タグ</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">同意バナー</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">HTML容量</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://takken.mainichi-lab.com/?utm_source=mainichi-lab&amp;utm_medium=read&amp;utm_campaign=mlab_20tools">宅建GYM</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">228 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://hogen.mainichi-lab.com/">方言ラボ</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">996 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mahjong.mainichi-lab.com/">雀トレ</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">161 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://chip.mainichi-lab.com/">ポケチップ</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap"><strong>なし</strong></td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">16 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://meshi.mainichi-lab.com/">トレ飯相棒</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">79 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://warikan.mainichi-lab.com/">傾斜わりかん</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">17 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://dosei-warikan.mainichi-lab.com/">同棲わりかん</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">19 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://drive-warikan.mainichi-lab.com/">ドライブわりかん</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">21 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://gacha-calc.mainichi-lab.com/">ガチャ天井計算</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">24 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://money-mikata.mainichi-lab.com/">お金のみかた</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">43 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://run-pace.mainichi-lab.com/">マラソンペース表</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">31 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/bgm-timer/">ポモドーロタイマー</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">38 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/fukugyo-20man/">副業20万円判定</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">27 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/gemini-tts-cost/">Gemini TTS費用計算</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">17 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/kdp-cover-calc/">KDP背幅・表紙計算</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">30 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/nencho-shorui/">年末調整の書類判定</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">28 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/stock/">TCG BOX在庫チェッカー</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">9 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/fuyou-kabe/">扶養の壁 一枚表</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">19 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/iryohi-selfmed/">医療費控除の比較</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">16 KB</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700"><a href="https://mainichi-lab.com/iryohi-shuukei/">医療費の領収書まとめ</a></th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">あり</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap">17 KB</td></tr></tbody></table></div>
+
+    <h2 id="doui">4. 同意バナーが何をしているか</h2>
+    <p>同意前は、計測も広告も読み込みません。「同意する」を押したあとにだけ読み込みます。共通の consent.js に、最初は全部「拒否」と宣言する記述（Google の同意モード）があり、押されたときだけ gtag.js と広告スクリプトを足す作りです。</p>
+    <p>選んだ結果は、お使いのブラウザの localStorage（キー名 sl_consent）に保存します。プライバシーポリシーの末尾から選び直せます。</p>
+    <p>Google は、広告用の保存（ad_storage）を拒否にしても、送られるデータにはページの完全なURLが残ると説明しています。ただし毎日ラボは、拒否のあいだはそもそもタグを読み込まない作りにしています。</p>
+    <figure class="pic"><div class="hb" role="group" aria-label="同意バナーがある本数"><div class="r"><span class="k">同意バナーあり</span><div class="tr"><span class="b " style="--w:0.950"></span><span class="n">19本</span></div><div class="s">consent.js を読み込み、「同意する」を押すまで計測と広告を読み込まない作り</div></div><div class="r"><span class="k">同意バナーなし</span><div class="tr"><span class="b " style="--w:0.050"></span><span class="n">1本</span></div><div class="s">ポケチップ。ページを開いた直後から計測と広告を読み込む</div></div></div><figcaption>図2：同意バナーの有無（20本中。2026年12月26日・筆者の実測）</figcaption></figure>
+
+    <h2 id="hozon">5. 入力した数字はどこに行くか</h2>
+    <p>計算ツールに入れた数字は、サーバーに送らず、そのページの中で計算しています。プライバシーポリシーにも、学習履歴や入力内容は原則として端末内に保存し、サーバーには送らないと書いています。</p>
+    <p>端末内に残すものの例を並べます。</p>
+    <ul><li>方言ラボ：獲得バッジ（hogen_badges）</li><li>雀トレ：ルール設定（mjt_rules）</li><li>ポケチップ：対局履歴・BGM・消音の設定（pokechip_hist ほか2つ）</li></ul>
+    <p>ブラウザのデータを消せば消えます。</p>
+    <p>通信が発生するのは、計測と広告、アフィリエイトのリンクを押した時です。総務省は、利用者の端末から外部へ情報を送る仕組みを使うサイトに、送る情報・送り先・目的を利用者が知れる状態にすることを求めています（電気通信事業法の外部送信規律）。毎日ラボのプライバシーポリシーでは、Google（アナリティクスと広告）・アフィリエイト事業者・楽天の画像サーバーを送信先として挙げています。</p>
+
+    <h2 id="chip">6. ポケチップだけ、説明と食い違っていた</h2>
+    <p><strong>ポケチップは、同意バナーがなく、ページを開いた直後からGoogleアナリティクスと広告スクリプトを読み込む作りでした。</strong>他の19本は同意後に読み込むので、ここだけプライバシーポリシーの「同意を押したあとにだけ読み込みます」と合っていません。</p>
+    <table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left;margin:18px 0"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表2：ポケチップと他の19本の違い（2026年12月26日・筆者の実測）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">項目</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">他の19本</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">ポケチップ</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">consent.js</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">読み込む</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">計測タグ</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">同意後に追加</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">最初から追加</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">広告スクリプト</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">同意後に追加（5本中4本）</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">HTMLに直接記述</td></tr></tbody></table>
+    <p>ポケチップは、同意の仕組みを入れる作業から漏れていたようです。見つけたので、直す作業に回します。直るまでの間、ポケチップを開くことに不安がある方は、広告ブロックか、ブラウザのCookie設定で防げます。</p>
+    <p>この章は、サイトの全数を数えたから見つかった点です。自分のサイトの説明文は、書いた本人ほど読み返さないので、ときどき数え直すことにします。</p>
+
+    <h2 id="erabu">7. 目的別に、どれを開くか</h2>
+    <p>広告が気になる人は15本の計算・判定ツール、学ぶ目的なら5本のアプリから選べます。</p>
+    <div style="overflow-x:auto;margin:18px 0"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;text-align:left"><caption style="text-align:left;font-size:.9375rem;color:var(--sub);margin-bottom:8px">表3：目的別の入口（広告の有無つき）</caption><thead><tr><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">やりたいこと</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">開くもの</th><th scope="col" style="padding:8px 8px 8px 0;border-bottom:2px solid var(--line);vertical-align:top">広告</th></tr></thead><tbody><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">宅建の問題を解く</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><a href="https://takken.mainichi-lab.com/?utm_source=mainichi-lab&amp;utm_medium=read&amp;utm_campaign=mlab_20tools">宅建GYM</a></td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">あり</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">麻雀を覚える</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><a href="https://mahjong.mainichi-lab.com/">雀トレ</a></td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">あり</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">割り勘を計算する</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><a href="https://warikan.mainichi-lab.com/">傾斜わりかん</a>ほか3本</td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">税金の判定をする</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><a href="https://mainichi-lab.com/zeikin/">税金まわりのツール一覧</a></td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">なし</td></tr><tr><th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">友達とポーカー</th><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top"><a href="https://chip.mainichi-lab.com/">ポケチップ</a></td><td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">あり</td></tr></tbody></table></div>
+    <p>「方言診断」や「雀トレ」のように遊べるツールのスマホでの使い心地は、<a href="/read/mainichi-lab-games-smartphone-375px-measured">別の記事で375pxの画面で測りました</a>。ログインしない作りにした理由は<a href="/read/no-login-design">ログイン不要・端末内保存にした理由と、その代償</a>に、サイト全体の計測のずれは<a href="/read/ga4-self-traffic-measured">GA4の記事</a>に書いています。</p>
+
+    <h2 id="matome">まとめ</h2>
+    <ul><li>登録が要るツール：0本</li><li>広告があるツール：5本</li><li>同意バナーがあるツール：19本（ポケチップだけ食い違い）</li></ul>
+    <p>次は、入口の表3から1本開いてみてください。</p>
+
+    <h2 id="shuten">出典</h2>
+    <ul>
+      <li>毎日ラボ プライバシーポリシー（https://mainichi-lab.com/privacy ／2026年12月26日に確認）：同意後の読み込み・外部へ送信される情報・端末内保存の記載</li>
+      <li>総務省「自分に関する情報が第三者に送信される場合、自身で確認できるようになります。」（https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html ／2026年12月26日に確認）：外部送信規律の趣旨</li>
+      <li>Google「Manage consent settings」（https://developers.google.com/tag-platform/security/guides/consent ／2026年12月26日に確認）：ad_storage を拒否にしても、送られるデータにページの完全なURLが残る点</li>
+      <li>本文の本数・容量は、2026年12月26日に筆者がcurlで取得したHTMLと、同じドメインのJavaScriptを数えた結果です。画面での通信ログは測っていません</li>
+    </ul>
+<nav class="related-posts" aria-label="関連記事">
+<h2>ほかの読みもの</h2>
+<ul class="post-list">
+<li><a class="rl" href="/read/no-login-design"><img class="rt" src="/read/img/no-login-design/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">ログイン不要・端末内保存にした理由と、その代償</span><span class="m">2026年8月13日</span></a></li>
+<li><a class="rl" href="/read/ga4-self-traffic-measured"><img class="rt" src="/read/img/ga4-self-traffic-measured/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">個人サイトのGA4、表示回数の17〜42%は本番以外のホストだった（実測）</span><span class="m">2026年11月</span></a></li>
+<li><a class="rl" href="/read/hogen-ctr-by-position"><img class="rt" src="/read/img/hogen-ctr-by-position/thumb_own.webp" width="112" height="63" alt="" data-aidecor="1" loading="lazy"><span class="t">同じ検索順位でもクリック率が3倍違った。方言サイト34ページの28日を数えた（実測）</span><span class="m">2026年11月24日</span></a></li>
+</ul>
+</nav>
+
+    <p>この記事は、<a href="/story">毎日ラボとは</a>と<a href="/about">運営者情報</a>の補足です。</p>
+    <p class="updated">2026年12月26日公開</p>
+    <a class="back" href="/read/">← 読みもの一覧へ</a>
+  </div>
+</main>
+
+<!-- trust:v1 --><aside class="trust-box" aria-label="このページの確かめ方と運営者" style="max-width:720px;width:calc(100% - 32px);margin:28px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.4);border-radius:12px;font-size:15px;line-height:1.8;text-align:left;box-sizing:border-box;color:inherit"><p style="margin:0 0 6px;font-weight:700">このページの確かめ方と運営者</p><p style="margin:0 0 6px"><b>確かめ方：</b>制度・法令・料金・ルールなどの事実は、公的機関や公式の資料で確かめ、確かめた日付と出典を本文または記事末尾に載せています。運営者が計算・集計・測定した数字は、そう分かるように書いています。確認できなかった点は断定しません。</p><p style="margin:0 0 4px"><b>運営者：</b>フジケン（個人事業主）</p><p style="margin:0"><a href="/about#policy" style="display:inline-block;min-height:48px;line-height:48px;color:inherit;text-decoration:underline">制作・検証ポリシーを見る</a></p></aside><!-- /trust:v1 -->
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-12-26">2026年12月26日</time>　最終更新：<time datetime="2026-12-26">2026年12月26日</time></p>
+<footer class="site">
+  <div class="wrap">
+    <nav>
+      <a href="/">ホーム</a>
+      <a href="/story">毎日ラボとは</a>
+      <a href="/read/">読みもの</a>
+      <a href="/about">運営者情報</a>
+      <a href="/privacy">プライバシーポリシー</a>
+      <a href="/disclaimer">免責事項</a>
+      <a href="/contact">お問い合わせ</a>
+    </nav>
+    <p class="copy">© 2026 毎日ラボ / mainichi-lab.com</p>
+  </div>
+</footer>
+<!-- wp7:v1 --><script src="/table-num.js?v=20261204" data-tabular="0" defer></script><!-- /wp7:v1 --></body>
+</html>
