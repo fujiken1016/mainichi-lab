@@ -366,3 +366,10 @@ main:focus{outline:none}
 .prose nav.related-posts[aria-label="関連記事"] .t{font-size:1rem;font-weight:600;line-height:1.5;text-wrap:pretty}
 /* J1818：「ほかの読みもの」の題名下に公開日（手本＝東洋経済「筆者 2026/12/14 06:00」・Yahoo!ニュース「媒体 12/14(月) 11:23」は各行に日付）。構造不変・1行足すだけ。サムネ54pxに収まる高さ */
 .prose nav.related-posts[aria-label="関連記事"] .m{display:block;margin-top:4px;font-size:.875rem;line-height:1.4;color:var(--sub)}
+
+/* 2026-12-28 J2162：320px 以下で列が潰れて表の見出し・セルが1字ずつ折れる表を、列幅を確保して横スクロールにする（表の構造は不変。案内文は既存の .tscroll と同じ） */
+@media(max-width:340px){
+.t320{overflow-x:auto}
+.t320>table:not(.t-cards){min-width:460px}
+.t320:not(.tscroll)::before{content:"表は横にスクロールできます →";display:block;font-size:.875rem;line-height:1.8;color:var(--sub)}
+}
