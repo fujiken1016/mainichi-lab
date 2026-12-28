@@ -21,7 +21,7 @@
 <script type="text/plain" async data-sl-ads="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script src="/consent.js" data-ga="G-XRJ40EFR6C" data-host="(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/unindexed-80-to-zero/hero_aigen.webp","headline":"「検出 - インデックス未登録」80件が0件になるまでの記録（実測）","description":"Search Consoleで「検出 - インデックス未登録」が80件たまっていた個人サイトで、原因を全件調べ、内部リンクと登録リクエストで手当てした記録です。1日に69件の登録リクエストが通ったこと、80件が0件になっても「参照元ページ」の表示は変わらなかったことを、観測日つきで書きます。","inLanguage":"ja","datePublished":"2026-11-03T10:00:00+09:00","dateModified":"2026-12-01","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/unindexed-80-to-zero"},"url":"https://mainichi-lab.com/read/unindexed-80-to-zero"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/unindexed-80-to-zero/hero_aigen.webp","headline":"「検出 - インデックス未登録」80件が0件になるまでの記録（実測）","description":"Search Consoleで「検出 - インデックス未登録」が80件たまっていた個人サイトで、原因を全件調べ、内部リンクと登録リクエストで手当てした記録です。1日に69件の登録リクエストが通ったこと、80件が0件になっても「参照元ページ」の表示は変わらなかったことを、観測日つきで書きます。","inLanguage":"ja","datePublished":"2026-11-03T10:00:00+09:00","dateModified":"2026-12-28","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/unindexed-80-to-zero"},"url":"https://mainichi-lab.com/read/unindexed-80-to-zero"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"インデックス未登録80件が0件になるまで","item":"https://mainichi-lab.com/read/unindexed-80-to-zero"}]}
 </script>
@@ -208,7 +208,7 @@
       <img src="/read/img/unindexed-80-to-zero/j1102-weekly.webp" width="1440" height="1522" alt="検出 - インデックス未登録の件数の週次推移。9月9日0件、9月23日1件、10月8日0件、10月15日0件、10月21日0件、10月28日1件、11月11日2件、11月18日12件、11月25日15件" loading="lazy">
       <figcaption>図：「検出 - インデックス未登録」の週次の件数（Search Consoleの週次再測定。測定日と実データの日付は数日〜2週間ずれる日がある）</figcaption>
     </figure>
-    <p>読み取れることは2つあります。ひとつは、登録済みのページが189から235に増えていることです。サイトにページを足すのに合わせて、載っています。もうひとつは、「検出 - 未登録」が10月21日まで0〜1件で保たれたあと、11月に入って2件、12件、15件と積み上がったことです。11月18日の回は、登録済みが51ページ増えた週で、未登録が12件出ました。新しく公開したページのクロール待ちの可能性があります（推定）。ただ、この12件と15件がどのURLかは、取っていません。</p>
+    <p>読み取れることは2つあります。ひとつは、登録済みのページが189から235に増えていることです。サイトにページを足すのに合わせて、載っています。もうひとつは、「検出 - 未登録」が10月21日まで0〜1件で保たれたあと、11月に入って2件、12件、15件と積み上がったことです。11月18日の回は、登録済みが11ページ増えた週（10月21日の183からは51ページ増）で、未登録が12件出ました。新しく公開したページのクロール待ちの可能性があります（推定）。ただ、この12件と15件がどのURLかは、取っていません。</p>
     <p>9月9日の「0件」は、手当ての結果として本当の数字でした。ただ、「0のまま保たれる」とは言えませんでした。ページを増やすたびに、クロール待ちは出てきます。次にやるのは、15件のURLを書き出して、記事・変換ページ・クイズの種類ごとに数えることと、内部リンクが届いているかをURL検査の「参照元ページ」で見ることです。</p>
 
     <h2 id="matome">まとめ</h2>
@@ -235,7 +235,7 @@
 </main>
 
 <!-- trust:v1 --><aside class="trust-box" aria-label="このページの確かめ方と運営者" style="max-width:720px;width:calc(100% - 32px);margin:28px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.4);border-radius:12px;font-size:15px;line-height:1.8;text-align:left;box-sizing:border-box;color:inherit"><p style="margin:0 0 6px;font-weight:700">このページの確かめ方と運営者</p><p style="margin:0 0 6px"><b>確かめ方：</b>制度・法令・料金・ルールなどの事実は、公的機関や公式の資料で確かめ、確かめた日付と出典を本文または記事末尾に載せています。運営者が計算・集計・測定した数字は、そう分かるように書いています。確認できなかった点は断定しません。</p><p style="margin:0 0 4px"><b>運営者：</b>フジケン（個人事業主）</p><p style="margin:0"><a href="/about#policy" style="display:inline-block;min-height:48px;line-height:48px;color:inherit;text-decoration:underline">制作・検証ポリシーを見る</a></p></aside><!-- /trust:v1 -->
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-03">2026年11月3日</time>　最終更新：<time datetime="2026-12-01">2026年12月1日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-11-03">2026年11月3日</time>　最終更新：<time datetime="2026-12-28">2026年12月28日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
