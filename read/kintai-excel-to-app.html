@@ -21,7 +21,7 @@
 <script type="text/plain" async data-sl-ads="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8289616283786904" crossorigin="anonymous"></script>
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script src="/consent.js" data-ga="G-XRJ40EFR6C" data-host="(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/kintai-excel-to-app/hero_aigen.webp","headline":"居酒屋10席のシフト表を、Excelから勤怠アプリに移した記録","description":"知人が営む10席の居酒屋のシフト表を、Excelから勤怠アプリに移す相談に乗りました。法定三帳簿の保存義務、自己申告だけでは危ない理由、総務省統計の実数、実際の移行手順まで、調べて分かったことをまとめています。","inLanguage":"ja","datePublished":"2026-10-17T10:00:00+09:00","dateModified":"2026-11-23","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/kintai-excel-to-app"},"url":"https://mainichi-lab.com/read/kintai-excel-to-app"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","image":"https://mainichi-lab.com/read/img/kintai-excel-to-app/hero_aigen.webp","headline":"居酒屋10席のシフト表を、Excelから勤怠アプリに移した記録","description":"知人が営む10席の居酒屋のシフト表を、Excelから勤怠アプリに移す相談に乗りました。法定三帳簿の保存義務、自己申告だけでは危ない理由、総務省統計の実数、実際の移行手順まで、調べて分かったことをまとめています。","inLanguage":"ja","datePublished":"2026-10-17T10:00:00+09:00","dateModified":"2026-12-28","author":{"@type":"Person","name":"フジケン","url":"https://mainichi-lab.com/about", "sameAs": ["https://note.com/fujiken818", "https://qiita.com/fujiken818", "https://github.com/fujiken1016"]},"publisher":{"@type":"Organization","name":"毎日ラボ","url":"https://mainichi-lab.com/"},"isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://mainichi-lab.com/read/kintai-excel-to-app"},"url":"https://mainichi-lab.com/read/kintai-excel-to-app"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://mainichi-lab.com/"},{"@type":"ListItem","position":2,"name":"読みもの","item":"https://mainichi-lab.com/read/"},{"@type":"ListItem","position":3,"name":"シフト表の移行","item":"https://mainichi-lab.com/read/kintai-excel-to-app"}]}
 </script>
@@ -87,7 +87,7 @@
     <p>小さな店で働く人数が少ないうちは間違いも小さく見えますが、積み重なると毎月の給与計算が数千円単位でずれます。これが「このままでいいのか」の正体でした。</p>
 
     <h2 id="law">2. 法律で決まっている「残す期間」</h2>
-    <p>調べて最初に分かったのは、シフト表や出勤の記録は「あったほうがいい資料」ではなく、法律で保存が義務づけられた帳簿の一部だということです。労働基準法は、労働者名簿・賃金台帳・出勤簿（これらを合わせて法定三帳簿と呼びます）を事業者に作成・保存させています。</p>
+    <p>調べて最初に分かったのは、シフト表や出勤の記録は「あったほうがいい資料」ではなく、法律で保存が義務づけられた帳簿の一部だということです。労働基準法は、労働者名簿（第107条）と賃金台帳（第108条）を作成させ、これらと出勤簿などの「賃金その他労働関係に関する重要な書類」を保存させています（第109条）。この三つを合わせて法定三帳簿と呼びます。</p>
     <table style="width:100%;border-collapse:collapse;font-size:.95rem;margin:18px 0;text-align:left">
       <caption style="text-align:left;font-size:.9rem;color:var(--sub);margin-bottom:8px">表1：法定三帳簿と保存の起算日（労働基準法107〜109条・2026年10月時点）</caption>
       <thead>
@@ -100,25 +100,25 @@
       <tbody>
         <tr>
           <th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">労働者名簿</th>
-          <td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">労働基準法第107条</td>
+          <td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">労働基準法第109条・施行規則第56条第1項第1号（作成は第107条）</td>
           <td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">退職・解雇・死亡の日から</td>
         </tr>
         <tr>
           <th scope="row" style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:700">賃金台帳</th>
-          <td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">労働基準法第108条</td>
+          <td style="padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top">労働基準法第109条・施行規則第56条第1項第2号（作成は第108条）</td>
           <td style="padding:8px 0 8px 8px;border-bottom:1px solid var(--line);vertical-align:top">最後に記入した日から</td>
         </tr>
         <tr>
           <th scope="row" style="padding:8px 8px 8px 0;vertical-align:top;font-weight:700">出勤簿（シフト表の記録）</th>
-          <td style="padding:8px 8px 8px 0;vertical-align:top">同法第109条「その他重要な書類」</td>
-          <td style="padding:8px 0 8px 8px;vertical-align:top">労働者が最後に出勤した日から</td>
+          <td style="padding:8px 8px 8px 0;vertical-align:top">同法第109条「その他労働関係に関する重要な書類」・施行規則第56条第1項第5号</td>
+          <td style="padding:8px 0 8px 8px;vertical-align:top">その完結の日から（条文の文言）</td>
         </tr>
       </tbody>
     </table>
     <p>保存期間は2020年の法改正で原則5年に延びましたが、附則の経過措置により「当分の間」は3年とされています。実務上は3年を下回らないようにしておけば足ります。10席の店でも対象は同じで、規模による免除はありません。</p>
-    <p>賃金台帳と出勤簿は、その記録に係る賃金の支払期日が「最後に記入した日」「最後に出勤した日」より遅いときは、支払期日から数えます（労働基準法施行規則第56条。2026年12月13日にe-Gov法令検索の条文で確認しました）。上の表は、この例外を除いた原則の書き方です。</p>
+    <p>賃金台帳と出勤簿など賃金に関する書類は、その記録に係る賃金の支払期日が、起算日（賃金台帳は「最後の記入をした日」、重要な書類は「その完結の日」）より遅いときは、支払期日から数えます（労働基準法施行規則第56条第1項・第2項。2026年12月28日にe-Gov法令検索の条文で確認しました）。上の表は、この例外を除いた原則の書き方です。出勤簿の「完結の日」がどの日を指すかは、条文に定義がありません。迷うときは、労働基準監督署などに確認してください。</p>
     <figure style="margin:18px 0">
-      <svg class="fig335" viewBox="0 0 335 200" width="100%" role="img" aria-label="法定三帳簿の保存イメージ。労働者名簿は退職日から、賃金台帳は最後に記入した日から、出勤簿は最後に出勤した日から、それぞれ数える。">
+      <svg class="fig335" viewBox="0 0 335 200" width="100%" role="img" aria-label="法定三帳簿の保存イメージ。労働者名簿は退職日から、賃金台帳は最後に記入した日から、出勤簿はその完結の日から、それぞれ数える。">
         <g font-size="14">
           <rect x="1" y="1" width="333" height="58" rx="12" fill="var(--card)" stroke="var(--line)"/>
           <text x="14" y="24" fill="var(--sub)">労働者名簿</text>
@@ -128,7 +128,7 @@
           <text x="14" y="114" fill="var(--ink)">最後に記入した日から数える</text>
           <rect x="1" y="137" width="333" height="58" rx="12" fill="var(--accent-soft)" stroke="var(--accent)"/>
           <text x="14" y="160" fill="var(--sub)">出勤簿（シフトの記録）</text>
-          <text x="14" y="182" fill="var(--ink)">最後に出勤した日から数える</text>
+          <text x="14" y="182" fill="var(--ink)">その完結の日から数える</text>
         </g>
       </svg>
       <figcaption style="font-size:.9rem;color:var(--sub);margin-top:8px">図1：帳簿ごとに保存期間の数え始めが違う（労働基準法第107〜109条・施行規則第56条／2026年10月時点）</figcaption>
@@ -231,7 +231,7 @@
 </main>
 
 <!-- trust:v1 --><aside class="trust-box" aria-label="このページの確かめ方と運営者" style="max-width:720px;width:calc(100% - 32px);margin:28px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.4);border-radius:12px;font-size:15px;line-height:1.8;text-align:left;box-sizing:border-box;color:inherit"><p style="margin:0 0 6px;font-weight:700">このページの確かめ方と運営者</p><p style="margin:0 0 6px"><b>確かめ方：</b>制度・法令・料金・ルールなどの事実は、公的機関や公式の資料で確かめ、確かめた日付と出典を本文または記事末尾に載せています。確認できなかった点は断定しません。</p><p style="margin:0 0 4px"><b>運営者：</b>フジケン（個人事業主）</p><p style="margin:0"><a href="/about#policy" style="display:inline-block;min-height:48px;line-height:48px;color:inherit;text-decoration:underline">制作・検証ポリシーを見る</a></p></aside><!-- /trust:v1 -->
-<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-10-17">2026年10月17日</time>　最終更新：<time datetime="2026-12-13">2026年12月13日</time></p>
+<p class="page-updated" data-page-updated style="margin:16px 0 6px;font-size:15px;line-height:1.9;color:var(--sub,#53536b);text-align:center">公開：<time datetime="2026-10-17">2026年10月17日</time>　最終更新：<time datetime="2026-12-28">2026年12月28日</time></p>
 <footer class="site">
   <div class="wrap">
     <nav>
